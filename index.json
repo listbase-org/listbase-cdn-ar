@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-11-28T02:16:08.452Z",
-  "total_datasets": 571,
-  "total_records": 157091,
+  "generated": "2026-11-30T02:12:25.461Z",
+  "total_datasets": 572,
+  "total_records": 157115,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -13080,6 +13080,34 @@
         "xlsx": {
           "name": "ar-alarab-alhaizun-ala-nobel_AR.xlsx",
           "size": 9660
+        }
+      }
+    },
+    {
+      "id": "ar-alharrat-albarkaniya-alsaudia",
+      "name": "الحرات البركانية في السعودية",
+      "category": "science",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "elevation_m",
+        "area_km2",
+        "region",
+        "latitude",
+        "longitude",
+        "last_eruption"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الحرات_في_السعودية",
+      "updated": "2026-11",
+      "size": 7510,
+      "files": {
+        "csv": {
+          "name": "ar-alharrat-albarkaniya-alsaudia_AR.csv",
+          "size": 1896
+        },
+        "xlsx": {
+          "name": "ar-alharrat-albarkaniya-alsaudia_AR.xlsx",
+          "size": 7950
         }
       }
     },

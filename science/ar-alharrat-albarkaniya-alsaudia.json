@@ -1,0 +1,277 @@
+{
+  "id": "ar-alharrat-albarkaniya-alsaudia",
+  "name": "الحرات البركانية في السعودية",
+  "title": "الحرات البركانية في السعودية",
+  "description": "قائمة الحقول البركانية (الحرات) في المملكة العربية السعودية مع الارتفاع والمساحة والمنطقة الإدارية والإحداثيات وآخر ثوران معروف.",
+  "category": "science",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الحرات_في_السعودية",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الحرات_في_السعودية",
+  "updated": "2026-11",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation M",
+      "type": "number"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area Km2",
+      "type": "number"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "latitude",
+      "label": "Latitude",
+      "type": "number"
+    },
+    {
+      "key": "longitude",
+      "label": "Longitude",
+      "type": "number"
+    },
+    {
+      "key": "last_eruption",
+      "label": "Last Eruption",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "حرة رهاط",
+      "elevation_m": 1744,
+      "area_km2": 20000,
+      "region": "مكة المكرمة، المدينة المنورة",
+      "latitude": 23.5,
+      "longitude": 39.47,
+      "last_eruption": "1256"
+    },
+    {
+      "name": "حرة خيبر",
+      "elevation_m": 2093,
+      "area_km2": 14600,
+      "region": "المدينة المنورة، حائل",
+      "latitude": 25,
+      "longitude": 39.92,
+      "last_eruption": "650"
+    },
+    {
+      "name": "حرة الحرّة",
+      "elevation_m": 1100,
+      "area_km2": 14500,
+      "region": "الحدود الشمالية، الجوف",
+      "latitude": 31.08,
+      "longitude": 38.42,
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة البقوم",
+      "elevation_m": "",
+      "area_km2": 10500,
+      "region": "مكة المكرمة، منطقة الباحة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة كشب",
+      "elevation_m": 1475,
+      "area_km2": 6000,
+      "region": "مكة المكرمة، المدينة المنورة",
+      "latitude": 22.8,
+      "longitude": 41.38,
+      "last_eruption": "عصر الهولوسين"
+    },
+    {
+      "name": "حرة ثنان",
+      "elevation_m": 1625,
+      "area_km2": 3700,
+      "region": "المدينة المنورة، حائل",
+      "latitude": 26.58,
+      "longitude": 40.2,
+      "last_eruption": "عصر الهولوسين"
+    },
+    {
+      "name": "حرة الرحا",
+      "elevation_m": 1660,
+      "area_km2": 3600,
+      "region": "تبــوك",
+      "latitude": 27.8,
+      "longitude": 36.17,
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة عويرض",
+      "elevation_m": 1900,
+      "area_km2": 3600,
+      "region": "المدينة المنورة، تبوك",
+      "latitude": 27.08,
+      "longitude": 37.25,
+      "last_eruption": "640"
+    },
+    {
+      "name": "حرة الكورة",
+      "elevation_m": "",
+      "area_km2": 3200,
+      "region": "المدينة المنورة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة حضن",
+      "elevation_m": "",
+      "area_km2": 2300,
+      "region": "مكة المكرمة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة البرك",
+      "elevation_m": 381,
+      "area_km2": 2300,
+      "region": "عسيـــر",
+      "latitude": 18.37,
+      "longitude": 41.63,
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة لونير",
+      "elevation_m": 1370,
+      "area_km2": 1700,
+      "region": "المدينة المنورة، تبوك",
+      "latitude": 25.17,
+      "longitude": 37.75,
+      "last_eruption": "1000"
+    },
+    {
+      "name": "حرة الهتيمة",
+      "elevation_m": "",
+      "area_km2": 800,
+      "region": "حائـــل",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة السراة",
+      "elevation_m": 3009,
+      "area_km2": 700,
+      "region": "عسيـــر",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة الزبن",
+      "elevation_m": "",
+      "area_km2": 700,
+      "region": "المدينة المنورة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة القفيف",
+      "elevation_m": 1065,
+      "area_km2": 650,
+      "region": "المدينة المنورة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة هرمة",
+      "elevation_m": "",
+      "area_km2": 550,
+      "region": "المدينة المنورة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة أبو عريش",
+      "elevation_m": "",
+      "area_km2": "",
+      "region": "جازان",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة القمة",
+      "elevation_m": "",
+      "area_km2": "",
+      "region": "جازان",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة عكوة",
+      "elevation_m": "",
+      "area_km2": "",
+      "region": "جازان",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة طفيل",
+      "elevation_m": "",
+      "area_km2": "",
+      "region": "مكة المكرمة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة شامة",
+      "elevation_m": "",
+      "area_km2": "",
+      "region": "مكة المكرمة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "حرة دام",
+      "elevation_m": "",
+      "area_km2": "",
+      "region": "مكة المكرمة",
+      "latitude": "",
+      "longitude": "",
+      "last_eruption": ""
+    },
+    {
+      "name": "جبل يار",
+      "elevation_m": 305,
+      "area_km2": "",
+      "region": "",
+      "latitude": 17.05,
+      "longitude": 42.83,
+      "last_eruption": "1810"
+    }
+  ],
+  "meta": {
+    "title": "الحرات البركانية في السعودية - Free Download",
+    "description": "قائمة الحقول البركانية (الحرات) في المملكة العربية السعودية مع الارتفاع والمساحة والمنطقة الإدارية والإحداثيات وآخر ثوران معروف. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الحرات البركانية في السعودية | ListBase",
+    "seo_description": "Download الحرات البركانية في السعودية — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الحرات_في_السعودية"
+    ]
+  }
+}
