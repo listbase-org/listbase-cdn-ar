@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-11-30T02:12:25.461Z",
-  "total_datasets": 572,
-  "total_records": 157115,
+  "generated": "2026-11-30T02:12:35.446Z",
+  "total_datasets": 573,
+  "total_records": 157133,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -10279,6 +10279,34 @@
         "xlsx": {
           "name": "ar-lughat_AR.xlsx",
           "size": 25271
+        }
+      }
+    },
+    {
+      "id": "ar-maajim-majma-allugha-alarabiya-dimashq",
+      "name": "معاجم مجمع اللغة العربية بدمشق",
+      "category": "language",
+      "record_count": 18,
+      "columns": [
+        "no",
+        "title",
+        "year",
+        "authors",
+        "languages",
+        "oclc",
+        "notes"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_معاجم_مجمع_اللغة_العربية_بدمشق",
+      "updated": "2026-11",
+      "size": 7917,
+      "files": {
+        "csv": {
+          "name": "ar-maajim-majma-allugha-alarabiya-dimashq_AR.csv",
+          "size": 3571
+        },
+        "xlsx": {
+          "name": "ar-maajim-majma-allugha-alarabiya-dimashq_AR.xlsx",
+          "size": 8327
         }
       }
     },
