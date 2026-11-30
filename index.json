@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-11-30T02:12:35.446Z",
-  "total_datasets": 573,
-  "total_records": 157133,
+  "generated": "2026-11-30T02:12:46.370Z",
+  "total_datasets": 574,
+  "total_records": 157264,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -13374,6 +13374,31 @@
         "xlsx": {
           "name": "ar-mumashir-altanmiya-albashariya-aldual-alarabiya_AR.xlsx",
           "size": 7758
+        }
+      }
+    },
+    {
+      "id": "ar-natayij-tadad-aliraq-2024",
+      "name": "النتائج النهائية لتعداد العراق 2024",
+      "category": "society",
+      "record_count": 131,
+      "columns": [
+        "section",
+        "indicator",
+        "count",
+        "value"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/تعداد_العراق_2024",
+      "updated": "2026-11",
+      "size": 25463,
+      "files": {
+        "csv": {
+          "name": "ar-natayij-tadad-aliraq-2024_AR.csv",
+          "size": 12719
+        },
+        "xlsx": {
+          "name": "ar-natayij-tadad-aliraq-2024_AR.xlsx",
+          "size": 11377
         }
       }
     },
