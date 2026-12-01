@@ -1,0 +1,240 @@
+{
+  "id": "ar-jadwal-midaliyat-alalab-alarabiya",
+  "name": "جدول الميداليات العام لدورة الألعاب العربية",
+  "title": "جدول الميداليات العام لدورة الألعاب العربية",
+  "description": "الترتيب العام للدول في دورات الألعاب الرياضية العربية منذ 1953 حسب عدد الميداليات الذهبية والفضية والبرونزية.",
+  "category": "sports",
+  "source": "https://ar.wikipedia.org/wiki/الألعاب_العربية",
+  "source_url": "https://ar.wikipedia.org/wiki/الألعاب_العربية",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "team",
+      "label": "Team",
+      "type": "string"
+    },
+    {
+      "key": "gold",
+      "label": "Gold",
+      "type": "number"
+    },
+    {
+      "key": "silver",
+      "label": "Silver",
+      "type": "number"
+    },
+    {
+      "key": "bronze",
+      "label": "Bronze",
+      "type": "number"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "team": "مصر",
+      "gold": 621,
+      "silver": 426,
+      "bronze": 375,
+      "total": 1422
+    },
+    {
+      "rank": 2,
+      "team": "سوريا",
+      "gold": 279,
+      "silver": 228,
+      "bronze": 282,
+      "total": 789
+    },
+    {
+      "rank": 3,
+      "team": "تونس",
+      "gold": 278,
+      "silver": 227,
+      "bronze": 292,
+      "total": 797
+    },
+    {
+      "rank": 4,
+      "team": "المغرب",
+      "gold": 255,
+      "silver": 220,
+      "bronze": 257,
+      "total": 732
+    },
+    {
+      "rank": 5,
+      "team": "الجزائر",
+      "gold": 217,
+      "silver": 253,
+      "bronze": 290,
+      "total": 760
+    },
+    {
+      "rank": 6,
+      "team": "الجمهورية العربية المتحدة",
+      "gold": 127,
+      "silver": 24,
+      "bronze": 54,
+      "total": 205
+    },
+    {
+      "rank": 7,
+      "team": "لبنان",
+      "gold": 78,
+      "silver": 119,
+      "bronze": 123,
+      "total": 320
+    },
+    {
+      "rank": 8,
+      "team": "العراق",
+      "gold": 77,
+      "silver": 116,
+      "bronze": 151,
+      "total": 344
+    },
+    {
+      "rank": 9,
+      "team": "قطر",
+      "gold": 65,
+      "silver": 72,
+      "bronze": 85,
+      "total": 222
+    },
+    {
+      "rank": 10,
+      "team": "الأردن",
+      "gold": 63,
+      "silver": 96,
+      "bronze": 79,
+      "total": 238
+    },
+    {
+      "rank": 11,
+      "team": "السعودية",
+      "gold": 55,
+      "silver": 85,
+      "bronze": 115,
+      "total": 255
+    },
+    {
+      "rank": 12,
+      "team": "الإمارات",
+      "gold": 26,
+      "silver": 29,
+      "bronze": 42,
+      "total": 97
+    },
+    {
+      "rank": 13,
+      "team": "البحرين",
+      "gold": 23,
+      "silver": 24,
+      "bronze": 39,
+      "total": 86
+    },
+    {
+      "rank": 14,
+      "team": "الكويت",
+      "gold": 20,
+      "silver": 23,
+      "bronze": 46,
+      "total": 89
+    },
+    {
+      "rank": 15,
+      "team": "ليبيا",
+      "gold": 18,
+      "silver": 26,
+      "bronze": 42,
+      "total": 86
+    },
+    {
+      "rank": 16,
+      "team": "السودان",
+      "gold": 16,
+      "silver": 35,
+      "bronze": 29,
+      "total": 80
+    },
+    {
+      "rank": 17,
+      "team": "عمان",
+      "gold": 14,
+      "silver": 14,
+      "bronze": 22,
+      "total": 50
+    },
+    {
+      "rank": 18,
+      "team": "فلسطين",
+      "gold": 5,
+      "silver": 29,
+      "bronze": 60,
+      "total": 94
+    },
+    {
+      "rank": 19,
+      "team": "اليمن*",
+      "gold": 5,
+      "silver": 7,
+      "bronze": 15,
+      "total": 27
+    },
+    {
+      "rank": 20,
+      "team": "جيبوتي",
+      "gold": 1,
+      "silver": 2,
+      "bronze": 1,
+      "total": 4
+    },
+    {
+      "rank": 21,
+      "team": "الصومال",
+      "gold": 0,
+      "silver": 4,
+      "bronze": 1,
+      "total": 5
+    },
+    {
+      "rank": 22,
+      "team": "جزر القمر",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0,
+      "total": 0
+    },
+    {
+      "rank": 22,
+      "team": "موريتانيا",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0,
+      "total": 0
+    }
+  ],
+  "meta": {
+    "title": "جدول الميداليات العام لدورة الألعاب العربية - Free Download",
+    "description": "الترتيب العام للدول في دورات الألعاب الرياضية العربية منذ 1953 حسب عدد الميداليات الذهبية والفضية والبرونزية. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "جدول الميداليات العام لدورة الألعاب العربية | ListBase",
+    "seo_description": "Download جدول الميداليات العام لدورة الألعاب العربية — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/الألعاب_العربية"
+    ]
+  }
+}

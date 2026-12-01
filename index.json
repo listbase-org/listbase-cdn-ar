@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-01T02:08:28.631Z",
-  "total_datasets": 576,
-  "total_records": 157523,
+  "generated": "2026-12-01T02:08:38.754Z",
+  "total_datasets": 577,
+  "total_records": 157546,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -13695,6 +13695,33 @@
         "xlsx": {
           "name": "ar-haddafu-aldawri-almisri_AR.xlsx",
           "size": 9512
+        }
+      }
+    },
+    {
+      "id": "ar-jadwal-midaliyat-alalab-alarabiya",
+      "name": "جدول الميداليات العام لدورة الألعاب العربية",
+      "category": "sports",
+      "record_count": 23,
+      "columns": [
+        "rank",
+        "team",
+        "gold",
+        "silver",
+        "bronze",
+        "total"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/الألعاب_العربية",
+      "updated": "2026-12",
+      "size": 5319,
+      "files": {
+        "csv": {
+          "name": "ar-jadwal-midaliyat-alalab-alarabiya_AR.csv",
+          "size": 1010
+        },
+        "xlsx": {
+          "name": "ar-jadwal-midaliyat-alalab-alarabiya_AR.xlsx",
+          "size": 7647
         }
       }
     },
