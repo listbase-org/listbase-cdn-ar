@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-11-30T02:12:55.926Z",
-  "total_datasets": 575,
-  "total_records": 157447,
+  "generated": "2026-12-01T02:08:28.631Z",
+  "total_datasets": 576,
+  "total_records": 157523,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -13614,6 +13614,37 @@
         "xlsx": {
           "name": "ar-abtal-aldawri-alsaudi_AR.xlsx",
           "size": 8245
+        }
+      }
+    },
+    {
+      "id": "ar-aljadwal-altarikhi-aldawri-almisri",
+      "name": "الجدول التاريخي للدوري المصري الممتاز",
+      "category": "sports",
+      "record_count": 76,
+      "columns": [
+        "rank",
+        "club",
+        "played",
+        "won",
+        "drawn",
+        "lost",
+        "goals_for",
+        "goals_against",
+        "goal_difference",
+        "points"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/الدوري_المصري_الممتاز",
+      "updated": "2026-12",
+      "size": 21251,
+      "files": {
+        "csv": {
+          "name": "ar-aljadwal-altarikhi-aldawri-almisri_AR.csv",
+          "size": 5539
+        },
+        "xlsx": {
+          "name": "ar-aljadwal-altarikhi-aldawri-almisri_AR.xlsx",
+          "size": 11404
         }
       }
     },
