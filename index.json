@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-01T02:08:38.754Z",
-  "total_datasets": 577,
-  "total_records": 157546,
+  "generated": "2026-12-01T02:08:48.768Z",
+  "total_datasets": 578,
+  "total_records": 157567,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -13752,6 +13752,32 @@
         "xlsx": {
           "name": "ar-maghreb-andiyat-kurat-qadam_AR.xlsx",
           "size": 7721
+        }
+      }
+    },
+    {
+      "id": "ar-malaib-kurat-alqadam-almaghrib",
+      "name": "ملاعب كرة القدم في المغرب",
+      "category": "sports",
+      "record_count": 21,
+      "columns": [
+        "stadium",
+        "capacity",
+        "capacity_note",
+        "city",
+        "home_club"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_ملاعب_كرة_القدم_في_المغرب",
+      "updated": "2026-12",
+      "size": 6348,
+      "files": {
+        "csv": {
+          "name": "ar-malaib-kurat-alqadam-almaghrib_AR.csv",
+          "size": 2245
+        },
+        "xlsx": {
+          "name": "ar-malaib-kurat-alqadam-almaghrib_AR.xlsx",
+          "size": 7891
         }
       }
     },

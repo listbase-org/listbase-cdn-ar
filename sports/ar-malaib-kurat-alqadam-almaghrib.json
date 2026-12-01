@@ -1,0 +1,198 @@
+{
+  "id": "ar-malaib-kurat-alqadam-almaghrib",
+  "name": "ملاعب كرة القدم في المغرب",
+  "title": "ملاعب كرة القدم في المغرب",
+  "description": "قائمة ملاعب كرة القدم المستعملة في المغرب مع سعتها والمدينة والنادي الذي يستقبل فيها مبارياته.",
+  "category": "sports",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_ملاعب_كرة_القدم_في_المغرب",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_ملاعب_كرة_القدم_في_المغرب",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "stadium",
+      "label": "Stadium",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "number"
+    },
+    {
+      "key": "capacity_note",
+      "label": "Capacity Note",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "home_club",
+      "label": "Home Club",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "stadium": "ملعب طنجة الكبير",
+      "capacity": 75000,
+      "capacity_note": "",
+      "city": "طنجة",
+      "home_club": "نادي اتحاد طنجة"
+    },
+    {
+      "stadium": "ملعب الأمير مولاي عبد الله",
+      "capacity": 69500,
+      "capacity_note": "",
+      "city": "الرباط",
+      "home_club": "نادي الجيش الملكي"
+    },
+    {
+      "stadium": "المركب الرياضي محمد الخامس",
+      "capacity": 67000,
+      "capacity_note": "",
+      "city": "الدار البيضاء",
+      "home_club": "نادي الوداد الرياضي نادي الرجاء الرياضي"
+    },
+    {
+      "stadium": "ملعب أدرار",
+      "capacity": 45480,
+      "capacity_note": "",
+      "city": "أكادير",
+      "home_club": "نادي حسنية أكادير"
+    },
+    {
+      "stadium": "ملعب مراكش",
+      "capacity": 45000,
+      "capacity_note": "",
+      "city": "مراكش",
+      "home_club": "نادي الكوكب المراكشي"
+    },
+    {
+      "stadium": "المركب الرياضي لفاس",
+      "capacity": 45000,
+      "capacity_note": "",
+      "city": "فاس",
+      "home_club": "نادي المغرب الفاسي"
+    },
+    {
+      "stadium": "الملعب الشرفي بوجدة",
+      "capacity": 40000,
+      "capacity_note": "",
+      "city": "وجدة",
+      "home_club": "نادي المولودية الوجدية"
+    },
+    {
+      "stadium": "الملعب البلدي بالقنيطرة",
+      "capacity": 40000,
+      "capacity_note": "",
+      "city": "القنيطرة",
+      "home_club": "النادي القنيطري"
+    },
+    {
+      "stadium": "ملعب الشيخ محمد لغظف",
+      "capacity": 30000,
+      "capacity_note": "",
+      "city": "العيون",
+      "home_club": "نادي شباب المسيرة"
+    },
+    {
+      "stadium": "الملعب الشرفي بمكناس",
+      "capacity": 25000,
+      "capacity_note": "",
+      "city": "مكناس",
+      "home_club": "النادي المكناسي"
+    },
+    {
+      "stadium": "ملعب مولاي الحسن",
+      "capacity": 22000,
+      "capacity_note": "",
+      "city": "الرباط",
+      "home_club": "نادي الفتح الرياضي"
+    },
+    {
+      "stadium": "ملعب المسيرة الخضراء",
+      "capacity": 20000,
+      "capacity_note": "",
+      "city": "أسفي",
+      "home_club": "نادي أولمبيك آسفي"
+    },
+    {
+      "stadium": "ملعب البشير",
+      "capacity": 15000,
+      "capacity_note": "",
+      "city": "المحمدية",
+      "home_club": "نادي شباب المحمدية"
+    },
+    {
+      "stadium": "ملعب سانية الرمل",
+      "capacity": 15000,
+      "capacity_note": "",
+      "city": "تطوان",
+      "home_club": "نادي المغرب التطواني"
+    },
+    {
+      "stadium": "ملعب بن أحمد العبدي",
+      "capacity": 15000,
+      "capacity_note": "",
+      "city": "الجديدة",
+      "home_club": "نادي الدفاع الحسني الجديدي"
+    },
+    {
+      "stadium": "ملعب الحسيمة",
+      "capacity": 15000,
+      "capacity_note": "مؤقتا",
+      "city": "الحسيمة",
+      "home_club": "شباب الريف الحسيمي"
+    },
+    {
+      "stadium": "ملعب ميمون العرصي",
+      "capacity": 12000,
+      "capacity_note": "",
+      "city": "الحسيمة",
+      "home_club": "نادي شباب الريف الحسيمي"
+    },
+    {
+      "stadium": "المركب الرياضي بخريبكة",
+      "capacity": 10000,
+      "capacity_note": "",
+      "city": "خريبكة",
+      "home_club": "نادي أولمبيك خريبكة"
+    },
+    {
+      "stadium": "ملعب أبو بكر عمار",
+      "capacity": 10000,
+      "capacity_note": "",
+      "city": "سلا",
+      "home_club": "اتحاد سلا"
+    },
+    {
+      "stadium": "ملعب 18 نونبر بالخميسات",
+      "capacity": 10000,
+      "capacity_note": "",
+      "city": "الخميسات",
+      "home_club": "نادي اتحاد الزموري الخميسات"
+    },
+    {
+      "stadium": "ملعب البلدي لمدينة الداخلة",
+      "capacity": 1000,
+      "capacity_note": "",
+      "city": "الداخلة",
+      "home_club": "نادي مولودية الداخلة"
+    }
+  ],
+  "meta": {
+    "title": "ملاعب كرة القدم في المغرب - Free Download",
+    "description": "قائمة ملاعب كرة القدم المستعملة في المغرب مع سعتها والمدينة والنادي الذي يستقبل فيها مبارياته. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ملاعب كرة القدم في المغرب | ListBase",
+    "seo_description": "Download ملاعب كرة القدم في المغرب — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_ملاعب_كرة_القدم_في_المغرب"
+    ]
+  }
+}
