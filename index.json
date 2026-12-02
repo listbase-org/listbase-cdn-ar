@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-01T02:08:48.768Z",
-  "total_datasets": 578,
-  "total_records": 157567,
+  "generated": "2026-12-02T02:17:43.277Z",
+  "total_datasets": 579,
+  "total_records": 157939,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 41
+      "dataset_count": 42
     },
     {
       "id": "units",
@@ -15742,6 +15742,30 @@
         "xlsx": {
           "name": "ar-maghreb-matarat_AR.xlsx",
           "size": 14049
+        }
+      }
+    },
+    {
+      "id": "ar-mahattat-alqitar-aljazair",
+      "name": "محطات القطار في الجزائر",
+      "category": "transport",
+      "record_count": 372,
+      "columns": [
+        "station",
+        "municipality",
+        "wilaya"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_محطات_القطار_في_الجزائر",
+      "updated": "2026-12",
+      "size": 54069,
+      "files": {
+        "csv": {
+          "name": "ar-mahattat-alqitar-aljazair_AR.csv",
+          "size": 26382
+        },
+        "xlsx": {
+          "name": "ar-mahattat-alqitar-aljazair_AR.xlsx",
+          "size": 16551
         }
       }
     },

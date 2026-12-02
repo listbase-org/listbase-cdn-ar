@@ -1,0 +1,1901 @@
+{
+  "id": "ar-mahattat-alqitar-aljazair",
+  "name": "محطات القطار في الجزائر",
+  "title": "محطات القطار في الجزائر",
+  "description": "قائمة محطات السكك الحديدية في الجزائر مع البلدية والولاية التي تقع فيها كل محطة.",
+  "category": "transport",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_محطات_القطار_في_الجزائر",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_محطات_القطار_في_الجزائر",
+  "updated": "2026-12",
+  "record_count": 372,
+  "columns": [
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "wilaya",
+      "label": "Wilaya",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "station": "محطة قطار مطار هواري بومدين",
+      "municipality": "الدار البيضاء",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار آغا",
+      "municipality": "سيدي امحمد",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الأغواط",
+      "municipality": "الأغواط",
+      "wilaya": "الأغواط"
+    },
+    {
+      "station": "محطة قطار الحانيف",
+      "municipality": "الحانيف",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار عين عفرة",
+      "municipality": "المشروحة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار عين البيضاء",
+      "municipality": "عين البيضاء",
+      "wilaya": "أم البواقي"
+    },
+    {
+      "station": "محطة قطار عين بوزيان",
+      "municipality": "عين بوزيان",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار عين شنية",
+      "municipality": "العوينات",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار عين الدفلى",
+      "municipality": "عين الدفلى",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار عين دوز",
+      "municipality": "بني مستار",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار عين البرد",
+      "municipality": "عين البرد",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار عين الحجل",
+      "municipality": "عين الحجل",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار عين فكرون",
+      "municipality": "عين فكرون",
+      "wilaya": "أم البواقي"
+    },
+    {
+      "station": "محطة قطار عين فزة",
+      "municipality": "عين فزة",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار عين قشرة",
+      "municipality": "عين قشرة",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار عين كرمس",
+      "municipality": "عين كرمس",
+      "wilaya": "تيارت"
+    },
+    {
+      "station": "محطة قطار عين مليلة",
+      "municipality": "عين مليلة",
+      "wilaya": "أم البواقي"
+    },
+    {
+      "station": "محطة قطار عين النعجة",
+      "municipality": "جسر قسنطينة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار عين النويصي",
+      "municipality": "عين النويصي",
+      "wilaya": "مستغانم"
+    },
+    {
+      "station": "محطة قطار عين رويبح",
+      "municipality": "بين الويدان",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار عين الصفراء",
+      "municipality": "عين الصفراء",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار عين سنور",
+      "municipality": "المشروحة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار عين تحميمين",
+      "municipality": "مجاز الصفاء",
+      "wilaya": "قالمة"
+    },
+    {
+      "station": "محطة قطار عين تالوت",
+      "municipality": "عين تالوت",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار عين تموشنت",
+      "municipality": "عين تموشنت",
+      "wilaya": "عين تموشنت"
+    },
+    {
+      "station": "محطة قطار عين تركي",
+      "municipality": "عين تركي",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار عين التوتة",
+      "municipality": "عين التوتة",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار عين ياقوت",
+      "municipality": "عين ياقوت",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار أقبو",
+      "municipality": "أقبو",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار الجزائر",
+      "municipality": "الجزائر",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار ألاغن",
+      "municipality": "ثازمالت",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار عمال",
+      "municipality": "عمال",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار عنابة",
+      "municipality": "عنابة",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار عريب",
+      "municipality": "عريب",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار أرزيو",
+      "municipality": "أرزيو",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار الورشات",
+      "municipality": "بلوزداد",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار آث منصور",
+      "municipality": "آث منصور",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار لعزيب بن علي",
+      "municipality": "أقبو",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار عزابة",
+      "municipality": "عزابة",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار باب الزوار",
+      "municipality": "باب الزوار",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار بابا علي",
+      "municipality": "السحاولة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار بريكة",
+      "municipality": "بريكة",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار باتنة",
+      "municipality": "باتنة",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار بازول",
+      "municipality": "الطاهير",
+      "wilaya": "جيجل"
+    },
+    {
+      "station": "محطة قطار بشار",
+      "municipality": "بشار",
+      "wilaya": "بشار"
+    },
+    {
+      "station": "محطة قطار بشلول",
+      "municipality": "بشلول",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار بجاية",
+      "municipality": "بجاية",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار بكيرة",
+      "municipality": "حامة بوزيان",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار بني عمران",
+      "municipality": "بني عمران",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار بني منصور",
+      "municipality": "بوجليل",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار بني مراد",
+      "municipality": "بني مراد",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار بني ونيف",
+      "municipality": "بني ونيف",
+      "wilaya": "بشار"
+    },
+    {
+      "station": "محطة قطار بني صاف",
+      "municipality": "بني صاف",
+      "wilaya": "عين تموشنت"
+    },
+    {
+      "station": "محطة قطار برحال",
+      "municipality": "برحال",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار بئر عيسى ايادة",
+      "municipality": "عين تسرة",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار بئر الصفصاف",
+      "municipality": "وادى الفضة",
+      "wilaya": "شلف"
+    },
+    {
+      "station": "محطة قطار البيرين",
+      "municipality": "البيرين",
+      "wilaya": "الجلفة"
+    },
+    {
+      "station": "محطة قطار بئر توتة",
+      "municipality": "أولاد شبل",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار بسكرة",
+      "municipality": "بسكرة",
+      "wilaya": "بسكرة"
+    },
+    {
+      "station": "محطة قطار البليدة",
+      "municipality": "البليدة",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار برج بوعريريج",
+      "municipality": "برج بوعريريج",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار برج منايل",
+      "municipality": "برج منايل",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار بوهني",
+      "municipality": "بوهني",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار بوشقوف",
+      "municipality": "بوشقوف",
+      "wilaya": "قالمة"
+    },
+    {
+      "station": "محطة قطار بوضروة",
+      "municipality": "وادي فراغة",
+      "wilaya": "قالمة"
+    },
+    {
+      "station": "محطة قطار بودواو",
+      "municipality": "بودواو",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار بوفاريك",
+      "municipality": "بوفاريك",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار بوقرة",
+      "municipality": "بوقرة",
+      "wilaya": "تيارت"
+    },
+    {
+      "station": "محطة قطار بوغزول",
+      "municipality": "بوغزول",
+      "wilaya": "المدية"
+    },
+    {
+      "station": "محطة قطار البويرة",
+      "municipality": "البويرة",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار بوقادير",
+      "municipality": "بوقادير",
+      "wilaya": "شلف"
+    },
+    {
+      "station": "محطة قطار بوخضرة",
+      "municipality": "البوني",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة شحن بوخضرة",
+      "municipality": "بوخضرة",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار بوخالفة",
+      "municipality": "تيزي وزو",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار بوكموزة",
+      "municipality": "وادي فراغة",
+      "wilaya": "قالمة"
+    },
+    {
+      "station": "محطة قطار بوخنيفيس",
+      "municipality": "بوخنيفيس",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار بومدفع",
+      "municipality": "بومدفع",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار بومرداس",
+      "municipality": "بومرداس",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار بوطي السايح",
+      "municipality": "بوطي السايح",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار بوتليليس",
+      "municipality": "بوتليليس",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار خروبة",
+      "municipality": "حسين داي",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار شعبة اللحم",
+      "municipality": "شعبة اللحم",
+      "wilaya": "عين تموشنت"
+    },
+    {
+      "station": "محطة قطار الشهبونية",
+      "municipality": "الشهبونية",
+      "wilaya": "المدية"
+    },
+    {
+      "station": "محطة قطار شعيبة",
+      "municipality": "سيدي عمار",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار شبيطة مختار",
+      "municipality": "شبيطة مختار",
+      "wilaya": "الطارف"
+    },
+    {
+      "station": "محطة قطار الشفة",
+      "municipality": "الشفة",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار شيحاني بشير",
+      "municipality": "الشيحاني",
+      "wilaya": "الطارف"
+    },
+    {
+      "station": "محطة قطار شلف",
+      "municipality": "شلف",
+      "wilaya": "شلف"
+    },
+    {
+      "station": "محطة قطار قسنطينة",
+      "municipality": "قسنطينة",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار قورصو",
+      "municipality": "قورصو",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار الدار البيضاء",
+      "municipality": "الدار البيضاء",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار ديدوش مراد",
+      "municipality": "ديدوش مراد",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار جامعة",
+      "municipality": "جامعة",
+      "wilaya": "المغير"
+    },
+    {
+      "station": "محطة قطار جبل العنق",
+      "municipality": "بئر العاتر",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار جنين بورزق",
+      "municipality": "جنين بورزق",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار جنين مسكين",
+      "municipality": "زهانة",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار جرمة",
+      "municipality": "فسديس",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار ذراع بن خدة",
+      "municipality": "ذراع بن خدة",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار ذراع الميزان",
+      "municipality": "عمر",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار الدريعة",
+      "municipality": "الدريعة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار الذرعان",
+      "municipality": "الذرعان",
+      "wilaya": "الطارف"
+    },
+    {
+      "station": "محطة قطار العجيبة",
+      "municipality": "العجيبة",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار العفرون",
+      "municipality": "العفرون",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار سيدي حمو",
+      "municipality": "الروينة",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار العامرية",
+      "municipality": "العامرية",
+      "wilaya": "عين تموشنت"
+    },
+    {
+      "station": "محطة قطار العناصر",
+      "municipality": "العناصر",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار العنصر",
+      "municipality": "العنصر",
+      "wilaya": "جيجل"
+    },
+    {
+      "station": "محطة قطار العوينات",
+      "municipality": "العوينات",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار العطاف",
+      "municipality": "العطاف",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار الأصنام",
+      "municipality": "الأصنام",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار العلمة",
+      "municipality": "العلمة",
+      "wilaya": "سطيف"
+    },
+    {
+      "station": "محطة قطار القراح",
+      "municipality": "أولاد رحمون",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار الحجار",
+      "municipality": "الحجار",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار الحمري",
+      "municipality": "تيفاش",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار الحراش",
+      "municipality": "الحراش",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الحروش",
+      "municipality": "الحروش",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار القنطرة",
+      "municipality": "القنطرة",
+      "wilaya": "بسكرة"
+    },
+    {
+      "station": "محطة قطار الكرمة",
+      "municipality": "الكرمة",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار الخروب",
+      "municipality": "الخروب",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار القصر وادي أميزور",
+      "municipality": "القصر",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار المالح",
+      "municipality": "المالح",
+      "wilaya": "عين تموشنت"
+    },
+    {
+      "station": "محطة قطار المغير",
+      "municipality": "المغير",
+      "wilaya": "المغير"
+    },
+    {
+      "station": "محطة قطار المھير",
+      "municipality": "المهير",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار الميلية",
+      "municipality": "الميلية",
+      "wilaya": "جيجل"
+    },
+    {
+      "station": "محطة قطار المحقن",
+      "municipality": "آرزيو",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار الوطاية",
+      "municipality": "لوطاية",
+      "wilaya": "بسكرة"
+    },
+    {
+      "station": "محطة قطار أمجاز الدشيش",
+      "municipality": "أمجاز الدشيش",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار السانية",
+      "municipality": "السانية",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار فرناكة",
+      "municipality": "فرناكة",
+      "wilaya": "مستغانم"
+    },
+    {
+      "station": "محطة قطار فرندة",
+      "municipality": "عين كرمس",
+      "wilaya": "تيارت"
+    },
+    {
+      "station": "محطة قطار القاريطة",
+      "municipality": "سيدي الشحمي",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار قديل",
+      "municipality": "قديل",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار جسر قسنطينة",
+      "municipality": "جسر قسنطينة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار حي القصب",
+      "municipality": "السانية",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار حي الصباح",
+      "municipality": "سيدي الشحمي",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار حمادي كرومة",
+      "municipality": "حمادي كرومة",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار حامة بوزيان",
+      "municipality": "حامة بوزيان",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار حاسي عامر",
+      "municipality": "حاسي بونيف",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار حاسي بن عقبة",
+      "municipality": "حاسي بن عقبة",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار حاسي بونيف",
+      "municipality": "حاسي بونيف",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار حاسى الغلة",
+      "municipality": "حاسي الغلة",
+      "wilaya": "عين تموشنت"
+    },
+    {
+      "station": "محطة قطار حاسى فدول",
+      "municipality": "حاسي فدول",
+      "wilaya": "الجلفة"
+    },
+    {
+      "station": "محطة قطار حاسي مماش",
+      "municipality": "حاسي مماش",
+      "wilaya": "مستغانم"
+    },
+    {
+      "station": "محطة قطار حاسي مفسوخ",
+      "municipality": "حاسي مفسوخ",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار الحسينية",
+      "municipality": "الحسينية",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار حسين داي",
+      "municipality": "حسين داي",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار إغزار أمقران",
+      "municipality": "أوزلاقن",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار إمامة",
+      "municipality": "المنصورة",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار يسر",
+      "municipality": "يسر",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار جيجل",
+      "municipality": "جيجل",
+      "wilaya": "جيجل"
+    },
+    {
+      "station": "محطة قطار قادرية",
+      "municipality": "قادرية",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار كاف النعجة",
+      "municipality": "تيزي وزو",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار كاف صالح",
+      "municipality": "ديدوش مراد",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار الخضارة",
+      "municipality": "الخضارة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار خميس مليانة",
+      "municipality": "خميس مليانة",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار الكويف",
+      "municipality": "الكويف",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار الإقامة الجامعية مداقين محمد",
+      "municipality": "سوق أهراس",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار الأخضرية",
+      "municipality": "الأخضرية",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار لوطا",
+      "municipality": "تيمزريت",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار متيليلي",
+      "municipality": "الأغواط",
+      "wilaya": "الأغواط"
+    },
+    {
+      "station": "محطة قطار مغنية",
+      "municipality": "مغنية",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار منبع الغزلان",
+      "municipality": "لوطاية",
+      "wilaya": "بسكرة"
+    },
+    {
+      "station": "محطة قطار المنصورة",
+      "municipality": "المنصورة",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار مزغران",
+      "municipality": "مزغران",
+      "wilaya": "مستغانم"
+    },
+    {
+      "station": "محطة قطار مداوروش",
+      "municipality": "مداوروش",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار المشرية",
+      "municipality": "المشرية",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار المشروحة",
+      "municipality": "المشروحة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار المجاز",
+      "municipality": "المسيلة",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار مجاز الصفاء",
+      "municipality": "مجاز الصفاء",
+      "wilaya": "قالمة"
+    },
+    {
+      "station": "محطة قطار مسرغين",
+      "municipality": "مسرغين",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار مغرار",
+      "municipality": "مغرار",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار المحمدية",
+      "municipality": "المحمدية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار مرسط",
+      "municipality": "مرسط",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار مستغانم",
+      "municipality": "مستغانم",
+      "wilaya": "مستغانم"
+    },
+    {
+      "station": "محطة قطار مولاى سليسن",
+      "municipality": "مولاي سليسن",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار موزاية",
+      "municipality": "موزاية",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار المسيلة",
+      "municipality": "المسيلة",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار النعامة",
+      "municipality": "النعامة",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار الناصرية",
+      "municipality": "الناصرية",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار عقاز",
+      "municipality": "عقاز",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار وهران",
+      "municipality": "وهران",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار وادي عيسي",
+      "municipality": "تيزي وزو",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار وادي عيسي الجامعة",
+      "municipality": "تيزي وزو",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار وادي الشوك",
+      "municipality": "الزعرورية",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار وادي الداموس",
+      "municipality": "وادي الكبريت",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار وادى الجمعة",
+      "municipality": "واد الجمعة",
+      "wilaya": "غليزان"
+    },
+    {
+      "station": "محطة قطار وادي الفضة",
+      "municipality": "وادي الفضة",
+      "wilaya": "شلف"
+    },
+    {
+      "station": "محطة قطار وادي فراغة",
+      "municipality": "وادي فراغة",
+      "wilaya": "قالمة"
+    },
+    {
+      "station": "محطة قطار وادى غير",
+      "municipality": "وادي غير",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار وادي الكبريت",
+      "municipality": "وادي الكبريت",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار وادي مغراس",
+      "municipality": "عين زانة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار وادي ارهيو",
+      "municipality": "وادي ارهيو",
+      "wilaya": "غليزان"
+    },
+    {
+      "station": "محطة قطار وادي سلي",
+      "municipality": "وادي سلي",
+      "wilaya": "شلف"
+    },
+    {
+      "station": "محطة قطار وادي السمار",
+      "municipality": "وادي السمار",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار وادي التين",
+      "municipality": "فرناكة",
+      "wilaya": "مستغانم"
+    },
+    {
+      "station": "محطة قطار وادي تليلات",
+      "municipality": "وادي تليلات",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار وادي زياد",
+      "municipality": "برحال",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار وادي الزيتون",
+      "municipality": "صبرة",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار الونزة",
+      "municipality": "الونزة",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار أولاد علي",
+      "municipality": "عين البرد",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار أولاد عمار",
+      "municipality": "أولاد عمار",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار أولاد بن زيان",
+      "municipality": "بني مستار",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار أولاد ضياء",
+      "municipality": "عين زانة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار أولاد ميمون",
+      "municipality": "أولاد ميمون",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار أولاد رحمون",
+      "municipality": "أولاد رحمون",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار أم الذروع",
+      "municipality": "أم الذروع",
+      "wilaya": "شلف"
+    },
+    {
+      "station": "محطة قطار أم البواقي",
+      "municipality": "أم البواقي",
+      "wilaya": "أم البواقي"
+    },
+    {
+      "station": "محطة قطار باستور",
+      "municipality": "تلمسان",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار رمضان جمال",
+      "municipality": "رمضان جمال",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار رأس الماء",
+      "municipality": "رأس الماء",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار رأس الوادي",
+      "municipality": "تكستار",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار رجم دموش",
+      "municipality": "رجم دموش",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار الرغاية الصناعية",
+      "municipality": "الرغاية",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الرغاية",
+      "municipality": "الرغاية",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار رقوش أحمد",
+      "municipality": "الشيحاني",
+      "wilaya": "الطارف"
+    },
+    {
+      "station": "محطة قطار غليزان",
+      "municipality": "غليزان",
+      "wilaya": "غليزان"
+    },
+    {
+      "station": "محطة قطار الرويبة",
+      "municipality": "الرويبة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الرويبة سوناكوم",
+      "municipality": "الرويبة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الرويبة الصناعية",
+      "municipality": "الرويبة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الروينة",
+      "municipality": "الروينة",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار صبرة",
+      "municipality": "صبرة",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار الصحاورية",
+      "municipality": "المحمدية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار سحقي احمد",
+      "municipality": "صالح بوالشعور",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار سعيدة",
+      "municipality": "سعيدة",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار صالح بو الشعور",
+      "municipality": "صالح بوالشعور",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار سطيف",
+      "municipality": "سطيف",
+      "wilaya": "سطيف"
+    },
+    {
+      "station": "محطة قطار السطارة",
+      "municipality": "السطارة",
+      "wilaya": "جيجل"
+    },
+    {
+      "station": "محطة قطار سي مصطفى",
+      "municipality": "سي مصطفى",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار سيدي عبد العزيز",
+      "municipality": "سيدي عبد العزيز",
+      "wilaya": "جيجل"
+    },
+    {
+      "station": "محطة قطار سيدي عبد الله",
+      "municipality": "المعالمة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار سيدي مخلوف",
+      "municipality": "سيدي مخلوف",
+      "wilaya": "الأغواط"
+    },
+    {
+      "station": "محطة قطار سيدي عبيد",
+      "municipality": "سيدي عبد المومن",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار سيدي عاشور",
+      "municipality": "البوني",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار سيدي عيش",
+      "municipality": "سيدي عيش",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار سيدي على بن يوب",
+      "municipality": "سيدي على بن يوب",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار سيدي عمار",
+      "municipality": "سيدي عمار",
+      "wilaya": "عنابة"
+    },
+    {
+      "station": "محطة قطار سيدي بادر",
+      "municipality": "ويلان",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار سيدي بلعباس",
+      "municipality": "سيدي بلعباس",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار سيدي بن زرقة",
+      "municipality": "سيدي عبد المومن",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار سيدي بوعبيدة",
+      "municipality": "العطاف",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار سيدي إبراهيم",
+      "municipality": "سيدي إبراهيم",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار سيدي الهميسي",
+      "municipality": "أولاد مؤمن",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار سيدي خالد",
+      "municipality": "سيدي خالد",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار سيدي لعجال",
+      "municipality": "سيدي لعجال",
+      "wilaya": "الجلفة"
+    },
+    {
+      "station": "محطة قطار سيدي لحسن",
+      "municipality": "سيدي لحسن",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار سيدي الأخضر",
+      "municipality": "سيدي الأخضر",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار سيدي معروف",
+      "municipality": "سيدي الشحمي",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار سيدي مبروك",
+      "municipality": "قسنطينة",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار سيدي مجاهد",
+      "municipality": "سيدي مجاهد",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار سيدي مزغيش",
+      "municipality": "سيدي مزغيش",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار سيدي يحي",
+      "municipality": "العوينات",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار سيق",
+      "municipality": "سيق",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار سكيكدة",
+      "municipality": "سكيكدة",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار سوق أهراس",
+      "municipality": "سوق أهراس",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار سوق الحد",
+      "municipality": "سوق الحد",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار طابية",
+      "municipality": "طابية",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار تاجنانت",
+      "municipality": "تاجنانت",
+      "wilaya": "ميلة"
+    },
+    {
+      "station": "محطة قطار تادمايت",
+      "municipality": "تادمايت",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار طاكوكا",
+      "municipality": "ويلان",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار تقريتس سدوق",
+      "municipality": "سوق أوفلة",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار تمالوس",
+      "municipality": "تمالوس",
+      "wilaya": "سكيكدة"
+    },
+    {
+      "station": "محطة قطار طارجة",
+      "municipality": "سوق أهراس",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار تازمالت",
+      "municipality": "تازمالت",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار تبسة",
+      "municipality": "تبسة",
+      "wilaya": "تبسة"
+    },
+    {
+      "station": "محطة قطار تلاغ",
+      "municipality": "تلاغ",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار التلاغمة",
+      "municipality": "التلاغمة",
+      "wilaya": "ميلة"
+    },
+    {
+      "station": "محطة قطار تسالة المرجة",
+      "municipality": "الدويرة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الثنية",
+      "municipality": "الثنية",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار تجلابين",
+      "municipality": "تجلابين",
+      "wilaya": "بومرداس"
+    },
+    {
+      "station": "محطة قطار تيمزريت الماتن",
+      "municipality": "تيمزريت",
+      "wilaya": "بجاية"
+    },
+    {
+      "station": "محطة قطار تيوت",
+      "municipality": "تيوت",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار تيسمسيلت",
+      "municipality": "تيسمسيلت",
+      "wilaya": "تيسمسيلت"
+    },
+    {
+      "station": "محطة قطار تيزي وزو",
+      "municipality": "تيزي وزو",
+      "wilaya": "تيزي وزو"
+    },
+    {
+      "station": "محطة قطار تلمسان",
+      "municipality": "تلمسان",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار توغزة",
+      "municipality": "الشرفة",
+      "wilaya": "البويرة"
+    },
+    {
+      "station": "محطة قطار تقرت",
+      "municipality": "تقرت",
+      "wilaya": "تقرت"
+    },
+    {
+      "station": "محطة قطار تراليمات",
+      "municipality": "سيدي مجاهد",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار تويلري",
+      "municipality": "الحنانشة",
+      "wilaya": "سوق أهراس"
+    },
+    {
+      "station": "محطة قطار سيدي عبد الله الجامعة",
+      "municipality": "المعالمة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار الجامعة",
+      "municipality": "المنصورة",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار جامعة الحاج لخضر",
+      "municipality": "باتنة",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار جامعة مصطفى بن بو لعيد",
+      "municipality": "فسديس",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار يعلو",
+      "municipality": "بوهني",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار يلل",
+      "municipality": "يلل",
+      "wilaya": "غليزان"
+    },
+    {
+      "station": "محطة قطار يوب",
+      "municipality": "يوب",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار زهانة",
+      "municipality": "زهانة",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار زلبون",
+      "municipality": "بني مستار",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار زرالدة",
+      "municipality": "زرالدة",
+      "wilaya": "الجزائر"
+    },
+    {
+      "station": "محطة قطار زيغود يوسف",
+      "municipality": "زيغود يوسف",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار العبادلة",
+      "municipality": "العبادلة",
+      "wilaya": "بشار"
+    },
+    {
+      "station": "محطة قطار عين البية",
+      "municipality": "عين البية",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار عين الحجادي",
+      "municipality": "تيوت",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار عين الحجر",
+      "municipality": "عين الحجر",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار العقيد عباس",
+      "municipality": "مغنية",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار أرزيو القديمة",
+      "municipality": "أرزيو",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار حاسي المدني",
+      "municipality": "الخيثر",
+      "wilaya": "البيض"
+    },
+    {
+      "station": "محطة قطار السد",
+      "municipality": "المحمدية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار قرقوق",
+      "municipality": "المحمدية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار بشار العابر للصحراء",
+      "municipality": "بشار",
+      "wilaya": "بشار"
+    },
+    {
+      "station": "محطة قطار بن باديس",
+      "municipality": "بن باديس",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار برهوم",
+      "municipality": "برهوم",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار بئر العرش",
+      "municipality": "بئر العرش",
+      "wilaya": "سطيف"
+    },
+    {
+      "station": "محطة قطار بير سينية",
+      "municipality": "البيوض",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار بوحنيفية",
+      "municipality": "بوحنيفية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار بوغلابة",
+      "municipality": "عين الصفراء",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار بوقطب",
+      "municipality": "الخيثر",
+      "wilaya": "البيض"
+    },
+    {
+      "station": "محطة قطار بوراشد",
+      "municipality": "سيدي أحمد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار الشيخ بن يحيى",
+      "municipality": "العطاف",
+      "wilaya": "عين الدفلى"
+    },
+    {
+      "station": "محطة قطار ضاية الكرش",
+      "municipality": "جنين بورزق",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار ذراع الصاع",
+      "municipality": "مغرار",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار اليشير",
+      "municipality": "اليشير",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار البيضة",
+      "municipality": "سيدي أحمد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار البيوض القديمة",
+      "municipality": "البيوض",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار البيوض",
+      "municipality": "البيوض",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار قمور",
+      "municipality": "العناصر",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار القيطنة",
+      "municipality": "القيطنة",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار الحصيبة",
+      "municipality": "الحصيبة",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار حرشاية",
+      "municipality": "النعامة",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار الخيثر",
+      "municipality": "الخيثر",
+      "wilaya": "البيض"
+    },
+    {
+      "station": "محطة قطار فروحة",
+      "municipality": "فروحة",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار غريس",
+      "municipality": "غريس",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار حسين",
+      "municipality": "حسين",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار حمام ربي",
+      "municipality": "أولاد خالد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار حاسي الهواري",
+      "municipality": "بشار",
+      "wilaya": "بشار"
+    },
+    {
+      "station": "محطة قطار الغزوات",
+      "municipality": "الغزوات",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار حجرة مقيل",
+      "municipality": "جنين بورزق",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار حمام أولاد يلس",
+      "municipality": "مزلوق",
+      "wilaya": "سطيف"
+    },
+    {
+      "station": "محطة قطار القنادسة",
+      "municipality": "القنادسة",
+      "wilaya": "بشار"
+    },
+    {
+      "station": "محطة قطار خلف الله",
+      "municipality": "سيدي أحمد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار خبازة",
+      "municipality": "البيوض",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار المقطع",
+      "municipality": "مرسى الحجاج",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار مقرة",
+      "municipality": "مقرة",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار المحمدية الدولة",
+      "municipality": "المحمدية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار ميكاليس",
+      "municipality": "عين الصفراء",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار مرسى الحجاج",
+      "municipality": "مرسى الحجاج",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار مزلوق",
+      "municipality": "مزلوق",
+      "wilaya": "سطيف"
+    },
+    {
+      "station": "محطة قطار مقطع دلي",
+      "municipality": "النعامة",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار مصباح",
+      "municipality": "الخيثر",
+      "wilaya": "البيض"
+    },
+    {
+      "station": "محطة قطار مولاي عبد القادر",
+      "municipality": "سيدي أحمد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار أنسيغة",
+      "municipality": "المغير",
+      "wilaya": "المغير"
+    },
+    {
+      "station": "محطة قطار ندرومة",
+      "municipality": "ندرومة",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار العقلات",
+      "municipality": "مغرار",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار وادي جر",
+      "municipality": "واد جر",
+      "wilaya": "البليدة"
+    },
+    {
+      "station": "محطة قطار وادي الشولي",
+      "municipality": "الواد الأخضر",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار وادي حميم",
+      "municipality": "الخروب",
+      "wilaya": "قسنطينة"
+    },
+    {
+      "station": "محطة قطار وادي تاغية",
+      "municipality": "وادي تاغية",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار أولاد دراج",
+      "municipality": "أولاد دراج",
+      "wilaya": "المسيلة"
+    },
+    {
+      "station": "محطة قطار أولاد سيدي إبراهيم",
+      "municipality": "أولاد سيدي إبراهيم",
+      "wilaya": "برج بوعريريج"
+    },
+    {
+      "station": "محطة قطار أولاد زواي",
+      "municipality": "أولاد زواي",
+      "wilaya": "أم البواقي"
+    },
+    {
+      "station": "محطة قطار أوماش",
+      "municipality": "أوماش",
+      "wilaya": "بسكرة"
+    },
+    {
+      "station": "محطة قطار الصنوبر",
+      "municipality": "الحصيبة",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار رباحية",
+      "municipality": "أولاد خالد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار رزاينة",
+      "municipality": "البيوض",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار رويبة(مغرار)",
+      "municipality": "مغرار",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار بطيوة",
+      "municipality": "بطيوة",
+      "wilaya": "وهران"
+    },
+    {
+      "station": "محطة قطار سعيدة القديمة",
+      "municipality": "سعيدة",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار سقانة",
+      "municipality": "سقانة",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار سيدي اعمر",
+      "municipality": "سيدي اعمر",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار سيدي بوبكر",
+      "municipality": "سيدي بوبكر",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار سيدي حمادوش",
+      "municipality": "سيدي حمادوش",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار السواني",
+      "municipality": "السواني",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار اسطيل",
+      "municipality": "اسطيل",
+      "wilaya": "المغير"
+    },
+    {
+      "station": "محطة قطار تافراوة",
+      "municipality": "سيدي أحمد",
+      "wilaya": "سعيدة"
+    },
+    {
+      "station": "محطة قطار تافامان",
+      "municipality": "شيطوان بليلة",
+      "wilaya": "سيدي بلعباس"
+    },
+    {
+      "station": "محطة قطار ثنية الغنم",
+      "municipality": "المشرية",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار تيتن يحي",
+      "municipality": "عين تالوت",
+      "wilaya": "تلمسان"
+    },
+    {
+      "station": "محطة قطار تيلاطو",
+      "municipality": "تيلاطو",
+      "wilaya": "باتنة"
+    },
+    {
+      "station": "محطة قطار تين براهيم",
+      "municipality": "الخيثر",
+      "wilaya": "البيض"
+    },
+    {
+      "station": "محطة قطار تيركونت",
+      "municipality": "عين الصفراء",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار تيزي",
+      "municipality": "تيزي",
+      "wilaya": "معسكر"
+    },
+    {
+      "station": "محطة قطار تويفزة",
+      "municipality": "النعامة",
+      "wilaya": "النعامة"
+    },
+    {
+      "station": "محطة قطار سويقة",
+      "municipality": "النعامة",
+      "wilaya": "النعامة"
+    }
+  ],
+  "meta": {
+    "title": "محطات القطار في الجزائر - Free Download",
+    "description": "قائمة محطات السكك الحديدية في الجزائر مع البلدية والولاية التي تقع فيها كل محطة. Contains 372 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "محطات القطار في الجزائر | ListBase",
+    "seo_description": "Download محطات القطار في الجزائر — 372 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 372 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_محطات_القطار_في_الجزائر"
+    ]
+  }
+}
