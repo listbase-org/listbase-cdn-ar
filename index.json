@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-02T02:17:43.277Z",
-  "total_datasets": 579,
-  "total_records": 157939,
+  "generated": "2026-12-02T02:17:52.360Z",
+  "total_datasets": 580,
+  "total_records": 158622,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 42
+      "dataset_count": 43
     },
     {
       "id": "units",
@@ -15766,6 +15766,29 @@
         "xlsx": {
           "name": "ar-mahattat-alqitar-aljazair_AR.xlsx",
           "size": 16551
+        }
+      }
+    },
+    {
+      "id": "ar-mahattat-alsikak-alhadidiya-misr",
+      "name": "محطات السكك الحديدية في مصر",
+      "category": "transport",
+      "record_count": 683,
+      "columns": [
+        "station",
+        "line"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_محطات_السكك_الحديدية_في_مصر",
+      "updated": "2026-12",
+      "size": 98121,
+      "files": {
+        "csv": {
+          "name": "ar-mahattat-alsikak-alhadidiya-misr_AR.csv",
+          "size": 65769
+        },
+        "xlsx": {
+          "name": "ar-mahattat-alsikak-alhadidiya-misr_AR.xlsx",
+          "size": 20960
         }
       }
     },
