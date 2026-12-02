@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-02T02:17:52.360Z",
-  "total_datasets": 580,
-  "total_records": 158622,
+  "generated": "2026-12-02T02:18:01.913Z",
+  "total_datasets": 581,
+  "total_records": 158835,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 77
+      "dataset_count": 78
     },
     {
       "id": "food",
@@ -3188,6 +3188,31 @@
         "xlsx": {
           "name": "ar-sa-riyadh-bunuk_AR.xlsx",
           "size": 9227
+        }
+      }
+    },
+    {
+      "id": "ar-sharikat-alsuq-almaliya-alsaudia-tadawul",
+      "name": "الشركات المدرجة في السوق المالية السعودية (تداول)",
+      "category": "finance",
+      "record_count": 213,
+      "columns": [
+        "code",
+        "company",
+        "trading_name",
+        "sector"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_شركات_السوق_المالية_السعودية_(تداول)",
+      "updated": "2026-12",
+      "size": 43893,
+      "files": {
+        "csv": {
+          "name": "ar-sharikat-alsuq-almaliya-alsaudia-tadawul_AR.csv",
+          "size": 23711
+        },
+        "xlsx": {
+          "name": "ar-sharikat-alsuq-almaliya-alsaudia-tadawul_AR.xlsx",
+          "size": 15028
         }
       }
     },
