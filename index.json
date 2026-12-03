@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-03T02:14:54.795Z",
-  "total_datasets": 583,
-  "total_records": 158867,
+  "generated": "2026-12-03T02:15:05.008Z",
+  "total_datasets": 584,
+  "total_records": 158956,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -844,6 +844,32 @@
         "xlsx": {
           "name": "ar-sharikat-altamin-alsaudia_AR.xlsx",
           "size": 7994
+        }
+      }
+    },
+    {
+      "id": "ar-sharikat-intaj-albitrol-walghaz-misr",
+      "name": "شركات إنتاج النفط والغاز الطبيعي في مصر ومناطق الامتياز",
+      "category": "economy",
+      "record_count": 89,
+      "columns": [
+        "company",
+        "concession_area",
+        "partner",
+        "legislation",
+        "notes"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_شركات_إنتاج_النفط_والغاز_الطبيعي_(مصر)",
+      "updated": "2026-12",
+      "size": 44647,
+      "files": {
+        "csv": {
+          "name": "ar-sharikat-intaj-albitrol-walghaz-misr_AR.csv",
+          "size": 32294
+        },
+        "xlsx": {
+          "name": "ar-sharikat-intaj-albitrol-walghaz-misr_AR.xlsx",
+          "size": 14614
         }
       }
     },
