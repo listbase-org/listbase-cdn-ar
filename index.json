@@ -1,12 +1,12 @@
 {
   "lang": "ar",
-  "generated": "2026-12-02T02:18:01.913Z",
-  "total_datasets": 581,
-  "total_records": 158835,
+  "generated": "2026-12-03T02:14:44.394Z",
+  "total_datasets": 582,
+  "total_records": 158854,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -102,6 +102,31 @@
     }
   ],
   "datasets": [
+    {
+      "id": "ar-almaahid-altiqniya-alfilahiya-almaghrib",
+      "name": "المعاهد التقنية الفلاحية في المغرب وتخصصاتها",
+      "category": "agriculture",
+      "record_count": 19,
+      "columns": [
+        "institute",
+        "specialized_technician_programs",
+        "technician_programs",
+        "qualification_programs"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/الزراعة_في_المغرب",
+      "updated": "2026-12",
+      "size": 8044,
+      "files": {
+        "csv": {
+          "name": "ar-almaahid-altiqniya-alfilahiya-almaghrib_AR.csv",
+          "size": 3231
+        },
+        "xlsx": {
+          "name": "ar-almaahid-altiqniya-alfilahiya-almaghrib_AR.xlsx",
+          "size": 7746
+        }
+      }
+    },
     {
       "id": "ar-altumur-fi-alsaudia",
       "name": "أشهر أنواع التمور في السعودية",

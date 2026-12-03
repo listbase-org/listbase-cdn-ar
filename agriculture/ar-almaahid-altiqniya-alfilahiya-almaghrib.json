@@ -1,0 +1,160 @@
+{
+  "id": "ar-almaahid-altiqniya-alfilahiya-almaghrib",
+  "name": "المعاهد التقنية الفلاحية في المغرب وتخصصاتها",
+  "title": "المعاهد التقنية الفلاحية في المغرب وتخصصاتها",
+  "description": "قائمة معاهد التكوين المهني الفلاحي في المغرب (المعاهد التقنية الفلاحية ومعاهد التقنيين المتخصصين) مع الشعب المتاحة في مستويات التقني المتخصص والتقني والتأهيل.",
+  "category": "agriculture",
+  "source": "https://ar.wikipedia.org/wiki/الزراعة_في_المغرب",
+  "source_url": "https://ar.wikipedia.org/wiki/الزراعة_في_المغرب",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "institute",
+      "label": "Institute",
+      "type": "string"
+    },
+    {
+      "key": "specialized_technician_programs",
+      "label": "Specialized Technician Programs",
+      "type": "string"
+    },
+    {
+      "key": "technician_programs",
+      "label": "Technician Programs",
+      "type": "string"
+    },
+    {
+      "key": "qualification_programs",
+      "label": "Qualification Programs",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "institute": "المعهد التقني الفلاحي بن خليل خنيفرة",
+      "specialized_technician_programs": "",
+      "technician_programs": "البستنة",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "المعهد التقني الفلاحي مشرع بلقصيري",
+      "specialized_technician_programs": "",
+      "technician_programs": "البستنة",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "المعهد التقني الفلاحي بخميس متوح",
+      "specialized_technician_programs": "",
+      "technician_programs": "البستنة",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "المعهد التقني الفلاحي بساحل بوطاهر تاونات",
+      "specialized_technician_programs": "",
+      "technician_programs": "البستنة",
+      "qualification_programs": "الزراعات المتعددة والإنتاج الحيواني"
+    },
+    {
+      "institute": "المعهد التقني الفلاحي بكلميم",
+      "specialized_technician_programs": "",
+      "technician_programs": "البستنة تربية الماشية",
+      "qualification_programs": "الزراعات المتعددة وتربية المواشي"
+    },
+    {
+      "institute": "المعهد التقني الفلاحي بتيفلت",
+      "specialized_technician_programs": "",
+      "technician_programs": "تربية الأبقار والأغنام والماعز",
+      "qualification_programs": "الزراعات المتعددة وتربية المواشي"
+    },
+    {
+      "institute": "المعهد التقني الفلاحي بعين تاوجطاط",
+      "specialized_technician_programs": "",
+      "technician_programs": "تربية الأبقار والأغنام والماعز",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "المعهد التقني الفلاحي واد امليل تازة",
+      "specialized_technician_programs": "",
+      "technician_programs": "الزراعات المتعددة وتربية المواشي",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "المعهد التقني الفلاحي بحمعة سحيم",
+      "specialized_technician_programs": "",
+      "technician_programs": "الزراعات المتعددة وتربية المواشي",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة الفقيه بن صالح",
+      "specialized_technician_programs": "تربية الحيوانات المجترة تقني تجاري في الإنتاج والتسويق البستني صناعة الحليب",
+      "technician_programs": "البستنة",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة الرشيدية",
+      "specialized_technician_programs": "تقني تجاري في الإنتاج والتسويق البستني",
+      "technician_programs": "البستنة",
+      "qualification_programs": "الأشجار المثمرة"
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة العرائش",
+      "specialized_technician_programs": "",
+      "technician_programs": "",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة بالزرايب بركان",
+      "specialized_technician_programs": "تسويق المدخلات الفلاحية",
+      "technician_programs": "",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة بتمارة",
+      "specialized_technician_programs": "الصناعات الغذائية تقني تجاري في الإنتاج والتسويق البستني",
+      "technician_programs": "",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في البستنة مكناس",
+      "specialized_technician_programs": "تسويق المدخلات الفلاحية تقني تجاري في مواد الإنتاج الفلاحي",
+      "technician_programs": "",
+      "qualification_programs": "الأشجار المثمرة"
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في البستنة والتسويق أيت ملول",
+      "specialized_technician_programs": "",
+      "technician_programs": "",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة بالسويهلة مراكش",
+      "specialized_technician_programs": "تسويق المدخلات الفلاحية تربية الدواجن تدبير المقاولات الفلاحية",
+      "technician_programs": "",
+      "qualification_programs": "إنتاج الخضروات"
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الفلاحة بأولاد تايمة",
+      "specialized_technician_programs": "تسويق المدخلات الفلاحية تدبير المقاولات الفلاحية",
+      "technician_programs": "البستنة",
+      "qualification_programs": ""
+    },
+    {
+      "institute": "معهد التقنيين المتخصصين في الميكنة الفلاحية والتجهيز القروي ببوقنادل بسلا",
+      "specialized_technician_programs": "الكهروميكانيك الهيدروليك القروية والري",
+      "technician_programs": "التجهيزات الفلاحية",
+      "qualification_programs": ""
+    }
+  ],
+  "meta": {
+    "title": "المعاهد التقنية الفلاحية في المغرب وتخصصاتها - Free Download",
+    "description": "قائمة معاهد التكوين المهني الفلاحي في المغرب (المعاهد التقنية الفلاحية ومعاهد التقنيين المتخصصين) مع الشعب المتاحة في مستويات التقني المتخصص والتقني والتأهيل. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "المعاهد التقنية الفلاحية في المغرب وتخصصاتها | ListBase",
+    "seo_description": "Download المعاهد التقنية الفلاحية في المغرب وتخصصاتها — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/الزراعة_في_المغرب"
+    ]
+  }
+}
