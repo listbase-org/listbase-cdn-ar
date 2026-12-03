@@ -1,0 +1,106 @@
+{
+  "id": "ar-marakiz-albuhuth-alziraiya-aljamiat-aliraqiya",
+  "name": "مراكز ووحدات البحوث الزراعية في الجامعات العراقية",
+  "title": "مراكز ووحدات البحوث الزراعية في الجامعات العراقية",
+  "description": "مراكز ومحطات ووحدات البحث الزراعي والبيطري التابعة للجامعات العراقية مع الجامعة والكلية التابعة لها.",
+  "category": "agriculture",
+  "source": "https://ar.wikipedia.org/wiki/الزراعة_في_العراق",
+  "source_url": "https://ar.wikipedia.org/wiki/الزراعة_في_العراق",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "university",
+      "label": "University",
+      "type": "string"
+    },
+    {
+      "key": "research_unit",
+      "label": "Research Unit",
+      "type": "string"
+    },
+    {
+      "key": "college",
+      "label": "College",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "university": "جامعة بغداد",
+      "research_unit": "وحدة الامراض المشتركة بين الانسان والحيوان",
+      "college": "الطب البيطري"
+    },
+    {
+      "university": "جامعة بغداد",
+      "research_unit": "وحدة المكافحة الاحيائية",
+      "college": "الزراعة"
+    },
+    {
+      "university": "جامعة بغداد",
+      "research_unit": "وحدة بحوث النباتات الطبية",
+      "college": "الزراعة"
+    },
+    {
+      "university": "جامعة بغداد",
+      "research_unit": "وحدة ابحاث النخيل",
+      "college": "الزراعة"
+    },
+    {
+      "university": "جامعة البصرة",
+      "research_unit": "مركز أبحاث النخيل والتمور",
+      "college": ""
+    },
+    {
+      "university": "جامعة البصرة",
+      "research_unit": "وحدة النباتات الطبية والعطرية",
+      "college": "الزراعة"
+    },
+    {
+      "university": "جامعة القادسية",
+      "research_unit": "مركز الخيول العربية الأصيلة",
+      "college": ""
+    },
+    {
+      "university": "جامعة القادسية",
+      "research_unit": "وحدة بحوث الامراض المشتركة",
+      "college": "الطب البيطري"
+    },
+    {
+      "university": "جامعة كربلاء",
+      "research_unit": "وحدة ابحاث الرزازة وغربي الفرات",
+      "college": "العلوم"
+    },
+    {
+      "university": "جامعة المثنى",
+      "research_unit": "محطة الابحاث الزراعية الأولى",
+      "college": "الزراعة"
+    },
+    {
+      "university": "جامعة المثنى",
+      "research_unit": "محطة الأبحاث الزراعية الثانية",
+      "college": "الزراعة"
+    },
+    {
+      "university": "الجامعة التقنية الشمالية",
+      "research_unit": "وحدة بحوث القطن",
+      "college": "التقنية الزراعية"
+    },
+    {
+      "university": "جامعة الموصل",
+      "research_unit": "مركز بحوث الزراعة",
+      "college": ""
+    }
+  ],
+  "meta": {
+    "title": "مراكز ووحدات البحوث الزراعية في الجامعات العراقية - Free Download",
+    "description": "مراكز ومحطات ووحدات البحث الزراعي والبيطري التابعة للجامعات العراقية مع الجامعة والكلية التابعة لها. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "مراكز ووحدات البحوث الزراعية في الجامعات العراقية | ListBase",
+    "seo_description": "Download مراكز ووحدات البحوث الزراعية في الجامعات العراقية — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/الزراعة_في_العراق"
+    ]
+  }
+}

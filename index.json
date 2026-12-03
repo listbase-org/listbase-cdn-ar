@@ -1,12 +1,12 @@
 {
   "lang": "ar",
-  "generated": "2026-12-03T02:14:44.394Z",
-  "total_datasets": 582,
-  "total_records": 158854,
+  "generated": "2026-12-03T02:14:54.795Z",
+  "total_datasets": 583,
+  "total_records": 158867,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -218,6 +218,30 @@
         "xlsx": {
           "name": "ar-intaj-altumur-aliraq_AR.xlsx",
           "size": 7018
+        }
+      }
+    },
+    {
+      "id": "ar-marakiz-albuhuth-alziraiya-aljamiat-aliraqiya",
+      "name": "مراكز ووحدات البحوث الزراعية في الجامعات العراقية",
+      "category": "agriculture",
+      "record_count": 13,
+      "columns": [
+        "university",
+        "research_unit",
+        "college"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/الزراعة_في_العراق",
+      "updated": "2026-12",
+      "size": 4187,
+      "files": {
+        "csv": {
+          "name": "ar-marakiz-albuhuth-alziraiya-aljamiat-aliraqiya_AR.csv",
+          "size": 1283
+        },
+        "xlsx": {
+          "name": "ar-marakiz-albuhuth-alziraiya-aljamiat-aliraqiya_AR.xlsx",
+          "size": 7259
         }
       }
     },
