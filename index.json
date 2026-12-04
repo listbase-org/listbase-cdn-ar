@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-03T02:15:05.008Z",
-  "total_datasets": 584,
-  "total_records": 158956,
+  "generated": "2026-12-04T02:09:43.004Z",
+  "total_datasets": 585,
+  "total_records": 159022,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -1261,6 +1261,31 @@
         "xlsx": {
           "name": "ar-aflam-misriya-2010_AR.xlsx",
           "size": 8967
+        }
+      }
+    },
+    {
+      "id": "ar-alaflam-alakthar-dakhlan-alsaudia",
+      "name": "الأفلام الأعلى إيرادًا في دور السينما السعودية",
+      "category": "entertainment",
+      "record_count": 66,
+      "columns": [
+        "rank",
+        "film",
+        "revenue_usd",
+        "year"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_أعلى_الأفلام_دخلا_في_السعودية",
+      "updated": "2026-12",
+      "size": 10122,
+      "files": {
+        "csv": {
+          "name": "ar-alaflam-alakthar-dakhlan-alsaudia_AR.csv",
+          "size": 3098
+        },
+        "xlsx": {
+          "name": "ar-alaflam-alakthar-dakhlan-alsaudia_AR.xlsx",
+          "size": 9002
         }
       }
     },

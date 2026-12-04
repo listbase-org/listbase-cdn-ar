@@ -1,0 +1,442 @@
+{
+  "id": "ar-alaflam-alakthar-dakhlan-alsaudia",
+  "name": "الأفلام الأعلى إيرادًا في دور السينما السعودية",
+  "title": "الأفلام الأعلى إيرادًا في دور السينما السعودية",
+  "description": "قائمة الأفلام الأعلى إيرادًا في شباك التذاكر السعودي منذ إعادة افتتاح دور السينما في المملكة عام 2018، مع الإيرادات بالدولار الأمريكي وسنة العرض.",
+  "category": "entertainment",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_أعلى_الأفلام_دخلا_في_السعودية",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_أعلى_الأفلام_دخلا_في_السعودية",
+  "updated": "2026-12",
+  "record_count": 66,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "revenue_usd",
+      "label": "Revenue Usd",
+      "type": "number"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "film": "فتيان أشقياء 4",
+      "revenue_usd": 23500000,
+      "year": 2024
+    },
+    {
+      "rank": 2,
+      "film": "توب غان: مافريك",
+      "revenue_usd": 22586666,
+      "year": 2022
+    },
+    {
+      "rank": 3,
+      "film": "سبايدرمان: لا عودة إلى الديار",
+      "revenue_usd": 17413333,
+      "year": 2021
+    },
+    {
+      "rank": 4,
+      "film": "بحبك",
+      "revenue_usd": 15733333,
+      "year": 2022
+    },
+    {
+      "rank": 5,
+      "film": "وقفة رجالة",
+      "revenue_usd": 15626666,
+      "year": 2021
+    },
+    {
+      "rank": 6,
+      "film": "أوبنهايمر",
+      "revenue_usd": 11875456,
+      "year": 2023
+    },
+    {
+      "rank": 7,
+      "film": "من أجل زيكو",
+      "revenue_usd": 11081285,
+      "year": 2022
+    },
+    {
+      "rank": 8,
+      "film": "عمهم",
+      "revenue_usd": 10950477,
+      "year": 2022
+    },
+    {
+      "rank": 9,
+      "film": "سطار",
+      "revenue_usd": 10826666,
+      "year": 2023
+    },
+    {
+      "rank": 10,
+      "film": "برشامة",
+      "revenue_usd": "",
+      "year": 2026
+    },
+    {
+      "rank": 11,
+      "film": "ذا باتمان",
+      "revenue_usd": 9900000,
+      "year": 2022
+    },
+    {
+      "rank": 12,
+      "film": "ولاد رزق 3",
+      "revenue_usd": 9900000,
+      "year": 2024
+    },
+    {
+      "rank": 13,
+      "film": "كرولا",
+      "revenue_usd": 9100000,
+      "year": 2021
+    },
+    {
+      "rank": 14,
+      "film": "مهمة مستحيلة: الحساب الميت",
+      "revenue_usd": 8900000,
+      "year": 2023
+    },
+    {
+      "rank": 15,
+      "film": "المينيون: ارتقاء غرو",
+      "revenue_usd": 8506156,
+      "year": 2022
+    },
+    {
+      "rank": 16,
+      "film": "حنق الإنسان",
+      "revenue_usd": 8300000,
+      "year": 2021
+    },
+    {
+      "rank": 17,
+      "film": "مش أنا",
+      "revenue_usd": 8200000,
+      "year": 2021
+    },
+    {
+      "rank": 18,
+      "film": "لا وقت للموت",
+      "revenue_usd": 8000000,
+      "year": 2021
+    },
+    {
+      "rank": 19,
+      "film": "السرعة والغضب 9",
+      "revenue_usd": 7923308,
+      "year": 2021
+    },
+    {
+      "rank": 20,
+      "film": "مستر إكس",
+      "revenue_usd": 7860000,
+      "year": 2023
+    },
+    {
+      "rank": 21,
+      "film": "شوجر دادي",
+      "revenue_usd": 7766133,
+      "year": 2023
+    },
+    {
+      "rank": 22,
+      "film": "جوازة توكسيك",
+      "revenue_usd": 7700000,
+      "year": 2024
+    },
+    {
+      "rank": 23,
+      "film": "قلبا وقالبا 2",
+      "revenue_usd": 7700000,
+      "year": 2024
+    },
+    {
+      "rank": 24,
+      "film": "مندوب الليل",
+      "revenue_usd": 7640000,
+      "year": 2023
+    },
+    {
+      "rank": 25,
+      "film": "شباب البومب",
+      "revenue_usd": 7000000,
+      "year": 2024
+    },
+    {
+      "rank": 26,
+      "film": "ديدبول وولفيرين",
+      "revenue_usd": 7000000,
+      "year": 2024
+    },
+    {
+      "rank": 27,
+      "film": "فينوم: فليكن هناك كارنيج",
+      "revenue_usd": 6700000,
+      "year": 2021
+    },
+    {
+      "rank": 28,
+      "film": "فاست إكس",
+      "revenue_usd": 6683132,
+      "year": 2023
+    },
+    {
+      "rank": 29,
+      "film": "سوبر ماريو بروس",
+      "revenue_usd": 6278282,
+      "year": 2023
+    },
+    {
+      "rank": 30,
+      "film": "النحال",
+      "revenue_usd": 6180000,
+      "year": 2024
+    },
+    {
+      "rank": 31,
+      "film": "مكان هادئ 2",
+      "revenue_usd": 6100000,
+      "year": 2021
+    },
+    {
+      "rank": 32,
+      "film": "فاصل من اللحظات اللذيذة",
+      "revenue_usd": 6000000,
+      "year": 2024
+    },
+    {
+      "rank": 33,
+      "film": "ماما حامل",
+      "revenue_usd": 5900000,
+      "year": 2021
+    },
+    {
+      "rank": 34,
+      "film": "بلاك آدم",
+      "revenue_usd": 5900000,
+      "year": 2022
+    },
+    {
+      "rank": 35,
+      "film": "إكس مراتي",
+      "revenue_usd": 5430000,
+      "year": 2024
+    },
+    {
+      "rank": 36,
+      "film": "بيت الروبي",
+      "revenue_usd": 5150000,
+      "year": 2023
+    },
+    {
+      "rank": 37,
+      "film": "المعادل 3",
+      "revenue_usd": 5220000,
+      "year": 2023
+    },
+    {
+      "rank": 38,
+      "film": "الروبوت البري",
+      "revenue_usd": 5103691,
+      "year": 2024
+    },
+    {
+      "rank": 39,
+      "film": "لا أحد",
+      "revenue_usd": 4841000,
+      "year": 2022
+    },
+    {
+      "rank": 40,
+      "film": "فينوم: الرقصة الأخيرة",
+      "revenue_usd": 4700000,
+      "year": 2024
+    },
+    {
+      "rank": 41,
+      "film": "شاب حر",
+      "revenue_usd": 4700000,
+      "year": 2021
+    },
+    {
+      "rank": 42,
+      "film": "أنا الحقير 4",
+      "revenue_usd": 4519848,
+      "year": 2024
+    },
+    {
+      "rank": 43,
+      "film": "باربي",
+      "revenue_usd": 4400000,
+      "year": 2024
+    },
+    {
+      "rank": 44,
+      "film": "خمس ليال في فريدي",
+      "revenue_usd": 4139360,
+      "year": 2024
+    },
+    {
+      "rank": 45,
+      "film": "أبو نسب",
+      "revenue_usd": 4130000,
+      "year": 2024
+    },
+    {
+      "rank": 46,
+      "film": "غلاديايتر II",
+      "revenue_usd": 3860000,
+      "year": 2024
+    },
+    {
+      "rank": 47,
+      "film": "إنها تنتهي بنا",
+      "revenue_usd": 3760000,
+      "year": 2024
+    },
+    {
+      "rank": 48,
+      "film": "العالم الجوراسي الهيمنة",
+      "revenue_usd": 3694215,
+      "year": 2022
+    },
+    {
+      "rank": 49,
+      "film": "الهاتف الأسود",
+      "revenue_usd": 3674344,
+      "year": 2022
+    },
+    {
+      "rank": 50,
+      "film": "تذكرة إلى الجنة",
+      "revenue_usd": 3544003,
+      "year": 2024
+    },
+    {
+      "rank": 51,
+      "film": "سيارة إسعاف",
+      "revenue_usd": 3296877,
+      "year": 2022
+    },
+    {
+      "rank": 52,
+      "film": "رحلة 404",
+      "revenue_usd": 3230000,
+      "year": 2024
+    },
+    {
+      "rank": 53,
+      "film": "جوكر: جنون مشترك",
+      "revenue_usd": 2820000,
+      "year": 2024
+    },
+    {
+      "rank": 54,
+      "film": "فوي! فوي! فوي!",
+      "revenue_usd": 2800000,
+      "year": 2024
+    },
+    {
+      "rank": 55,
+      "film": "توم وجيري",
+      "revenue_usd": 2800000,
+      "year": 2021
+    },
+    {
+      "rank": 56,
+      "film": "ولد ملكا",
+      "revenue_usd": 2666666,
+      "year": 2021
+    },
+    {
+      "rank": 57,
+      "film": "صعود الشر المميت",
+      "revenue_usd": 2600000,
+      "year": 2023
+    },
+    {
+      "rank": 58,
+      "film": "الأعاصير",
+      "revenue_usd": 2500000,
+      "year": 2024
+    },
+    {
+      "rank": 59,
+      "film": "الهامور",
+      "revenue_usd": 2400000,
+      "year": 2023
+    },
+    {
+      "rank": 60,
+      "film": "الفرقة الانتحارية",
+      "revenue_usd": 2400000,
+      "year": 2021
+    },
+    {
+      "rank": 62,
+      "film": "الملك ريتشارد",
+      "revenue_usd": 2400000,
+      "year": 2021
+    },
+    {
+      "rank": 62,
+      "film": "الهوى سلطان",
+      "revenue_usd": 2370000,
+      "year": 2024
+    },
+    {
+      "rank": 63,
+      "film": "وحش",
+      "revenue_usd": 2210542,
+      "year": 2022
+    },
+    {
+      "rank": 64,
+      "film": "التفاصيل الصغيرة",
+      "revenue_usd": 1900000,
+      "year": 2021
+    },
+    {
+      "rank": 65,
+      "film": "شقو",
+      "revenue_usd": 1800000,
+      "year": 2023
+    },
+    {
+      "rank": 66,
+      "film": "مسامير",
+      "revenue_usd": 1600000,
+      "year": 2020
+    }
+  ],
+  "meta": {
+    "title": "الأفلام الأعلى إيرادًا في دور السينما السعودية - Free Download",
+    "description": "قائمة الأفلام الأعلى إيرادًا في شباك التذاكر السعودي منذ إعادة افتتاح دور السينما في المملكة عام 2018، مع الإيرادات بالدولار الأمريكي وسنة العرض. Contains 66 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الأفلام الأعلى إيرادًا في دور السينما السعودية | ListBase",
+    "seo_description": "Download الأفلام الأعلى إيرادًا في دور السينما السعودية — 66 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 66 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_أعلى_الأفلام_دخلا_في_السعودية"
+    ]
+  }
+}
