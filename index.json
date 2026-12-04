@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-04T02:09:52.645Z",
-  "total_datasets": 586,
-  "total_records": 159106,
+  "generated": "2026-12-04T02:10:01.792Z",
+  "total_datasets": 587,
+  "total_records": 159130,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -9976,6 +9976,30 @@
         "xlsx": {
           "name": "ar-mustashfayat-alsaudia_AR.xlsx",
           "size": 22327
+        }
+      }
+    },
+    {
+      "id": "ar-mustashfayat-alsudan",
+      "name": "مستشفيات السودان",
+      "category": "health",
+      "record_count": 24,
+      "columns": [
+        "hospital",
+        "city",
+        "opened"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_مستشفيات_السودان",
+      "updated": "2026-12",
+      "size": 4437,
+      "files": {
+        "csv": {
+          "name": "ar-mustashfayat-alsudan_AR.csv",
+          "size": 1453
+        },
+        "xlsx": {
+          "name": "ar-mustashfayat-alsudan_AR.xlsx",
+          "size": 7449
         }
       }
     },

@@ -1,0 +1,161 @@
+{
+  "id": "ar-mustashfayat-alsudan",
+  "name": "مستشفيات السودان",
+  "title": "مستشفيات السودان",
+  "description": "قائمة بأبرز المستشفيات في السودان مع المدينة وسنة الافتتاح حيثما تتوفر.",
+  "category": "health",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_مستشفيات_السودان",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_مستشفيات_السودان",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "hospital",
+      "label": "Hospital",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "hospital": "مستشفى الدمازين",
+      "city": "الدمازين",
+      "opened": 1987
+    },
+    {
+      "hospital": "مستشفى البراحة",
+      "city": "الخرطوم",
+      "opened": 2002
+    },
+    {
+      "hospital": "مستشفى الجودة",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى الشعب",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى الأمل",
+      "city": "الخرطوم",
+      "opened": 1984
+    },
+    {
+      "hospital": "مستشفى الفيصل التخصصي (الملقب الفيصل)",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى الفؤاد",
+      "city": "الخرطوم",
+      "opened": 2008
+    },
+    {
+      "hospital": "مستشفى بحري",
+      "city": "الخرطوم بحري",
+      "opened": 1904
+    },
+    {
+      "hospital": "مستشفى الاطباء",
+      "city": "الخرطوم",
+      "opened": 1991
+    },
+    {
+      "hospital": "مستشفى البان جديد",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى فضيل",
+      "city": "الخرطوم",
+      "opened": 1992
+    },
+    {
+      "hospital": "مستشفى ابن خلدون",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى جعفر ابن عوف لطب الاطفال",
+      "city": "الخرطوم",
+      "opened": 1977
+    },
+    {
+      "hospital": "مستشفى الخرطوم",
+      "city": "الخرطوم",
+      "opened": 1904
+    },
+    {
+      "hospital": "المستشفى الدولي",
+      "city": "الخرطوم بحري",
+      "opened": 1993
+    },
+    {
+      "hospital": "مستشفى ساهرون",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى سوبا الجامعي",
+      "city": "الخرطوم",
+      "opened": 1975
+    },
+    {
+      "hospital": "المركز الطبي يستبشرون",
+      "city": "الخرطوم",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى أم الرحمة",
+      "city": "جبال النوبة",
+      "opened": 2008
+    },
+    {
+      "hospital": "مستشفى التجاني الماحي",
+      "city": "أم درمان",
+      "opened": 1950
+    },
+    {
+      "hospital": "مستشفى أم درمان",
+      "city": "أم درمان",
+      "opened": 1957
+    },
+    {
+      "hospital": "مستشفى التقى التخصصي",
+      "city": "أم درمان",
+      "opened": ""
+    },
+    {
+      "hospital": "المستشفى التعليمي ود مدني",
+      "city": "ودمدني",
+      "opened": ""
+    },
+    {
+      "hospital": "مستشفى نيالا التعليمي",
+      "city": "نيالا",
+      "opened": 2014
+    }
+  ],
+  "meta": {
+    "title": "مستشفيات السودان - Free Download",
+    "description": "قائمة بأبرز المستشفيات في السودان مع المدينة وسنة الافتتاح حيثما تتوفر. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "مستشفيات السودان | ListBase",
+    "seo_description": "Download مستشفيات السودان — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_مستشفيات_السودان"
+    ]
+  }
+}
