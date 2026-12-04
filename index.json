@@ -1,6 +1,6 @@
 {
   "lang": "ar",
-  "generated": "2026-12-04T02:10:01.792Z",
+  "generated": "2026-12-04T02:10:42.532Z",
   "total_datasets": 587,
   "total_records": 159130,
   "categories": [
@@ -1277,15 +1277,15 @@
       ],
       "source": "https://ar.wikipedia.org/wiki/قائمة_أعلى_الأفلام_دخلا_في_السعودية",
       "updated": "2026-12",
-      "size": 10122,
+      "size": 10127,
       "files": {
         "csv": {
           "name": "ar-alaflam-alakthar-dakhlan-alsaudia_AR.csv",
-          "size": 3098
+          "size": 3105
         },
         "xlsx": {
           "name": "ar-alaflam-alakthar-dakhlan-alsaudia_AR.xlsx",
-          "size": 9002
+          "size": 8988
         }
       }
     },
