@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-04T02:09:43.004Z",
-  "total_datasets": 585,
-  "total_records": 159022,
+  "generated": "2026-12-04T02:09:52.645Z",
+  "total_datasets": 586,
+  "total_records": 159106,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3928,6 +3928,30 @@
         "xlsx": {
           "name": "ar-almakulat-alfilastiniya_AR.xlsx",
           "size": 11542
+        }
+      }
+    },
+    {
+      "id": "ar-atbaq-almatbakh-alsuri",
+      "name": "أطباق ومأكولات المطبخ السوري",
+      "category": "food",
+      "record_count": 84,
+      "columns": [
+        "dish",
+        "section",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/مطبخ_سوري",
+      "updated": "2026-12",
+      "size": 20561,
+      "files": {
+        "csv": {
+          "name": "ar-atbaq-almatbakh-alsuri_AR.csv",
+          "size": 13284
+        },
+        "xlsx": {
+          "name": "ar-atbaq-almatbakh-alsuri_AR.xlsx",
+          "size": 11653
         }
       }
     },
