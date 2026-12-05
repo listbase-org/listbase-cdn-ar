@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-05T02:12:23.213Z",
-  "total_datasets": 588,
-  "total_records": 159217,
+  "generated": "2026-12-05T02:12:32.175Z",
+  "total_datasets": 589,
+  "total_records": 159234,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -11136,6 +11136,33 @@
         "xlsx": {
           "name": "ar-ruasa-al-jazair_AR.xlsx",
           "size": 8458
+        }
+      }
+    },
+    {
+      "id": "ar-ruasa-alyaman",
+      "name": "حكام ورؤساء اليمن منذ 1918",
+      "category": "politics",
+      "record_count": 17,
+      "columns": [
+        "office",
+        "name",
+        "lifespan",
+        "term_start",
+        "term_end",
+        "party"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_حكام_اليمن",
+      "updated": "2026-12",
+      "size": 7060,
+      "files": {
+        "csv": {
+          "name": "ar-ruasa-alyaman_AR.csv",
+          "size": 2965
+        },
+        "xlsx": {
+          "name": "ar-ruasa-alyaman_AR.xlsx",
+          "size": 7970
         }
       }
     },
