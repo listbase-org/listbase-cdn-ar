@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-04T02:10:42.532Z",
-  "total_datasets": 587,
-  "total_records": 159130,
+  "generated": "2026-12-05T02:12:23.213Z",
+  "total_datasets": 588,
+  "total_records": 159217,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -10162,6 +10162,33 @@
         "xlsx": {
           "name": "ar-alkhulafa-alumawiyyun_AR.xlsx",
           "size": 9946
+        }
+      }
+    },
+    {
+      "id": "ar-hukkam-alimarat-alsaba",
+      "name": "حكام الإمارات السبع عبر التاريخ",
+      "category": "history",
+      "record_count": 87,
+      "columns": [
+        "emirate",
+        "order",
+        "ruler",
+        "reign_start",
+        "reign_end",
+        "duration"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_حكام_الإمارات_العربية_المتحدة",
+      "updated": "2026-12",
+      "size": 23857,
+      "files": {
+        "csv": {
+          "name": "ar-hukkam-alimarat-alsaba_AR.csv",
+          "size": 11058
+        },
+        "xlsx": {
+          "name": "ar-hukkam-alimarat-alsaba_AR.xlsx",
+          "size": 10657
         }
       }
     },

@@ -1,0 +1,752 @@
+{
+  "id": "ar-hukkam-alimarat-alsaba",
+  "name": "حكام الإمارات السبع عبر التاريخ",
+  "title": "حكام الإمارات السبع عبر التاريخ",
+  "description": "قائمة حكام إمارات دولة الإمارات العربية المتحدة السبع (أبوظبي، دبي، الشارقة، عجمان، أم القيوين، رأس الخيمة، الفجيرة) مع ترتيب الحاكم وبداية الحكم ونهايته ومدته.",
+  "category": "history",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_حكام_الإمارات_العربية_المتحدة",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_حكام_الإمارات_العربية_المتحدة",
+  "updated": "2026-12",
+  "record_count": 87,
+  "columns": [
+    {
+      "key": "emirate",
+      "label": "Emirate",
+      "type": "string"
+    },
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "number"
+    },
+    {
+      "key": "ruler",
+      "label": "Ruler",
+      "type": "string"
+    },
+    {
+      "key": "reign_start",
+      "label": "Reign Start",
+      "type": "number"
+    },
+    {
+      "key": "reign_end",
+      "label": "Reign End",
+      "type": "number"
+    },
+    {
+      "key": "duration",
+      "label": "Duration",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 1,
+      "ruler": "ذياب بن عيسى بن نهيان آل نهيان",
+      "reign_start": "1761",
+      "reign_end": "1793",
+      "duration": "33 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 2,
+      "ruler": "شخبوط بن ذياب بن عيسى آل نهيان",
+      "reign_start": "1793",
+      "reign_end": "1816",
+      "duration": "24 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 3,
+      "ruler": "محمد بن شخبوط بن ذياب آل نهيان",
+      "reign_start": "1816",
+      "reign_end": "1818",
+      "duration": "3 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 4,
+      "ruler": "طحنون بن شخبوط بن ذياب آل نهيان",
+      "reign_start": "1818",
+      "reign_end": "1833",
+      "duration": "16 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 5,
+      "ruler": "خليفة بن شخبوط بن ذياب آل نهيان",
+      "reign_start": "1833",
+      "reign_end": "1845",
+      "duration": "13 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 6,
+      "ruler": "سعيد بن طحنون بن شخبوط آل نهيان",
+      "reign_start": "1845",
+      "reign_end": "1855",
+      "duration": "11 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 7,
+      "ruler": "زايد بن خليفة بن شخبوط آل نهيان",
+      "reign_start": "1855",
+      "reign_end": "1909",
+      "duration": "55 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 8,
+      "ruler": "طحنون بن زايد بن خليفة آل نهيان",
+      "reign_start": "1909",
+      "reign_end": "1912",
+      "duration": "4 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 9,
+      "ruler": "حمدان بن زايد بن خليفة آل نهيان",
+      "reign_start": "1912",
+      "reign_end": "1922",
+      "duration": "11 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 10,
+      "ruler": "سلطان بن زايد بن خليفة آل نهيان",
+      "reign_start": "1922",
+      "reign_end": "1926",
+      "duration": "5 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 11,
+      "ruler": "صقر بن زايد بن خليفة آل نهيان",
+      "reign_start": "1926",
+      "reign_end": "1928",
+      "duration": "3 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 12,
+      "ruler": "شخبوط بن سلطان بن زايد آل نهيان",
+      "reign_start": "1928",
+      "reign_end": "1966",
+      "duration": "39 سنةً"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 13,
+      "ruler": "زايد بن سلطان بن زايد آل نهيان",
+      "reign_start": "6 أغسطس 1966",
+      "reign_end": "3 نوفمبر 2004",
+      "duration": "38 سنةً وشهران و28 يومًا"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 14,
+      "ruler": "خليفة بن زايد بن سلطان آل نهيان",
+      "reign_start": "3 نوفمبر 2004",
+      "reign_end": "13 مايو 2022",
+      "duration": "17 سنةً و6 أشهرٍ و10 أيامٍ"
+    },
+    {
+      "emirate": "إمارة أبو ظبي",
+      "order": 15,
+      "ruler": "محمد بن زايد بن سلطان آل نهيان",
+      "reign_start": "14 مايو 2022",
+      "reign_end": "شاغل المنصب",
+      "duration": "4 سنواتٍ و6 أشهرٍ و21 يومًا"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 1,
+      "ruler": "مكتوم الأول بن بطي بن سهيل آل مكتوم",
+      "reign_start": "9 يونيو 1833",
+      "reign_end": "1852",
+      "duration": "19 سنةً"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 2,
+      "ruler": "سعيد الأول بن بطي آل مكتوم",
+      "reign_start": "1852",
+      "reign_end": "1859",
+      "duration": "7 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 3,
+      "ruler": "حشر بن مكتوم آل مكتوم",
+      "reign_start": "1859",
+      "reign_end": "22 نوفمبر 1886",
+      "duration": "27 سنةً"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 4,
+      "ruler": "راشد الأول بن مكتوم آل مكتوم",
+      "reign_start": "22 نوفمبر 1886",
+      "reign_end": "7 أبريل 1894",
+      "duration": "7 سنواتٍ و4 أشهرٍ و16 يومًا"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 5,
+      "ruler": "مكتوم الثاني بن حشر آل مكتوم",
+      "reign_start": "7 أبريل 1894",
+      "reign_end": "16 فبراير 1906",
+      "duration": "11 سنةً و10 أشهرٍ و9 أيامٍ"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 6,
+      "ruler": "بطي بن سهيل الأول آل مكتوم",
+      "reign_start": "16 فبراير 1906",
+      "reign_end": "نوفمبر 1912",
+      "duration": "6 سنواتٍ و9 أشهرٍ"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 7,
+      "ruler": "سعيد الثاني بن مكتوم آل مكتوم",
+      "reign_start": "نوفمبر 1912",
+      "reign_end": "15 أبريل 1929",
+      "duration": "16 سنةً و5 أشهرٍ"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 8,
+      "ruler": "مانع بن راشد آل مكتوم",
+      "reign_start": "15 أبريل 1929",
+      "reign_end": "18 أبريل 1929",
+      "duration": "3 أيامٍ"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 9,
+      "ruler": "سعيد الثاني بن مكتوم آل مكتوم",
+      "reign_start": "18 أبريل 1929",
+      "reign_end": "10 سبتمبر 1958",
+      "duration": "29 سنةً و4 أشهرٍ و23 يومًا"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 10,
+      "ruler": "راشد الثاني بن سعيد آل مكتوم",
+      "reign_start": "10 سبتمبر 1958",
+      "reign_end": "7 أكتوبر 1990",
+      "duration": "32 سنةً و27 يومًا"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 11,
+      "ruler": "مكتوم الثالث بن راشد آل مكتوم",
+      "reign_start": "7 أكتوبر 1990",
+      "reign_end": "4 يناير 2006",
+      "duration": "15 سنةً وشهران و28 يومًا"
+    },
+    {
+      "emirate": "إمارة دبي",
+      "order": 12,
+      "ruler": "محمد بن راشد آل مكتوم",
+      "reign_start": "4 يناير 2006",
+      "reign_end": "شاغل المنصب",
+      "duration": "20 سنةً و11 شهرًا ويومًا واحدًا"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 1,
+      "ruler": "راشد بن مطر القاسمي",
+      "reign_start": "1727",
+      "reign_end": "1777",
+      "duration": "51 سنةً"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 2,
+      "ruler": "صقر الأول بن راشد القاسمي",
+      "reign_start": "1777",
+      "reign_end": "1803",
+      "duration": "27 سنةً"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 3,
+      "ruler": "سلطان الأول بن صقر القاسمي",
+      "reign_start": "1803",
+      "reign_end": "1840",
+      "duration": "38 سنةً"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 4,
+      "ruler": "صقر الثاني بن سلطان القاسمي",
+      "reign_start": "1840",
+      "reign_end": "1840",
+      "duration": "0 سنةً"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 5,
+      "ruler": "سلطان الأول بن صقر القاسمي",
+      "reign_start": "1840",
+      "reign_end": "1866",
+      "duration": "27 سنةً"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 6,
+      "ruler": "خالد الأول بن سلطان القاسمي",
+      "reign_start": "1866",
+      "reign_end": "14 أبريل 1868",
+      "duration": "23 سنةً"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 7,
+      "ruler": "سالم بن سلطان القاسمي",
+      "reign_start": "14 أبريل 1868",
+      "reign_end": "مارس 1883",
+      "duration": "14 سنةً و11 شهرًا"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 8,
+      "ruler": "إبراهيم بن سلطان الأول القاسمي",
+      "reign_start": "1869",
+      "reign_end": "1871",
+      "duration": "3 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 9,
+      "ruler": "صقر الثالث بن خالد القاسمي",
+      "reign_start": "مارس 1883",
+      "reign_end": "13 أبريل 1914",
+      "duration": "31 سنةً وشهرًا واحدًا"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 10,
+      "ruler": "خالد الثاني بن أحمد القاسمي",
+      "reign_start": "13 أبريل 1914",
+      "reign_end": "21 نوفمبر 1924",
+      "duration": "10 سنواتٍ و7 أشهرٍ و8 أيامٍ"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 11,
+      "ruler": "سلطان الثاني بن صقر القاسمي",
+      "reign_start": "21 نوفمبر 1924",
+      "reign_end": "مارس 1951",
+      "duration": "26 سنةً و3 أشهرٍ و8 أيامٍ"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 12,
+      "ruler": "محمد بن صقر القاسمي (بالوكالة)",
+      "reign_start": "مارس 1951",
+      "reign_end": "21 مايو 1951",
+      "duration": "شهرًا واحدًا و28 يومًا"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 13,
+      "ruler": "صقر الرابع بن سلطان القاسمي",
+      "reign_start": "21 مايو 1951",
+      "reign_end": "24 يونيو 1965",
+      "duration": "14 سنةً وشهرًا واحدًا و3 أيامٍ"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 14,
+      "ruler": "خالد الثالث بن محمد القاسمي",
+      "reign_start": "24 يونيو 1965",
+      "reign_end": "24 يناير 1972",
+      "duration": "6 سنواتٍ و7 أشهرٍ"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 15,
+      "ruler": "صقر الرابع بن سلطان القاسمي",
+      "reign_start": "25 يناير 1972",
+      "reign_end": "25 يناير 1972",
+      "duration": "أقل من يوم"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 16,
+      "ruler": "سلطان بن محمد القاسمي",
+      "reign_start": "25 يناير 1972",
+      "reign_end": "17 يونيو 1987",
+      "duration": "15 سنةً و4 أشهرٍ و23 يومًا"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 17,
+      "ruler": "عبد العزيز بن محمد القاسمي",
+      "reign_start": "17 يونيو 1987",
+      "reign_end": "23 يونيو 1987",
+      "duration": "6 أيامٍ"
+    },
+    {
+      "emirate": "إمارة الشارقة",
+      "order": 18,
+      "ruler": "سلطان بن محمد القاسمي",
+      "reign_start": "23 يونيو 1987",
+      "reign_end": "شاغل المنصب",
+      "duration": "39 سنةً و5 أشهرٍ و12 يومًا"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 1,
+      "ruler": "راشد الأول بن حميد النعيمي",
+      "reign_start": "",
+      "reign_end": "",
+      "duration": ""
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 2,
+      "ruler": "حميد الأول بن راشد النعيمي",
+      "reign_start": "",
+      "reign_end": "1816",
+      "duration": ""
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 3,
+      "ruler": "راشد الثاني بن حميد النعيمي",
+      "reign_start": "1816",
+      "reign_end": "1838",
+      "duration": "23 سنةً"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 4,
+      "ruler": "حميد الثاني بن راشد النعيمي",
+      "reign_start": "1838",
+      "reign_end": "1841",
+      "duration": "4 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 5,
+      "ruler": "عبد العزيز الأول بن راشد النعيمي",
+      "reign_start": "1841",
+      "reign_end": "1848",
+      "duration": "8 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 6,
+      "ruler": "حميد الثاني بن راشد النعيمي",
+      "reign_start": "1848",
+      "reign_end": "1873",
+      "duration": "26 سنةً"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 7,
+      "ruler": "راشد الثالث بن حميد النعيمي",
+      "reign_start": "1873",
+      "reign_end": "1891",
+      "duration": "19 سنةً"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 8,
+      "ruler": "حميد الثالث بن راشد النعيمي",
+      "reign_start": "1891",
+      "reign_end": "1900",
+      "duration": "10 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 9,
+      "ruler": "عبد العزيز الثاني بن حميد النعيمي",
+      "reign_start": "1900",
+      "reign_end": "1910",
+      "duration": "11 سنةً"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 10,
+      "ruler": "حميد الرابع بن عبد العزيز النعيمي",
+      "reign_start": "1910",
+      "reign_end": "1928",
+      "duration": "19 سنةً"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 11,
+      "ruler": "راشد الرابع بن حميد النعيمي",
+      "reign_start": "1928",
+      "reign_end": "6 سبتمبر 1981",
+      "duration": "54 سنةً"
+    },
+    {
+      "emirate": "إمارة عجمان",
+      "order": 12,
+      "ruler": "حميد الخامس بن راشد النعيمي",
+      "reign_start": "6 سبتمبر 1981",
+      "reign_end": "شاغل المنصب",
+      "duration": "45 سنةً وشهران و29 يومًا"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 1,
+      "ruler": "راشد بن ماجد المعلا",
+      "reign_start": "1768",
+      "reign_end": "1820",
+      "duration": "52 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 2,
+      "ruler": "عبد الله بن راشد المعلا",
+      "reign_start": "1820",
+      "reign_end": "1853",
+      "duration": "33 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 3,
+      "ruler": "علي بن عبد الله المعلا",
+      "reign_start": "1853",
+      "reign_end": "1873",
+      "duration": "20 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 4,
+      "ruler": "أحمد بن عبد الله المعلا",
+      "reign_start": "1873",
+      "reign_end": "1904",
+      "duration": "31 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 5,
+      "ruler": "راشد بن أحمد المعلا",
+      "reign_start": "1904",
+      "reign_end": "1922",
+      "duration": "18 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 6,
+      "ruler": "عبد الله بن راشد المعلا الثاني",
+      "reign_start": "1922",
+      "reign_end": "1923",
+      "duration": "1 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 7,
+      "ruler": "حمد بن إبراهيم المعلا",
+      "reign_start": "1923",
+      "reign_end": "1929",
+      "duration": "6 سنوات"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 8,
+      "ruler": "أحمد بن راشد المعلا",
+      "reign_start": "1929",
+      "reign_end": "1981",
+      "duration": "52 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 9,
+      "ruler": "راشد بن أحمد المعلا الثاني",
+      "reign_start": "1981",
+      "reign_end": "2009",
+      "duration": "28 سنة"
+    },
+    {
+      "emirate": "إمارة أم القيوين",
+      "order": 10,
+      "ruler": "سعود بن راشد بن أحمد المعلا",
+      "reign_start": "2009",
+      "reign_end": "حتى الآن",
+      "duration": "16 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 1,
+      "ruler": "رحمة بن مطر القاسمي",
+      "reign_start": "1751",
+      "reign_end": "1760",
+      "duration": "9 سنوات"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 2,
+      "ruler": "راشد بن مطر القاسمي",
+      "reign_start": "1760",
+      "reign_end": "1777",
+      "duration": "17 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 3,
+      "ruler": "صقر بن راشد القاسمي",
+      "reign_start": "1777",
+      "reign_end": "1803",
+      "duration": "26 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 4,
+      "ruler": "سلطان الأول بن صقر القاسمي",
+      "reign_start": "1803",
+      "reign_end": "1809",
+      "duration": "6 سنوات"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 5,
+      "ruler": "حسن بن رحمة القاسمي",
+      "reign_start": "1809",
+      "reign_end": "1813",
+      "duration": "4 سنوات"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 6,
+      "ruler": "سلطان الأول بن صقر القاسمي",
+      "reign_start": "1813",
+      "reign_end": "1866",
+      "duration": "53 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 7,
+      "ruler": "إبراهيم بن سلطان القاسمي",
+      "reign_start": "1867",
+      "reign_end": "1868",
+      "duration": "سنة واحدة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 8,
+      "ruler": "حميد بن عبد الله القاسمي",
+      "reign_start": "1869",
+      "reign_end": "1900",
+      "duration": "31 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 9,
+      "ruler": "صقر بن خالد القاسمي",
+      "reign_start": "1900",
+      "reign_end": "1910",
+      "duration": "10 سنوات"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 10,
+      "ruler": "حمد بن ماجد بن سلطان القاسمي",
+      "reign_start": "1900",
+      "reign_end": "",
+      "duration": "أقل من سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 11,
+      "ruler": "خالد بن صقر بن خالد القاسمي",
+      "reign_start": "1900",
+      "reign_end": "1908",
+      "duration": "8 سنوات"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 12,
+      "ruler": "سالم بن سلطان القاسمي",
+      "reign_start": "1908",
+      "reign_end": "1917",
+      "duration": "9 سنوات"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 13,
+      "ruler": "محمد بن سالم القاسمي",
+      "reign_start": "1917",
+      "reign_end": "1919",
+      "duration": "سنتان"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 14,
+      "ruler": "سلطان بن سالم القاسمي",
+      "reign_start": "1919",
+      "reign_end": "1948",
+      "duration": "29 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 15,
+      "ruler": "صقر بن محمد بن سالم القاسمي",
+      "reign_start": "1948",
+      "reign_end": "2010",
+      "duration": "62 سنة"
+    },
+    {
+      "emirate": "إمارة رأس الخيمة",
+      "order": 16,
+      "ruler": "سعود بن صقر القاسمي",
+      "reign_start": "2010",
+      "reign_end": "حتى الآن",
+      "duration": "منذ 2010"
+    },
+    {
+      "emirate": "إمارة الفجيرة",
+      "order": 1,
+      "ruler": "حمد بن عبد الله الشرقي",
+      "reign_start": "1879",
+      "reign_end": "1936",
+      "duration": "58 سنةً"
+    },
+    {
+      "emirate": "إمارة الفجيرة",
+      "order": 2,
+      "ruler": "سيف بن حمد الشرقي",
+      "reign_start": "1936",
+      "reign_end": "1938",
+      "duration": "3 سنواتٍ"
+    },
+    {
+      "emirate": "إمارة الفجيرة",
+      "order": 3,
+      "ruler": "محمد بن حمد الشرقي",
+      "reign_start": "1938",
+      "reign_end": "18 سبتمبر 1974",
+      "duration": "38 سنةً"
+    },
+    {
+      "emirate": "إمارة الفجيرة",
+      "order": 4,
+      "ruler": "حمد بن محمد الشرقي",
+      "reign_start": "18 سبتمبر 1974",
+      "reign_end": "شاغل المنصب",
+      "duration": "52 سنةً وشهران و17 يومًا"
+    }
+  ],
+  "meta": {
+    "title": "حكام الإمارات السبع عبر التاريخ - Free Download",
+    "description": "قائمة حكام إمارات دولة الإمارات العربية المتحدة السبع (أبوظبي، دبي، الشارقة، عجمان، أم القيوين، رأس الخيمة، الفجيرة) مع ترتيب الحاكم وبداية الحكم ونهايته ومدته. Contains 87 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "حكام الإمارات السبع عبر التاريخ | ListBase",
+    "seo_description": "Download حكام الإمارات السبع عبر التاريخ — 87 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 87 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_حكام_الإمارات_العربية_المتحدة"
+    ]
+  }
+}
