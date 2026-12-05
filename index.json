@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-05T02:12:32.175Z",
-  "total_datasets": 589,
-  "total_records": 159234,
+  "generated": "2026-12-05T02:12:42.078Z",
+  "total_datasets": 590,
+  "total_records": 159253,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -10479,6 +10479,32 @@
         "xlsx": {
           "name": "ar-lughat_AR.xlsx",
           "size": 25271
+        }
+      }
+    },
+    {
+      "id": "ar-maajim-almajlis-alaala-lillugha-alarabiya-aljazair",
+      "name": "معاجم المجلس الأعلى للغة العربية بالجزائر",
+      "category": "language",
+      "record_count": 19,
+      "columns": [
+        "title",
+        "year",
+        "authors",
+        "languages",
+        "notes"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_معاجم_المجلس_الأعلى_للغة_العربية_بالجزائر",
+      "updated": "2026-12",
+      "size": 6698,
+      "files": {
+        "csv": {
+          "name": "ar-maajim-almajlis-alaala-lillugha-alarabiya-aljazair_AR.csv",
+          "size": 2685
+        },
+        "xlsx": {
+          "name": "ar-maajim-almajlis-alaala-lillugha-alarabiya-aljazair_AR.xlsx",
+          "size": 7751
         }
       }
     },
