@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-06T02:18:14.892Z",
-  "total_datasets": 592,
-  "total_records": 159334,
+  "generated": "2026-12-06T02:18:24.858Z",
+  "total_datasets": 593,
+  "total_records": 159433,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -10686,6 +10686,35 @@
         "xlsx": {
           "name": "ar-tashriat-alamal-misr_AR.xlsx",
           "size": 17433
+        }
+      }
+    },
+    {
+      "id": "ar-tashriat-altamir-walaskan-misr",
+      "name": "تشريعات التعمير والإسكان في مصر",
+      "category": "law",
+      "record_count": 99,
+      "columns": [
+        "section",
+        "subject",
+        "instrument",
+        "year",
+        "amendments",
+        "executive_regulations",
+        "status",
+        "notes"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_تشريعات_التعمير_(مصر)",
+      "updated": "2026-12",
+      "size": 48326,
+      "files": {
+        "csv": {
+          "name": "ar-tashriat-altamir-walaskan-misr_AR.csv",
+          "size": 29270
+        },
+        "xlsx": {
+          "name": "ar-tashriat-altamir-walaskan-misr_AR.xlsx",
+          "size": 14375
         }
       }
     },
