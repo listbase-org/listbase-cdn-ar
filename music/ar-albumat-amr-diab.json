@@ -1,0 +1,268 @@
+{
+  "id": "ar-albumat-amr-diab",
+  "name": "ألبومات عمرو دياب الاستوديو",
+  "title": "ألبومات عمرو دياب الاستوديو",
+  "description": "قائمة ألبومات الاستوديو للمطرب المصري عمرو دياب منذ 1983 مع سنة الإصدار وشركة الإنتاج والملاحظات.",
+  "category": "music",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_تسجيلات_عمرو_دياب",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_تسجيلات_عمرو_دياب",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "album",
+      "label": "Album",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "label",
+      "label": "Label",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "album": "يا طريق",
+      "year": 1983,
+      "label": "صوت المدينة",
+      "notes": "أول ألبوم استديو لعمرو دياب"
+    },
+    {
+      "album": "غني من قلبك",
+      "year": 1984,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "هلا هلا",
+      "year": 1986,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "خالصين",
+      "year": 1987,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "ميّال",
+      "year": 1988,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "شوقنا",
+      "year": 1989,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "متخافيش",
+      "year": 1990,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "حبيبي",
+      "year": 1991,
+      "label": "صوت الدلتا",
+      "notes": "حصل على الأسطوانة الذهبية"
+    },
+    {
+      "album": "افريقيا",
+      "year": 1991,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "أيس كريم في جليم",
+      "year": 1991,
+      "label": "صوت الدلتا",
+      "notes": "أغاني فيلم آيس كريم في جليم"
+    },
+    {
+      "album": "أيامنا",
+      "year": 1992,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "ذكريات",
+      "year": 1993,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "يا عمرنا",
+      "year": 1993,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "ويلوموني",
+      "year": 1994,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "راجعين",
+      "year": 1995,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "نور العين",
+      "year": 1996,
+      "label": "عالم الفن",
+      "notes": ""
+    },
+    {
+      "album": "عودوني",
+      "year": 1998,
+      "label": "صوت الدلتا",
+      "notes": ""
+    },
+    {
+      "album": "قمرين",
+      "year": 1999,
+      "label": "عالم الفن",
+      "notes": ""
+    },
+    {
+      "album": "تملي معاك",
+      "year": 2000,
+      "label": "عالم الفن",
+      "notes": ""
+    },
+    {
+      "album": "أكتر واحد",
+      "year": 2001,
+      "label": "عالم الفن",
+      "notes": ""
+    },
+    {
+      "album": "علم قلبي",
+      "year": 2003,
+      "label": "عالم الفن",
+      "notes": ""
+    },
+    {
+      "album": "ليلي نهاري",
+      "year": 2004,
+      "label": "روتانا",
+      "notes": ""
+    },
+    {
+      "album": "كمل كلامك",
+      "year": 2005,
+      "label": "روتانا",
+      "notes": ""
+    },
+    {
+      "album": "الليلادي",
+      "year": 2007,
+      "label": "روتانا",
+      "notes": ""
+    },
+    {
+      "album": "وياه",
+      "year": 2009,
+      "label": "روتانا",
+      "notes": "مبيعات 3 ملايين نسخة"
+    },
+    {
+      "album": "أصلها بتفرق",
+      "year": 2010,
+      "label": "روتانا",
+      "notes": "يحتوي 3 إصدارات لأغنية واحدة"
+    },
+    {
+      "album": "بناديك تعالى",
+      "year": 2011,
+      "label": "روتانا",
+      "notes": "منتصف فصل الصيف"
+    },
+    {
+      "album": "الليلة",
+      "year": 2013,
+      "label": "روتانا",
+      "notes": "بدايه الصيف"
+    },
+    {
+      "album": "شفت الأيام",
+      "year": 2014,
+      "label": "روتانا",
+      "notes": "تصدر قائمة أعلى الألبومات مبيعاً"
+    },
+    {
+      "album": "أحلى وأحلى",
+      "year": 2016,
+      "label": "ناي فور ميديا",
+      "notes": "بدايه فصل الشتاء"
+    },
+    {
+      "album": "معدي الناس",
+      "year": 2017,
+      "label": "ناي فور ميديا",
+      "notes": "منتصف الصيف"
+    },
+    {
+      "album": "كل حياتي",
+      "year": 2018,
+      "label": "ناي فور ميديا",
+      "notes": "منتصف فصل الصيف"
+    },
+    {
+      "album": "سهران",
+      "year": 2020,
+      "label": "ناي فور ميديا",
+      "notes": "بدايه فصل الشتاء"
+    },
+    {
+      "album": "يا أنا يا لاء",
+      "year": 2020,
+      "label": "ناي فور ميديا",
+      "notes": "بدايه فصل الشتاء"
+    },
+    {
+      "album": "مكانك",
+      "year": 2024,
+      "label": "ناي فور ميديا",
+      "notes": "نهايه فصل الصيف"
+    },
+    {
+      "album": "ابتدينا",
+      "year": 2025,
+      "label": "سوني ميوزك",
+      "notes": "بدايه فصل الصيف"
+    },
+    {
+      "album": "حبيتِك",
+      "year": 2026,
+      "label": "سوني ميوزك",
+      "notes": "منصف فصل الصيف"
+    }
+  ],
+  "meta": {
+    "title": "ألبومات عمرو دياب الاستوديو - Free Download",
+    "description": "قائمة ألبومات الاستوديو للمطرب المصري عمرو دياب منذ 1983 مع سنة الإصدار وشركة الإنتاج والملاحظات. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ألبومات عمرو دياب الاستوديو | ListBase",
+    "seo_description": "Download ألبومات عمرو دياب الاستوديو — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_تسجيلات_عمرو_دياب"
+    ]
+  }
+}

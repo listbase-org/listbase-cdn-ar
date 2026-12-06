@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-06T02:18:05.921Z",
-  "total_datasets": 591,
-  "total_records": 159297,
+  "generated": "2026-12-06T02:18:14.892Z",
+  "total_datasets": 592,
+  "total_records": 159334,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -11057,6 +11057,31 @@
         "xlsx": {
           "name": "ar-aghani-yas-khudr_AR.xlsx",
           "size": 8339
+        }
+      }
+    },
+    {
+      "id": "ar-albumat-amr-diab",
+      "name": "ألبومات عمرو دياب الاستوديو",
+      "category": "music",
+      "record_count": 37,
+      "columns": [
+        "album",
+        "year",
+        "label",
+        "notes"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_تسجيلات_عمرو_دياب",
+      "updated": "2026-12",
+      "size": 6873,
+      "files": {
+        "csv": {
+          "name": "ar-albumat-amr-diab_AR.csv",
+          "size": 2414
+        },
+        "xlsx": {
+          "name": "ar-albumat-amr-diab_AR.xlsx",
+          "size": 8089
         }
       }
     },
