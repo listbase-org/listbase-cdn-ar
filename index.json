@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-05T02:12:42.078Z",
-  "total_datasets": 590,
-  "total_records": 159253,
+  "generated": "2026-12-06T02:18:05.921Z",
+  "total_datasets": 591,
+  "total_records": 159297,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -10952,6 +10952,30 @@
         "xlsx": {
           "name": "ar-aghani-najat-alsaghira_AR.xlsx",
           "size": 21820
+        }
+      }
+    },
+    {
+      "id": "ar-aghani-nancy-ajram-alfardiya",
+      "name": "الأغاني المنفردة لنانسي عجرم",
+      "category": "music",
+      "record_count": 44,
+      "columns": [
+        "song",
+        "year",
+        "album"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_تسجيلات_نانسي_عجرم",
+      "updated": "2026-12",
+      "size": 6498,
+      "files": {
+        "csv": {
+          "name": "ar-aghani-nancy-ajram-alfardiya_AR.csv",
+          "size": 2295
+        },
+        "xlsx": {
+          "name": "ar-aghani-nancy-ajram-alfardiya_AR.xlsx",
+          "size": 7958
         }
       }
     },
