@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-07T02:15:11.915Z",
-  "total_datasets": 594,
-  "total_records": 159454,
+  "generated": "2026-12-07T02:15:21.123Z",
+  "total_datasets": 595,
+  "total_records": 159475,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -15252,6 +15252,37 @@
         "xlsx": {
           "name": "ar-turath-alami-alsaudia_AR.xlsx",
           "size": 13509
+        }
+      }
+    },
+    {
+      "id": "ar-turath-alami-alurdun",
+      "name": "مواقع التراث العالمي في الأردن",
+      "category": "tourism",
+      "record_count": 21,
+      "columns": [
+        "name",
+        "status",
+        "location",
+        "lat",
+        "lon",
+        "type",
+        "criteria",
+        "unesco_ref",
+        "year",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_مواقع_التراث_العالمي_في_الأردن",
+      "updated": "2026-12",
+      "size": 18905,
+      "files": {
+        "csv": {
+          "name": "ar-turath-alami-alurdun_AR.csv",
+          "size": 12616
+        },
+        "xlsx": {
+          "name": "ar-turath-alami-alurdun_AR.xlsx",
+          "size": 11847
         }
       }
     },
