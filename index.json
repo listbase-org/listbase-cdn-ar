@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-06T02:18:24.858Z",
-  "total_datasets": 593,
-  "total_records": 159433,
+  "generated": "2026-12-07T02:15:11.915Z",
+  "total_datasets": 594,
+  "total_records": 159454,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -15137,6 +15137,37 @@
         "xlsx": {
           "name": "ar-tashriat-alsiyaha-misr_AR.xlsx",
           "size": 8408
+        }
+      }
+    },
+    {
+      "id": "ar-turath-alami-aliraq",
+      "name": "مواقع التراث العالمي في العراق",
+      "category": "tourism",
+      "record_count": 21,
+      "columns": [
+        "name",
+        "status",
+        "location",
+        "lat",
+        "lon",
+        "type",
+        "criteria",
+        "unesco_ref",
+        "year",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_مواقع_التراث_العالمي_في_العراق",
+      "updated": "2026-12",
+      "size": 24705,
+      "files": {
+        "csv": {
+          "name": "ar-turath-alami-aliraq_AR.csv",
+          "size": 18377
+        },
+        "xlsx": {
+          "name": "ar-turath-alami-aliraq_AR.xlsx",
+          "size": 13447
         }
       }
     },
