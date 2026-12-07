@@ -1,0 +1,220 @@
+{
+  "id": "ar-zawahif-wabarmaiyat-alyaman",
+  "name": "الزواحف والبرمائيات في اليمن",
+  "title": "الزواحف والبرمائيات في اليمن",
+  "description": "قائمة بأنواع الزواحف والبرمائيات المسجلة في اليمن مع الاسم الشائع بالعربية والاسم العلمي والجنس والمجموعة.",
+  "category": "science",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الزواحف_والبرمائيات_في_اليمن",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الزواحف_والبرمائيات_في_اليمن",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "common_name",
+      "label": "Common Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "genus",
+      "label": "Genus",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "common_name": "لجأة صقرية المنقار",
+      "scientific_name": "Eretmochelys imbricata",
+      "genus": "اللجأة صقرية المنقار",
+      "group": "السلاحف"
+    },
+    {
+      "common_name": "لجأة ردلي الزيتونية",
+      "scientific_name": "Lepidochelys olivacea",
+      "genus": "لجأة ردلي",
+      "group": "السلاحف"
+    },
+    {
+      "common_name": "سلحفاة بحرية ضخمة الرأس",
+      "scientific_name": "Caretta caretta",
+      "genus": "Caretta",
+      "group": "السلاحف"
+    },
+    {
+      "common_name": "سلحفاة بحرية خضراء",
+      "scientific_name": "Chelonia mydas",
+      "genus": "",
+      "group": "السلاحف"
+    },
+    {
+      "common_name": "سلحفاة المحيط جلدية الظهر",
+      "scientific_name": "Dermochelys coriacea",
+      "genus": "Dermochelys",
+      "group": "السلاحف"
+    },
+    {
+      "common_name": "علجوم ظفاري",
+      "scientific_name": "Duttaphrynus dhufarensis",
+      "genus": "دوتافرينوس",
+      "group": "الضفادع"
+    },
+    {
+      "common_name": "علجوم عربي",
+      "scientific_name": "Sclerophrys arabica",
+      "genus": "ذو الحاجب الصلب",
+      "group": "الضفادع"
+    },
+    {
+      "common_name": "ثعبة يمنية",
+      "scientific_name": "Acanthodactylus yemenicus",
+      "genus": "ثعبة",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "ثعبة أفعوانية الذيل",
+      "scientific_name": "Acanthodactylus opheodurus",
+      "genus": "ثعبة",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "ثعبة عربية",
+      "scientific_name": "Acanthodactylus arabicus",
+      "genus": "ثعبة",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "سحلية الدودة العربية",
+      "scientific_name": "Agamodon arabicus",
+      "genus": "أم حبين المسننة",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "سقنقور همبريشي",
+      "scientific_name": "Scincus hemprichii",
+      "genus": "سقنقور",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "ورل يمني",
+      "scientific_name": "Varanus yemenensis",
+      "genus": "ورل",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "حرباء شائعة",
+      "scientific_name": "Chamaeleo chamaeleon",
+      "genus": "كاميليو",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "وحر صخري",
+      "scientific_name": "Agama adramitana",
+      "genus": "عضرفوط",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "حرباء ذات القلنسوة",
+      "scientific_name": "Chamaeleo calyptratus",
+      "genus": "كاميليو",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "حرباء عربية",
+      "scientific_name": "Chamaeleo arabicus",
+      "genus": "الحرباء",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "برص كبير",
+      "scientific_name": "Hemidactylus robustus",
+      "genus": "نصفي الأصابع",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "برص دقيق",
+      "scientific_name": "Hemidactylus minutus",
+      "genus": "نصفي الأصابع",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "برص ورقي الأصابع العربي",
+      "scientific_name": "Hemidactylus homoeolepis",
+      "genus": "نصفي الأصابع",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "عريض الحرشفة الشريطي",
+      "scientific_name": "Eurylepis taeniolata",
+      "genus": "عريض الحرشفة",
+      "group": "الزواحف"
+    },
+    {
+      "common_name": "ناشر عربي",
+      "scientific_name": "Uromastyx yemenensis",
+      "genus": "ناشرات حقيقية",
+      "group": "الثعابين"
+    },
+    {
+      "common_name": "ثعبان القط العربي",
+      "scientific_name": "Telescopus dhara",
+      "genus": "مقرابية",
+      "group": "الثعابين"
+    },
+    {
+      "common_name": "ثعبان البحر أصفر البطن",
+      "scientific_name": "ydrophis platurus",
+      "genus": "غيدقة",
+      "group": "الثعابين"
+    },
+    {
+      "common_name": "أفعى أم الجنيب",
+      "scientific_name": "Cerastes gasperettii",
+      "genus": "القرناء",
+      "group": "الثعابين"
+    },
+    {
+      "common_name": "حارية بوركيني",
+      "scientific_name": "Echis borkini",
+      "genus": "حارية",
+      "group": "الثعابين"
+    },
+    {
+      "common_name": "حارية خوساتسكي",
+      "scientific_name": "Echis khosatzkii",
+      "genus": "حارية",
+      "group": "الثعابين"
+    },
+    {
+      "common_name": "ضب يمني",
+      "scientific_name": "Uromastyx yemenensis",
+      "genus": "ضب",
+      "group": "الضبّ"
+    },
+    {
+      "common_name": "ضب شبراقي",
+      "scientific_name": "Uromastyx shobraki",
+      "genus": "ضب",
+      "group": "الضبّ"
+    }
+  ],
+  "meta": {
+    "title": "الزواحف والبرمائيات في اليمن - Free Download",
+    "description": "قائمة بأنواع الزواحف والبرمائيات المسجلة في اليمن مع الاسم الشائع بالعربية والاسم العلمي والجنس والمجموعة. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الزواحف والبرمائيات في اليمن | ListBase",
+    "seo_description": "Download الزواحف والبرمائيات في اليمن — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الزواحف_والبرمائيات_في_اليمن"
+    ]
+  }
+}
