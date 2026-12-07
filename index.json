@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-07T02:15:21.123Z",
-  "total_datasets": 595,
-  "total_records": 159475,
+  "generated": "2026-12-07T02:15:29.814Z",
+  "total_datasets": 596,
+  "total_records": 159494,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -15283,6 +15283,37 @@
         "xlsx": {
           "name": "ar-turath-alami-alurdun_AR.xlsx",
           "size": 11847
+        }
+      }
+    },
+    {
+      "id": "ar-turath-alami-lubnan",
+      "name": "مواقع التراث العالمي في لبنان",
+      "category": "tourism",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "status",
+        "location",
+        "lat",
+        "lon",
+        "type",
+        "criteria",
+        "unesco_ref",
+        "year",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_مواقع_التراث_العالمي_في_لبنان",
+      "updated": "2026-12",
+      "size": 16638,
+      "files": {
+        "csv": {
+          "name": "ar-turath-alami-lubnan_AR.csv",
+          "size": 10726
+        },
+        "xlsx": {
+          "name": "ar-turath-alami-lubnan_AR.xlsx",
+          "size": 10912
         }
       }
     },
