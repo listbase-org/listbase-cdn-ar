@@ -1,0 +1,484 @@
+{
+  "id": "ar-jaraid-almaghrib",
+  "name": "الجرائد والصحف في المغرب",
+  "title": "الجرائد والصحف في المغرب",
+  "description": "قائمة بالجرائد والصحف المغربية الورقية والإلكترونية مع سنة التأسيس ولغة النشر والتبعية الحزبية أو المستقلة والناشر والموقع الإلكتروني وعدد النسخ الموزعة حيث يتوفر.",
+  "category": "culture",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_جرائد_المغرب",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_جرائد_المغرب",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "affiliation",
+      "label": "Affiliation",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    },
+    {
+      "key": "circulation",
+      "label": "Circulation",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Morocco Mirror",
+      "founded": 2012,
+      "language": "الإنجليزية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.moroccomirror.com",
+      "circulation": ""
+    },
+    {
+      "name": "المغرب تايمز",
+      "founded": 2012,
+      "language": "الإنجليزية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.themoroccantimes.com",
+      "circulation": ""
+    },
+    {
+      "name": "موروكو بيزنس نيوز",
+      "founded": 2008,
+      "language": "الإنجليزية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.moroccobusinessnews.com",
+      "circulation": ""
+    },
+    {
+      "name": "إم بي سي تايمز",
+      "founded": 2013,
+      "language": "الإنجليزية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.mbctimes.com",
+      "circulation": ""
+    },
+    {
+      "name": "موروكو نيولاين",
+      "founded": 2007,
+      "language": "الإنجليزية",
+      "affiliation": "مستقلة",
+      "publisher": "New Commerce Group",
+      "website": "www.morocconewsline.com",
+      "circulation": ""
+    },
+    {
+      "name": "لو جورنال إبدومادير",
+      "founded": 1997,
+      "language": "الفرنسية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "",
+      "circulation": ""
+    },
+    {
+      "name": "لاديبيش (المغرب)",
+      "founded": 1905,
+      "language": "الفرنسية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "",
+      "circulation": ""
+    },
+    {
+      "name": "العلم",
+      "founded": 1946,
+      "language": "العربية",
+      "affiliation": "حزب الاستقلال",
+      "publisher": "",
+      "website": "alalam.ma",
+      "circulation": ""
+    },
+    {
+      "name": "التجديد",
+      "founded": 1996,
+      "language": "العربية",
+      "affiliation": "حركة التوحيد والإصلاح",
+      "publisher": "",
+      "website": "attajdid.ma",
+      "circulation": 5120
+    },
+    {
+      "name": "الاتحاد الاشتراكي",
+      "founded": 1983,
+      "language": "العربية",
+      "affiliation": "حزب الاتحاد الاشتراكي للقوات الشعبية",
+      "publisher": "",
+      "website": "",
+      "circulation": 15425
+    },
+    {
+      "name": "ليبراسيون",
+      "founded": 1964,
+      "language": "الفرنسية",
+      "affiliation": "حزب الاتحاد الاشتراكي للقوات الشعبية",
+      "publisher": "",
+      "website": "libe.ma",
+      "circulation": 15425
+    },
+    {
+      "name": "البيان",
+      "founded": 1971,
+      "language": "الفرنسية",
+      "affiliation": "حزب التقدم والاشتراكية",
+      "publisher": "",
+      "website": "albayane.ma",
+      "circulation": 2567
+    },
+    {
+      "name": "جريدة بيان اليوم",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "حزب التقدم والاشتراكية",
+      "publisher": "",
+      "website": "bayanealyaoume.ma",
+      "circulation": ""
+    },
+    {
+      "name": "ليكونوميست",
+      "founded": 1991,
+      "language": "الفرنسية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "leconomiste.com",
+      "circulation": 15690
+    },
+    {
+      "name": "لا نوفيل تريبين",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "حزب التقدم والاشتراكية",
+      "publisher": "",
+      "website": "lanouvelletribune.com",
+      "circulation": 7863
+    },
+    {
+      "name": "لا في إكو",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "lavieeco.com",
+      "circulation": 14279
+    },
+    {
+      "name": "لو ماتان",
+      "founded": 1972,
+      "language": "الفرنسية",
+      "affiliation": "ملكية",
+      "publisher": "مجموعة ماغوك سواغ",
+      "website": "lematin.ma",
+      "circulation": 60000
+    },
+    {
+      "name": "الصباح",
+      "founded": 2000,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "assabah.press.ma",
+      "circulation": 125000
+    },
+    {
+      "name": "طنجة7",
+      "founded": 2013,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "tanja7.com",
+      "circulation": ""
+    },
+    {
+      "name": "البيضاوي",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "albidaoui.ma",
+      "circulation": 12445
+    },
+    {
+      "name": "المنعطف",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "التجمع الوطني للأحرار",
+      "publisher": "",
+      "website": "almounaataf.ma",
+      "circulation": ""
+    },
+    {
+      "name": "الأحداث المغربية",
+      "founded": 1998,
+      "language": "العربية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "ahdath.info",
+      "circulation": 48250
+    },
+    {
+      "name": "الصحيفة المغربية",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "",
+      "circulation": 22534
+    },
+    {
+      "name": "أجوردوي لوماروك",
+      "founded": 2001,
+      "language": "الفرنسية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "aujourdhui.ma",
+      "circulation": 20000
+    },
+    {
+      "name": "جريدة الأيام المغربية",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "alayam.ma",
+      "circulation": 29678
+    },
+    {
+      "name": "لوبنيون",
+      "founded": 1965,
+      "language": "الفرنسية",
+      "affiliation": "حزب الاستقلال",
+      "publisher": "",
+      "website": "lopinion.ma",
+      "circulation": 29678
+    },
+    {
+      "name": "لاكازيت",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "lagazettedumaroc.com",
+      "circulation": 5787
+    },
+    {
+      "name": "Finances News Hebdo",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "financesnews.press.ma",
+      "circulation": ""
+    },
+    {
+      "name": "توزا",
+      "founded": "",
+      "language": "الأمازيغية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "",
+      "circulation": ""
+    },
+    {
+      "name": "المعنى",
+      "founded": "",
+      "language": "الإسبانية",
+      "affiliation": "ملكية",
+      "publisher": "مجموعة ماغوك سواغ",
+      "website": "",
+      "circulation": ""
+    },
+    {
+      "name": "المنتخب",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "almountakhab.com",
+      "circulation": ""
+    },
+    {
+      "name": "النخبة",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "annoukhba.com",
+      "circulation": ""
+    },
+    {
+      "name": "الحركة",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "الحركة الشعبية",
+      "publisher": "",
+      "website": "harakamp.org.ma",
+      "circulation": ""
+    },
+    {
+      "name": "الصحراء المغربية",
+      "founded": 1989,
+      "language": "العربية",
+      "affiliation": "ملكية",
+      "publisher": "مجموعة ماغوك سواغ",
+      "website": "almaghribia.ma",
+      "circulation": ""
+    },
+    {
+      "name": "المستقلة",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "",
+      "publisher": "",
+      "website": "",
+      "circulation": ""
+    },
+    {
+      "name": "صحافة اليوم",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.sahafat-alyawm.net",
+      "circulation": ""
+    },
+    {
+      "name": "لي نوفيل دي نور",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.lesnouvellesdunord.com",
+      "circulation": ""
+    },
+    {
+      "name": "جريدة طنجة",
+      "founded": "",
+      "language": "الفرنسية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "lejournaldetanger.com",
+      "circulation": 7000
+    },
+    {
+      "name": "Morocco Board News",
+      "founded": "",
+      "language": "الإنجليزية",
+      "affiliation": "مستقلة",
+      "publisher": "MoroccoBoard News Service",
+      "website": "moroccoboard.com",
+      "circulation": ""
+    },
+    {
+      "name": "جريدة المساء المغربية",
+      "founded": 2006,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "almessa.net.eg",
+      "circulation": 170000
+    },
+    {
+      "name": "الصحيفة",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "",
+      "circulation": ""
+    },
+    {
+      "name": "صدى الصباحية",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "مجموعة ماغوك سواغ",
+      "website": "",
+      "circulation": 35000
+    },
+    {
+      "name": "ماروك بريس",
+      "founded": 2004,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "marocpress.ma",
+      "circulation": ""
+    },
+    {
+      "name": "خبيرات",
+      "founded": 2013,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "khbirate.com",
+      "circulation": ""
+    },
+    {
+      "name": "كوورة ماك",
+      "founded": 2004,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "kooramag.com",
+      "circulation": ""
+    },
+    {
+      "name": "جريدة الأخبار المغربية",
+      "founded": "",
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "",
+      "website": "www.alakhbar.press.ma",
+      "circulation": ""
+    },
+    {
+      "name": "مغاربة بلا حدود",
+      "founded": 2014,
+      "language": "العربية",
+      "affiliation": "مستقلة",
+      "publisher": "FMAP UNION",
+      "website": "https://web.archive.org/web/20250405164354/https://magharibabilahodoud.ma/",
+      "circulation": ""
+    }
+  ],
+  "meta": {
+    "title": "الجرائد والصحف في المغرب - Free Download",
+    "description": "قائمة بالجرائد والصحف المغربية الورقية والإلكترونية مع سنة التأسيس ولغة النشر والتبعية الحزبية أو المستقلة والناشر والموقع الإلكتروني وعدد النسخ الموزعة حيث يتوفر. Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الجرائد والصحف في المغرب | ListBase",
+    "seo_description": "Download الجرائد والصحف في المغرب — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_جرائد_المغرب"
+    ]
+  }
+}

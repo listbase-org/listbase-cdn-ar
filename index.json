@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-07T02:15:38.928Z",
-  "total_datasets": 597,
-  "total_records": 159523,
+  "generated": "2026-12-08T02:08:11.643Z",
+  "total_datasets": 598,
+  "total_records": 159570,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -443,6 +443,34 @@
         "xlsx": {
           "name": "ar-asmaa_AR.xlsx",
           "size": 1631442
+        }
+      }
+    },
+    {
+      "id": "ar-jaraid-almaghrib",
+      "name": "الجرائد والصحف في المغرب",
+      "category": "culture",
+      "record_count": 47,
+      "columns": [
+        "name",
+        "founded",
+        "language",
+        "affiliation",
+        "publisher",
+        "website",
+        "circulation"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_جرائد_المغرب",
+      "updated": "2026-12",
+      "size": 13547,
+      "files": {
+        "csv": {
+          "name": "ar-jaraid-almaghrib_AR.csv",
+          "size": 4569
+        },
+        "xlsx": {
+          "name": "ar-jaraid-almaghrib_AR.xlsx",
+          "size": 9374
         }
       }
     },
