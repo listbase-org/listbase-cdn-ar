@@ -1,0 +1,336 @@
+{
+  "id": "ar-muhafazat-misr-hasab-alnatij-almahalli",
+  "name": "محافظات مصر حسب الناتج المحلي الإجمالي",
+  "title": "محافظات مصر حسب الناتج المحلي الإجمالي",
+  "description": "الناتج المحلي الإجمالي لمحافظات مصر بملايين الجنيهات (الاسمي) وبالدولار الدولي حسب تعادل القوة الشرائية، مع عدد السكان (2021) ونصيب الفرد وترتيب كل محافظة.",
+  "category": "economy",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_محافظات_مصر_حسب_الناتج_المحلي_الإجمالي",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_محافظات_مصر_حسب_الناتج_المحلي_الإجمالي",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "gdp_rank",
+      "label": "Gdp Rank",
+      "type": "number"
+    },
+    {
+      "key": "gdp_million_egp",
+      "label": "Gdp Million Egp",
+      "type": "number"
+    },
+    {
+      "key": "gdp_million_ppp_usd",
+      "label": "Gdp Million Ppp Usd",
+      "type": "number"
+    },
+    {
+      "key": "population_2021",
+      "label": "Population 2021",
+      "type": "number"
+    },
+    {
+      "key": "gdp_per_capita_egp",
+      "label": "Gdp Per Capita Egp",
+      "type": "number"
+    },
+    {
+      "key": "gdp_per_capita_ppp_usd",
+      "label": "Gdp Per Capita Ppp Usd",
+      "type": "number"
+    },
+    {
+      "key": "per_capita_rank",
+      "label": "Per Capita Rank",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "governorate": "محافظة القاهرة",
+      "gdp_rank": 1,
+      "gdp_million_egp": 1876650,
+      "gdp_million_ppp_usd": 413541,
+      "population_2021": 10044894,
+      "gdp_per_capita_egp": 186826,
+      "gdp_per_capita_ppp_usd": 41169,
+      "per_capita_rank": 5
+    },
+    {
+      "governorate": "محافظة الجيزة",
+      "gdp_rank": 2,
+      "gdp_million_egp": 770071,
+      "gdp_million_ppp_usd": 169694,
+      "population_2021": 9250791,
+      "gdp_per_capita_egp": 83244,
+      "gdp_per_capita_ppp_usd": 18347,
+      "per_capita_rank": 9
+    },
+    {
+      "governorate": "محافظة الإسكندرية",
+      "gdp_rank": 3,
+      "gdp_million_egp": 565875,
+      "gdp_million_ppp_usd": 124697,
+      "population_2021": 5441866,
+      "gdp_per_capita_egp": 103985,
+      "gdp_per_capita_ppp_usd": 22914,
+      "per_capita_rank": 7
+    },
+    {
+      "governorate": "محافظة القليوبية",
+      "gdp_rank": 4,
+      "gdp_million_egp": 339316,
+      "gdp_million_ppp_usd": 74772,
+      "population_2021": 5982567,
+      "gdp_per_capita_egp": 56717,
+      "gdp_per_capita_ppp_usd": 12498,
+      "per_capita_rank": 13
+    },
+    {
+      "governorate": "محافظة الشرقية",
+      "gdp_rank": 5,
+      "gdp_million_egp": 302065,
+      "gdp_million_ppp_usd": 66563,
+      "population_2021": 7682770,
+      "gdp_per_capita_egp": 39317,
+      "gdp_per_capita_ppp_usd": 8663,
+      "per_capita_rank": 18
+    },
+    {
+      "governorate": "محافظة الدقهلية",
+      "gdp_rank": 6,
+      "gdp_million_egp": 294016,
+      "gdp_million_ppp_usd": 64790,
+      "population_2021": 6889962,
+      "gdp_per_capita_egp": 42673,
+      "gdp_per_capita_ppp_usd": 9403,
+      "per_capita_rank": 16
+    },
+    {
+      "governorate": "محافظة البحيرة",
+      "gdp_rank": 7,
+      "gdp_million_egp": 288857,
+      "gdp_million_ppp_usd": 63653,
+      "population_2021": 6676858,
+      "gdp_per_capita_egp": 43262,
+      "gdp_per_capita_ppp_usd": 9533,
+      "per_capita_rank": 15
+    },
+    {
+      "governorate": "محافظة بورسعيد",
+      "gdp_rank": 8,
+      "gdp_million_egp": 190154,
+      "gdp_million_ppp_usd": 41903,
+      "population_2021": 780515,
+      "gdp_per_capita_egp": 243626,
+      "gdp_per_capita_ppp_usd": 53686,
+      "per_capita_rank": 2
+    },
+    {
+      "governorate": "محافظة الغربية",
+      "gdp_rank": 9,
+      "gdp_million_egp": 173762,
+      "gdp_million_ppp_usd": 38290,
+      "population_2021": 5309440,
+      "gdp_per_capita_egp": 32727,
+      "gdp_per_capita_ppp_usd": 7212,
+      "per_capita_rank": 22
+    },
+    {
+      "governorate": "محافظة المنوفية",
+      "gdp_rank": 10,
+      "gdp_million_egp": 157267,
+      "gdp_million_ppp_usd": 34656,
+      "population_2021": 4604599,
+      "gdp_per_capita_egp": 34154,
+      "gdp_per_capita_ppp_usd": 7526,
+      "per_capita_rank": 20
+    },
+    {
+      "governorate": "محافظة كفر الشيخ",
+      "gdp_rank": 11,
+      "gdp_million_egp": 151053,
+      "gdp_million_ppp_usd": 33286,
+      "population_2021": 3620887,
+      "gdp_per_capita_egp": 41717,
+      "gdp_per_capita_ppp_usd": 9193,
+      "per_capita_rank": 17
+    },
+    {
+      "governorate": "محافظة الفيوم",
+      "gdp_rank": 12,
+      "gdp_million_egp": 133504,
+      "gdp_million_ppp_usd": 29419,
+      "population_2021": 3928020,
+      "gdp_per_capita_egp": 33988,
+      "gdp_per_capita_ppp_usd": 7490,
+      "per_capita_rank": 21
+    },
+    {
+      "governorate": "محافظة المنيا",
+      "gdp_rank": 13,
+      "gdp_million_egp": 130976,
+      "gdp_million_ppp_usd": 28862,
+      "population_2021": 6077791,
+      "gdp_per_capita_egp": 21550,
+      "gdp_per_capita_ppp_usd": 4749,
+      "per_capita_rank": 26
+    },
+    {
+      "governorate": "محافظة أسيوط",
+      "gdp_rank": 14,
+      "gdp_million_egp": 126143,
+      "gdp_million_ppp_usd": 27797,
+      "population_2021": 4847735,
+      "gdp_per_capita_egp": 26021,
+      "gdp_per_capita_ppp_usd": 5734,
+      "per_capita_rank": 23
+    },
+    {
+      "governorate": "محافظة السويس",
+      "gdp_rank": 15,
+      "gdp_million_egp": 119129,
+      "gdp_million_ppp_usd": 26251,
+      "population_2021": 773840,
+      "gdp_per_capita_egp": 153945,
+      "gdp_per_capita_ppp_usd": 33923,
+      "per_capita_rank": 6
+    },
+    {
+      "governorate": "محافظة مطروح",
+      "gdp_rank": 16,
+      "gdp_million_egp": 115552,
+      "gdp_million_ppp_usd": 25463,
+      "population_2021": 511545,
+      "gdp_per_capita_egp": 225888,
+      "gdp_per_capita_ppp_usd": 49777,
+      "per_capita_rank": 3
+    },
+    {
+      "governorate": "محافظة دمياط",
+      "gdp_rank": 17,
+      "gdp_million_egp": 110340,
+      "gdp_million_ppp_usd": 24314,
+      "population_2021": 1585253,
+      "gdp_per_capita_egp": 69604,
+      "gdp_per_capita_ppp_usd": 15338,
+      "per_capita_rank": 10
+    },
+    {
+      "governorate": "محافظة سوهاج",
+      "gdp_rank": 18,
+      "gdp_million_egp": 107756,
+      "gdp_million_ppp_usd": 23745,
+      "population_2021": 5486409,
+      "gdp_per_capita_egp": 19641,
+      "gdp_per_capita_ppp_usd": 4328,
+      "per_capita_rank": 27
+    },
+    {
+      "governorate": "محافظة الإسماعيلية",
+      "gdp_rank": 19,
+      "gdp_million_egp": 91127,
+      "gdp_million_ppp_usd": 20910,
+      "population_2021": 1408847,
+      "gdp_per_capita_egp": 64682,
+      "gdp_per_capita_ppp_usd": 14253,
+      "per_capita_rank": 12
+    },
+    {
+      "governorate": "محافظة بني سويف",
+      "gdp_rank": 20,
+      "gdp_million_egp": 87194,
+      "gdp_million_ppp_usd": 19214,
+      "population_2021": 3455733,
+      "gdp_per_capita_egp": 25232,
+      "gdp_per_capita_ppp_usd": 5560,
+      "per_capita_rank": 24
+    },
+    {
+      "governorate": "محافظة قنا",
+      "gdp_rank": 21,
+      "gdp_million_egp": 80395,
+      "gdp_million_ppp_usd": 17716,
+      "population_2021": 3492867,
+      "gdp_per_capita_egp": 23017,
+      "gdp_per_capita_ppp_usd": 5072,
+      "per_capita_rank": 25
+    },
+    {
+      "governorate": "محافظة أسوان",
+      "gdp_rank": 22,
+      "gdp_million_egp": 76265,
+      "gdp_million_ppp_usd": 16806,
+      "population_2021": 1600210,
+      "gdp_per_capita_egp": 47659,
+      "gdp_per_capita_ppp_usd": 10502,
+      "per_capita_rank": 14
+    },
+    {
+      "governorate": "محافظة البحر الأحمر",
+      "gdp_rank": 23,
+      "gdp_million_egp": 75872,
+      "gdp_million_ppp_usd": 16719,
+      "population_2021": 390070,
+      "gdp_per_capita_egp": 194509,
+      "gdp_per_capita_ppp_usd": 42862,
+      "per_capita_rank": 4
+    },
+    {
+      "governorate": "محافظة جنوب سيناء",
+      "gdp_rank": 24,
+      "gdp_million_egp": 58386,
+      "gdp_million_ppp_usd": 12866,
+      "population_2021": 112672,
+      "gdp_per_capita_egp": 518194,
+      "gdp_per_capita_ppp_usd": 114190,
+      "per_capita_rank": 1
+    },
+    {
+      "governorate": "محافظة شمال سيناء",
+      "gdp_rank": 25,
+      "gdp_million_egp": 48932,
+      "gdp_million_ppp_usd": 10783,
+      "population_2021": 492555,
+      "gdp_per_capita_egp": 99343,
+      "gdp_per_capita_ppp_usd": 21891,
+      "per_capita_rank": 8
+    },
+    {
+      "governorate": "محافظة الأقصر",
+      "gdp_rank": 26,
+      "gdp_million_egp": 46634,
+      "gdp_million_ppp_usd": 10276,
+      "population_2021": 1352818,
+      "gdp_per_capita_egp": 34472,
+      "gdp_per_capita_ppp_usd": 7596,
+      "per_capita_rank": 19
+    },
+    {
+      "governorate": "محافظة الوادي الجديد",
+      "gdp_rank": 27,
+      "gdp_million_egp": 16963,
+      "gdp_million_ppp_usd": 3738,
+      "population_2021": 259174,
+      "gdp_per_capita_egp": 65450,
+      "gdp_per_capita_ppp_usd": 14423,
+      "per_capita_rank": 11
+    }
+  ],
+  "meta": {
+    "title": "محافظات مصر حسب الناتج المحلي الإجمالي - Free Download",
+    "description": "الناتج المحلي الإجمالي لمحافظات مصر بملايين الجنيهات (الاسمي) وبالدولار الدولي حسب تعادل القوة الشرائية، مع عدد السكان (2021) ونصيب الفرد وترتيب كل محافظة. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "محافظات مصر حسب الناتج المحلي الإجمالي | ListBase",
+    "seo_description": "Download محافظات مصر حسب الناتج المحلي الإجمالي — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_محافظات_مصر_حسب_الناتج_المحلي_الإجمالي"
+    ]
+  }
+}

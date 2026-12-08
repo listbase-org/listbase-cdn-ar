@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-08T02:08:21.792Z",
-  "total_datasets": 599,
-  "total_records": 159588,
+  "generated": "2026-12-08T02:08:29.830Z",
+  "total_datasets": 600,
+  "total_records": 159615,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -787,6 +787,35 @@
         "xlsx": {
           "name": "ar-muaddal-albitala-aldual-alarabiya_AR.xlsx",
           "size": 7273
+        }
+      }
+    },
+    {
+      "id": "ar-muhafazat-misr-hasab-alnatij-almahalli",
+      "name": "محافظات مصر حسب الناتج المحلي الإجمالي",
+      "category": "economy",
+      "record_count": 27,
+      "columns": [
+        "governorate",
+        "gdp_rank",
+        "gdp_million_egp",
+        "gdp_million_ppp_usd",
+        "population_2021",
+        "gdp_per_capita_egp",
+        "gdp_per_capita_ppp_usd",
+        "per_capita_rank"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_محافظات_مصر_حسب_الناتج_المحلي_الإجمالي",
+      "updated": "2026-12",
+      "size": 10603,
+      "files": {
+        "csv": {
+          "name": "ar-muhafazat-misr-hasab-alnatij-almahalli_AR.csv",
+          "size": 2373
+        },
+        "xlsx": {
+          "name": "ar-muhafazat-misr-hasab-alnatij-almahalli_AR.xlsx",
+          "size": 8491
         }
       }
     },
