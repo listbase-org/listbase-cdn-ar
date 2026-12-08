@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-08T02:08:11.643Z",
-  "total_datasets": 598,
-  "total_records": 159570,
+  "generated": "2026-12-08T02:08:21.792Z",
+  "total_datasets": 599,
+  "total_records": 159588,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -13759,6 +13759,33 @@
         "xlsx": {
           "name": "ar-alihsaat-alhayawiya-almaghrib_AR.xlsx",
           "size": 9014
+        }
+      }
+    },
+    {
+      "id": "ar-muhafazat-aliraq-hasab-mumashir-altanmiya-albashariya",
+      "name": "محافظات العراق حسب مؤشر التنمية البشرية (2021)",
+      "category": "society",
+      "record_count": 18,
+      "columns": [
+        "rank",
+        "governorate",
+        "hdi_2021",
+        "trend",
+        "development_level",
+        "comparable_country"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_محافظات_العراق_حسب_مؤشر_التنمية_البشرية",
+      "updated": "2026-12",
+      "size": 6490,
+      "files": {
+        "csv": {
+          "name": "ar-muhafazat-aliraq-hasab-mumashir-altanmiya-albashariya_AR.csv",
+          "size": 1695
+        },
+        "xlsx": {
+          "name": "ar-muhafazat-aliraq-hasab-mumashir-altanmiya-albashariya_AR.xlsx",
+          "size": 7671
         }
       }
     },

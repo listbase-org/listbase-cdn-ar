@@ -1,0 +1,200 @@
+{
+  "id": "ar-muhafazat-aliraq-hasab-mumashir-altanmiya-albashariya",
+  "name": "محافظات العراق حسب مؤشر التنمية البشرية (2021)",
+  "title": "محافظات العراق حسب مؤشر التنمية البشرية (2021)",
+  "description": "ترتيب محافظات العراق حسب مؤشر التنمية البشرية دون الوطني لعام 2021، مع اتجاه التغير ومستوى التنمية ودولة ذات مؤشر مماثل.",
+  "category": "society",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_محافظات_العراق_حسب_مؤشر_التنمية_البشرية",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_محافظات_العراق_حسب_مؤشر_التنمية_البشرية",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "hdi_2021",
+      "label": "Hdi 2021",
+      "type": "number"
+    },
+    {
+      "key": "trend",
+      "label": "Trend",
+      "type": "string"
+    },
+    {
+      "key": "development_level",
+      "label": "Development Level",
+      "type": "string"
+    },
+    {
+      "key": "comparable_country",
+      "label": "Comparable Country",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "governorate": "محافظة كركوك",
+      "hdi_2021": 0.705,
+      "trend": "ارتفاع",
+      "development_level": "عالية",
+      "comparable_country": "جامايكا"
+    },
+    {
+      "rank": 2,
+      "governorate": "محافظة بغداد",
+      "hdi_2021": 0.704,
+      "trend": "ارتفاع",
+      "development_level": "عالية",
+      "comparable_country": "ساموا"
+    },
+    {
+      "rank": 2,
+      "governorate": "محافظة السليمانية (مع حلبجة)",
+      "hdi_2021": 0.704,
+      "trend": "ارتفاع",
+      "development_level": "عالية",
+      "comparable_country": "ساموا"
+    },
+    {
+      "rank": 4,
+      "governorate": "محافظة اربيل",
+      "hdi_2021": 0.702,
+      "trend": "ارتفاع",
+      "development_level": "عالية",
+      "comparable_country": "ساموا"
+    },
+    {
+      "rank": 5,
+      "governorate": "محافظة دهوك",
+      "hdi_2021": 0.701,
+      "trend": "ارتفاع",
+      "development_level": "عالية",
+      "comparable_country": "قيرغيزستان"
+    },
+    {
+      "rank": 6,
+      "governorate": "محافظة ديالى",
+      "hdi_2021": 0.695,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "ناورو"
+    },
+    {
+      "rank": 6,
+      "governorate": "محافظة نينوى (مع تلعفر)",
+      "hdi_2021": 0.695,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "ناورو"
+    },
+    {
+      "rank": 8,
+      "governorate": "محافظة صلاح الدين (مع طوز خورماتو)",
+      "hdi_2021": 0.692,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "الغابون"
+    },
+    {
+      "rank": 9,
+      "governorate": "محافظة ذي قار",
+      "hdi_2021": 0.684,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "بوتان"
+    },
+    {
+      "rank": 10,
+      "governorate": "محافظة بابل",
+      "hdi_2021": 0.682,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "بوتان"
+    },
+    {
+      "rank": 11,
+      "governorate": "محافظة الأنبار",
+      "hdi_2021": 0.68,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "بوتان"
+    },
+    {
+      "rank": 12,
+      "governorate": "محافظة القادسية",
+      "hdi_2021": 0.678,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "طاجيكستان"
+    },
+    {
+      "rank": 13,
+      "governorate": "محافظة كربلاء",
+      "hdi_2021": 0.666,
+      "trend": "انخفاض",
+      "development_level": "متوسطة",
+      "comparable_country": "نيكاراغوا"
+    },
+    {
+      "rank": 14,
+      "governorate": "محافظة البصرة",
+      "hdi_2021": 0.664,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "الرأس الأخضر"
+    },
+    {
+      "rank": 15,
+      "governorate": "محافظة واسط",
+      "hdi_2021": 0.656,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "توفالو"
+    },
+    {
+      "rank": 16,
+      "governorate": "محافظة النجف",
+      "hdi_2021": 0.655,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "توفالو"
+    },
+    {
+      "rank": 17,
+      "governorate": "محافظة المثنى",
+      "hdi_2021": 0.644,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "الهند"
+    },
+    {
+      "rank": 18,
+      "governorate": "محافظة ميسان",
+      "hdi_2021": 0.635,
+      "trend": "ارتفاع",
+      "development_level": "متوسطة",
+      "comparable_country": "ميكرونيزيا"
+    }
+  ],
+  "meta": {
+    "title": "محافظات العراق حسب مؤشر التنمية البشرية (2021) - Free Download",
+    "description": "ترتيب محافظات العراق حسب مؤشر التنمية البشرية دون الوطني لعام 2021، مع اتجاه التغير ومستوى التنمية ودولة ذات مؤشر مماثل. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "محافظات العراق حسب مؤشر التنمية البشرية (2021) | ListBase",
+    "seo_description": "Download محافظات العراق حسب مؤشر التنمية البشرية (2021) — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_محافظات_العراق_حسب_مؤشر_التنمية_البشرية"
+    ]
+  }
+}
