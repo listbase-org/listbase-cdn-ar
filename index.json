@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-09T02:17:35.034Z",
-  "total_datasets": 601,
-  "total_records": 159716,
+  "generated": "2026-12-09T02:17:44.830Z",
+  "total_datasets": 602,
+  "total_records": 159770,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1134,6 +1134,33 @@
         "xlsx": {
           "name": "ar-jamiat-misr_AR.xlsx",
           "size": 19891
+        }
+      }
+    },
+    {
+      "id": "ar-jamiat-suriya",
+      "name": "الجامعات والمعاهد العليا في سوريا",
+      "category": "education",
+      "record_count": 54,
+      "columns": [
+        "name",
+        "institution_type",
+        "sector",
+        "governorate",
+        "founded",
+        "website"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الجامعات_في_سوريا",
+      "updated": "2026-12",
+      "size": 14820,
+      "files": {
+        "csv": {
+          "name": "ar-jamiat-suriya_AR.csv",
+          "size": 5868
+        },
+        "xlsx": {
+          "name": "ar-jamiat-suriya_AR.xlsx",
+          "size": 9370
         }
       }
     },

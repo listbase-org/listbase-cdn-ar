@@ -1,0 +1,488 @@
+{
+  "id": "ar-jamiat-suriya",
+  "name": "الجامعات والمعاهد العليا في سوريا",
+  "title": "الجامعات والمعاهد العليا في سوريا",
+  "description": "قائمة الجامعات الحكومية والخاصة والمعاهد العليا في سوريا مع القطاع (حكومي/خاص) والمحافظة وسنة التأسيس والموقع الإلكتروني.",
+  "category": "education",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الجامعات_في_سوريا",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الجامعات_في_سوريا",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "institution_type",
+      "label": "Institution Type",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "جامعة دمشق",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 1923,
+      "website": "damascusuniversity.edu.sy"
+    },
+    {
+      "name": "جامعة حلب",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "حلب",
+      "founded": 1958,
+      "website": "alepuniv.edu.sy"
+    },
+    {
+      "name": "جامعة اللاذقية",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "اللاذقية",
+      "founded": 1971,
+      "website": "tishreen.edu.sy"
+    },
+    {
+      "name": "جامعة حمص",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "حمص",
+      "founded": 1979,
+      "website": "albaath-univ.edu.sy"
+    },
+    {
+      "name": "الجامعة الافتراضية السورية",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2002,
+      "website": "svuonline.org"
+    },
+    {
+      "name": "جامعة الفرات",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "دير الزور",
+      "founded": 2006,
+      "website": "alfuratuniv.edu.sy"
+    },
+    {
+      "name": "جامعة بلاد الشام",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2011,
+      "website": "shamkuftaro.org"
+    },
+    {
+      "name": "جامعة حماة",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "حماة",
+      "founded": 2014,
+      "website": "hama-univ.edu.sy"
+    },
+    {
+      "name": "جامعة طرطوس",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "طرطوس",
+      "founded": 2015,
+      "website": "tartous-univ.edu.sy"
+    },
+    {
+      "name": "جامعة إدلب",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "إدلب",
+      "founded": 2015,
+      "website": "idlib.university"
+    },
+    {
+      "name": "جامعة حلب في المناطق المحررة",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "حلب",
+      "founded": 2015,
+      "website": "uoaleppo.net"
+    },
+    {
+      "name": "جامعة القلمون",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "ريف دمشق",
+      "founded": 2003,
+      "website": "uok.edu.sy"
+    },
+    {
+      "name": "الجامعة العربية الدولية",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "دمشق",
+      "founded": 2004,
+      "website": "aiu.edu.sy"
+    },
+    {
+      "name": "الجامعة السورية الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "دمشق",
+      "founded": 2005,
+      "website": "spu.edu.sy"
+    },
+    {
+      "name": "الجامعة الدولية الخاصة للعلوم والتكنولوجيا",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "دمشق",
+      "founded": 2005,
+      "website": "iust.edu.sy"
+    },
+    {
+      "name": "جامعة الوادي الدولية",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حمص",
+      "founded": 2005,
+      "website": "wiu.edu.sy"
+    },
+    {
+      "name": "جامعة الرشيد الدولية الخاصة للعلوم والتكنولوجيا",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "دمشق",
+      "founded": 2007,
+      "website": "ru.edu.sy"
+    },
+    {
+      "name": "جامعة اليرموك الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "درعا",
+      "founded": 2008,
+      "website": "ypu.edu.sy"
+    },
+    {
+      "name": "الجامعة الوطنية الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حماة",
+      "founded": 2006,
+      "website": "wpu.edu.sy"
+    },
+    {
+      "name": "جامعة قرطبة الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": 2003,
+      "website": "cpu.edu.sy"
+    },
+    {
+      "name": "جامعة الاتحاد الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "الرقة",
+      "founded": 2004,
+      "website": "uu-sy.com"
+    },
+    {
+      "name": "جامعة الشهباء الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": 2005,
+      "website": "su.edu.sy"
+    },
+    {
+      "name": "جامعة الجزيرة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "دير الزور",
+      "founded": 2007,
+      "website": "jude.edu.sy"
+    },
+    {
+      "name": "الجامعة العربية الخاصة للعلوم والتكنولوجيا",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حماة",
+      "founded": 2007,
+      "website": "aust.edu.sy"
+    },
+    {
+      "name": "جامعة الأندلس للعلوم الطبية",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "طرطوس",
+      "founded": 2008,
+      "website": "au.edu.sy"
+    },
+    {
+      "name": "جامعة الحواش الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حمص",
+      "founded": 2009,
+      "website": "hpu.sy"
+    },
+    {
+      "name": "جامعة إيبلا الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "إدلب",
+      "founded": 2009,
+      "website": "ebla-uni.edu.sy"
+    },
+    {
+      "name": "جامعة الشام الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "ريف دمشق",
+      "founded": 2011,
+      "website": "aspu.edu.sy"
+    },
+    {
+      "name": "جامعة قاسيون الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "درعا",
+      "founded": 2014,
+      "website": "qpu.edu.sy"
+    },
+    {
+      "name": "جامعة الزهراء",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": 2014,
+      "website": "alzahraa.university"
+    },
+    {
+      "name": "جامعة الشمال الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "إدلب",
+      "founded": 2015,
+      "website": "spu-sy.org"
+    },
+    {
+      "name": "جامعة ماري الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "إدلب",
+      "founded": 2015,
+      "website": "mari-university.com"
+    },
+    {
+      "name": "جامعة الشام",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": 2015,
+      "website": "shamuniversity.com"
+    },
+    {
+      "name": "جامعة المنارة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "اللاذقية",
+      "founded": 2016,
+      "website": "manara.edu.sy"
+    },
+    {
+      "name": "جامعة أنطاكية السورية الخاصة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "ريف دمشق",
+      "founded": 2017,
+      "website": "asu.edu.sy"
+    },
+    {
+      "name": "الجامعة الدولية للعلوم والنهضة",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": 2017,
+      "website": "iusr.university"
+    },
+    {
+      "name": "كلية اللاهوت",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "دمشق",
+      "founded": 2021,
+      "website": ""
+    },
+    {
+      "name": "جامعة الحياة للعلوم الطبية",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "إدلب",
+      "founded": "",
+      "website": "meduc.net"
+    },
+    {
+      "name": "الأكاديمية السورية للطاقة البديلة والعلوم",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "إدلب",
+      "founded": "",
+      "website": "syriansae.org"
+    },
+    {
+      "name": "جامعة باشاك شهير",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": "",
+      "website": "bs-uni.com"
+    },
+    {
+      "name": "جامعة آرام",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": "",
+      "website": ""
+    },
+    {
+      "name": "جامعة المعالي",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": "",
+      "website": "almaali-univ.org"
+    },
+    {
+      "name": "الجامعة السورية للعلوم والتكنولوجيا",
+      "institution_type": "جامعة",
+      "sector": "خاصة",
+      "governorate": "حلب",
+      "founded": "",
+      "website": ""
+    },
+    {
+      "name": "المعهد الوطني للإدارة العامة",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2002,
+      "website": "https://web.archive.org/web/20230907040922/http://www.ina.edu.sy/pages/home.aspx"
+    },
+    {
+      "name": "المعهد العالي للفنون المسرحية",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 1977,
+      "website": ""
+    },
+    {
+      "name": "المعهد العالي للعلوم التطبيقية والتكنولوجيا",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 1983,
+      "website": "hiast.edu.sy"
+    },
+    {
+      "name": "المعهد العالي لإدارة الأعمال",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2001,
+      "website": "hiba.edu.sy"
+    },
+    {
+      "name": "المعهد العالي للفنون السينمائية",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2021,
+      "website": ""
+    },
+    {
+      "name": "المعهد العالي للموسيقا",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 1990,
+      "website": "him-damascus.com"
+    },
+    {
+      "name": "المعهد العالي للتخطيط الإقليمي",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2015,
+      "website": "https://web.archive.org/web/20220213210250/http://damascusuniversity.edu.sy/hiorp/"
+    },
+    {
+      "name": "معهد التخطيط الاقتصادي والاجتماعي",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 1966,
+      "website": ""
+    },
+    {
+      "name": "المعهد العالي للدراسات والبحوث السكانية",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": 2003,
+      "website": "hidsr.edu.sy"
+    },
+    {
+      "name": "المعهد العالي للقضاء",
+      "institution_type": "معهد عالٍ",
+      "sector": "حكومية",
+      "governorate": "دمشق",
+      "founded": "",
+      "website": ""
+    },
+    {
+      "name": "جامعة روجافا",
+      "institution_type": "جامعة",
+      "sector": "حكومية",
+      "governorate": "الحسكة",
+      "founded": 2016,
+      "website": "https://web.archive.org/web/20210701013719/https://www.rojavauni.com/ar/"
+    }
+  ],
+  "meta": {
+    "title": "الجامعات والمعاهد العليا في سوريا - Free Download",
+    "description": "قائمة الجامعات الحكومية والخاصة والمعاهد العليا في سوريا مع القطاع (حكومي/خاص) والمحافظة وسنة التأسيس والموقع الإلكتروني. Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الجامعات والمعاهد العليا في سوريا | ListBase",
+    "seo_description": "Download الجامعات والمعاهد العليا في سوريا — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الجامعات_في_سوريا"
+    ]
+  }
+}
