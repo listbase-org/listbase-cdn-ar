@@ -1,0 +1,148 @@
+{
+  "id": "ar-rumuz-alittisal-almanatiq-misr",
+  "name": "رموز الاتصال الهاتفي للمناطق والمدن في مصر",
+  "title": "رموز الاتصال الهاتفي للمناطق والمدن في مصر",
+  "description": "رموز الاتصال (مفاتيح المناطق) للهاتف الأرضي في المدن والمحافظات المصرية مع صيغة الرقم المحلية والدولية (+20).",
+  "category": "tech",
+  "source": "https://ar.wikipedia.org/wiki/أرقام_الهاتف_في_مصر",
+  "source_url": "https://ar.wikipedia.org/wiki/أرقام_الهاتف_في_مصر",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "area_code",
+      "label": "Area Code",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "area": "القاهرة الكبرى (القاهرة ، الجيزة ، وأجزاء من القليوبية)",
+      "area_code": "02"
+    },
+    {
+      "area": "الإسكندرية",
+      "area_code": "03"
+    },
+    {
+      "area": "العريش",
+      "area_code": "068"
+    },
+    {
+      "area": "أسيوط",
+      "area_code": "088"
+    },
+    {
+      "area": "أسوان",
+      "area_code": "097"
+    },
+    {
+      "area": "بنها",
+      "area_code": "013"
+    },
+    {
+      "area": "بني سويف",
+      "area_code": "082"
+    },
+    {
+      "area": "دمنهور",
+      "area_code": "045"
+    },
+    {
+      "area": "دمياط",
+      "area_code": "057"
+    },
+    {
+      "area": "الفيوم",
+      "area_code": "084"
+    },
+    {
+      "area": "الإسماعيلية",
+      "area_code": "064"
+    },
+    {
+      "area": "كفر الشيخ",
+      "area_code": "047"
+    },
+    {
+      "area": "الأقصر",
+      "area_code": "095"
+    },
+    {
+      "area": "مرسى مطروح",
+      "area_code": "046"
+    },
+    {
+      "area": "المنصورة",
+      "area_code": "050"
+    },
+    {
+      "area": "المنيا",
+      "area_code": "086"
+    },
+    {
+      "area": "المنوفية",
+      "area_code": "048"
+    },
+    {
+      "area": "الوادي الجديد",
+      "area_code": "092"
+    },
+    {
+      "area": "بورسعيد",
+      "area_code": "066"
+    },
+    {
+      "area": "قنا",
+      "area_code": "096"
+    },
+    {
+      "area": "البحر الأحمر",
+      "area_code": "065"
+    },
+    {
+      "area": "سوهاج",
+      "area_code": "093"
+    },
+    {
+      "area": "السويس",
+      "area_code": "062"
+    },
+    {
+      "area": "طنطا",
+      "area_code": "040"
+    },
+    {
+      "area": "الطور",
+      "area_code": "069"
+    },
+    {
+      "area": "الزقازيق",
+      "area_code": "055"
+    },
+    {
+      "area": "العاشر من رمضان",
+      "area_code": "055"
+    },
+    {
+      "area": "القليوبية",
+      "area_code": "013"
+    }
+  ],
+  "meta": {
+    "title": "رموز الاتصال الهاتفي للمناطق والمدن في مصر - Free Download",
+    "description": "رموز الاتصال (مفاتيح المناطق) للهاتف الأرضي في المدن والمحافظات المصرية مع صيغة الرقم المحلية والدولية (+20). Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "رموز الاتصال الهاتفي للمناطق والمدن في مصر | ListBase",
+    "seo_description": "Download رموز الاتصال الهاتفي للمناطق والمدن في مصر — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/أرقام_الهاتف_في_مصر"
+    ]
+  }
+}

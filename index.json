@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-09T02:17:44.830Z",
-  "total_datasets": 602,
-  "total_records": 159770,
+  "generated": "2026-12-09T02:17:55.041Z",
+  "total_datasets": 603,
+  "total_records": 159798,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -14550,6 +14550,29 @@
         "xlsx": {
           "name": "ar-nitaqat-alintarnit-alarabiya-lildual_AR.xlsx",
           "size": 7195
+        }
+      }
+    },
+    {
+      "id": "ar-rumuz-alittisal-almanatiq-misr",
+      "name": "رموز الاتصال الهاتفي للمناطق والمدن في مصر",
+      "category": "tech",
+      "record_count": 28,
+      "columns": [
+        "area",
+        "area_code"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/أرقام_الهاتف_في_مصر",
+      "updated": "2026-12",
+      "size": 3858,
+      "files": {
+        "csv": {
+          "name": "ar-rumuz-alittisal-almanatiq-misr_AR.csv",
+          "size": 764
+        },
+        "xlsx": {
+          "name": "ar-rumuz-alittisal-almanatiq-misr_AR.xlsx",
+          "size": 7403
         }
       }
     },
