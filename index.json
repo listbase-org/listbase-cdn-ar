@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-08T02:08:29.830Z",
-  "total_datasets": 600,
-  "total_records": 159615,
+  "generated": "2026-12-09T02:17:35.034Z",
+  "total_datasets": 601,
+  "total_records": 159716,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1242,6 +1242,34 @@
         "xlsx": {
           "name": "ar-afdal-100-film-misri_AR.xlsx",
           "size": 11413
+        }
+      }
+    },
+    {
+      "id": "ar-aflam-arabiya-muqaddama-lilawskar",
+      "name": "الأفلام العربية المقدمة لجائزة الأوسكار لأفضل فيلم دولي",
+      "category": "entertainment",
+      "record_count": 101,
+      "columns": [
+        "country",
+        "year",
+        "title",
+        "other_title",
+        "language",
+        "director",
+        "result"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الأفلام_الجزائرية_في_الترشيحات_الأولية_لجائزة_الأوسكار_لأفضل_فلم_أجنبي",
+      "updated": "2026-12",
+      "size": 28204,
+      "files": {
+        "csv": {
+          "name": "ar-aflam-arabiya-muqaddama-lilawskar_AR.csv",
+          "size": 11637
+        },
+        "xlsx": {
+          "name": "ar-aflam-arabiya-muqaddama-lilawskar_AR.xlsx",
+          "size": 12991
         }
       }
     },

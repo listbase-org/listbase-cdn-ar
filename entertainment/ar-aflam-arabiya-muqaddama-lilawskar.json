@@ -1,0 +1,970 @@
+{
+  "id": "ar-aflam-arabiya-muqaddama-lilawskar",
+  "name": "الأفلام العربية المقدمة لجائزة الأوسكار لأفضل فيلم دولي",
+  "title": "الأفلام العربية المقدمة لجائزة الأوسكار لأفضل فيلم دولي",
+  "description": "قائمة بالأفلام التي قدمتها الدول العربية (عدا مصر) للترشيحات الأولية لجائزة الأوسكار لأفضل فيلم أجنبي/دولي، مع البلد والسنة والعنوان واللغة والمخرج ونتيجة الترشيح.",
+  "category": "entertainment",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الأفلام_الجزائرية_في_الترشيحات_الأولية_لجائزة_الأوسكار_لأفضل_فلم_أجنبي",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الأفلام_الجزائرية_في_الترشيحات_الأولية_لجائزة_الأوسكار_لأفضل_فلم_أجنبي",
+  "updated": "2026-12",
+  "record_count": 101,
+  "columns": [
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "other_title",
+      "label": "Other Title",
+      "type": "string"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "country": "الأردن",
+      "year": 2008,
+      "title": "كابتن أبو رائد",
+      "other_title": "",
+      "language": "",
+      "director": "أمين مطالقة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الأردن",
+      "year": 2015,
+      "title": "ذيب",
+      "other_title": "",
+      "language": "",
+      "director": "ناجي أبو نوار",
+      "result": "رُشِّح"
+    },
+    {
+      "country": "الأردن",
+      "year": 2016,
+      "title": "3000 ليلة",
+      "other_title": "",
+      "language": "",
+      "director": "مي المصري",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الأردن",
+      "year": 2020,
+      "title": "200 متر",
+      "other_title": "",
+      "language": "",
+      "director": "أمين نايفة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الأردن",
+      "year": 2021,
+      "title": "أميرة",
+      "other_title": "",
+      "language": "",
+      "director": "محمد دياب",
+      "result": ""
+    },
+    {
+      "country": "الأردن",
+      "year": 2022,
+      "title": "فرحة",
+      "other_title": "",
+      "language": "",
+      "director": "دارين ج. سلام",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الأردن",
+      "year": 2023,
+      "title": "إن شاء الله ولد",
+      "other_title": "",
+      "language": "",
+      "director": "أمجد الرشيد",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الأردن",
+      "year": 2024,
+      "title": "أرضي الحلوة",
+      "other_title": "",
+      "language": "",
+      "director": "Sareen Hairabedian سارين هيرابيديان",
+      "result": "تم سحب الترشيح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1969,
+      "title": "زاد",
+      "other_title": "Z",
+      "language": "",
+      "director": "كوستا غافراس",
+      "result": "فائز"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1975,
+      "title": "وقائع سنين الجمر",
+      "other_title": "Chronicle of the Years of Fire",
+      "language": "",
+      "director": "محمد الأخضر حمينة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1982,
+      "title": "رياح رملية",
+      "other_title": "Sandstorm",
+      "language": "",
+      "director": "محمد الأخضر حمينة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1983,
+      "title": "Le Bal",
+      "other_title": "",
+      "language": "",
+      "director": "إيتوري سكولا",
+      "result": "رُشِّح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1987,
+      "title": "الصورة الأخيرة",
+      "other_title": "The Last Image",
+      "language": "",
+      "director": "محمد الأخضر حمينة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1991,
+      "title": "شاب",
+      "other_title": "Cheb",
+      "language": "",
+      "director": "رشيد بوشارب",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1994,
+      "title": "خريف... أكتوبر في الجزائر",
+      "other_title": "Autumn: October in Algiers",
+      "language": "",
+      "director": "مالك الأخضر حامينة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1995,
+      "title": "Poussières de vie (غبار الحياة)",
+      "other_title": "Dust of Life",
+      "language": "",
+      "director": "رشيد بوشارب",
+      "result": "رُشِّح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 1996,
+      "title": "Salut cousin! (أهلا ابن العم!)",
+      "other_title": "Hi Cousin!",
+      "language": "",
+      "director": "مرزاق علواش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2000,
+      "title": "Little Senegal (السينغالي الصغير)",
+      "other_title": "Little Senegal",
+      "language": "",
+      "director": "رشيد بوشارب",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2001,
+      "title": "إن شاء الله الأحد",
+      "other_title": "Inch'Allah Dimanche",
+      "language": "",
+      "director": "يمينة بن قيقي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2002,
+      "title": "رشيدة",
+      "other_title": "Rachida",
+      "language": "",
+      "director": "يامينا بشير",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2006,
+      "title": "بلديون",
+      "other_title": "Days of Glory",
+      "language": "",
+      "director": "رشيد بوشارب",
+      "result": "رُشِّح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2008,
+      "title": "مسخرة",
+      "other_title": "Masquerades",
+      "language": "",
+      "director": "إلياس سالم",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2010,
+      "title": "خارجون عن القانون",
+      "other_title": "Outside the Law",
+      "language": "",
+      "director": "رشيد بوشارب",
+      "result": "رُشِّح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2012,
+      "title": "زبانة",
+      "other_title": "Zabana!",
+      "language": "",
+      "director": "سعيد ولد خليفة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2015,
+      "title": "غروب الظلال",
+      "other_title": "Twilight of Shadows",
+      "language": "",
+      "director": "محمد الأخضر حمينة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2016,
+      "title": "البئر",
+      "other_title": "The Well",
+      "language": "",
+      "director": "لطفي بوشوشي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2017,
+      "title": "الطريق إلى إسطنبول",
+      "other_title": "Road to Istanbul",
+      "language": "",
+      "director": "رشيد بوشارب",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2018,
+      "title": "إلى آخر الزمان",
+      "other_title": "Until the End of Time",
+      "language": "",
+      "director": "ياسمين شويخ",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الجزائر",
+      "year": 2019,
+      "title": "بابيشا",
+      "other_title": "Papicha",
+      "language": "",
+      "director": "مونيا مدور",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2013,
+      "title": "وجدة",
+      "other_title": "Wadjda",
+      "language": "العربية",
+      "director": "هيفاء المنصور",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2016,
+      "title": "بركة يقابل بركة",
+      "other_title": "Barakah Meets Barakah",
+      "language": "العربية",
+      "director": "محمود صباغ",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2019,
+      "title": "المرشحة المثالية",
+      "other_title": "The Perfect Candidate",
+      "language": "العربية",
+      "director": "هيفاء المنصور",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2020,
+      "title": "سيدة البحر",
+      "other_title": "Scales",
+      "language": "العربية",
+      "director": "شهد أمين",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2021,
+      "title": "حد الطار",
+      "other_title": "The Tambour of Retribution",
+      "language": "العربية",
+      "director": "عبد العزيز الشلاحي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2023,
+      "title": "أغنية الغراب",
+      "other_title": "Raven Song",
+      "language": "العربية",
+      "director": "محمد السلمان",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2024,
+      "title": "الهامور ح.ع",
+      "other_title": "",
+      "language": "العربية",
+      "director": "عبد الإله القرشي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2026,
+      "title": "هجرة",
+      "other_title": "",
+      "language": "العربية",
+      "director": "شهد أمين",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "السعودية",
+      "year": 2027,
+      "title": "مسألة حياة أو موت",
+      "other_title": "",
+      "language": "العربية",
+      "director": "أنس باطهف",
+      "result": "لم تُعلن بعد"
+    },
+    {
+      "country": "السودان",
+      "year": 2020,
+      "title": "ستموت في العشرين",
+      "other_title": "",
+      "language": "العربية",
+      "director": "أمجد أبو العلا",
+      "result": "في الانتظار"
+    },
+    {
+      "country": "الصومال",
+      "year": 2021,
+      "title": "زوجة حفار القبور",
+      "other_title": "The Gravedigger's Wife",
+      "language": "اللغة الصومالية",
+      "director": "خضر عيدروس أحمد",
+      "result": "لم يُرشّح"
+    },
+    {
+      "country": "العراق",
+      "year": 2005,
+      "title": "مرثيه برف",
+      "other_title": "Requiem of Snow",
+      "language": "الكردية",
+      "director": "جميل رستمي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2006,
+      "title": "أحلام",
+      "other_title": "Dreams",
+      "language": "العربية",
+      "director": "محمد الدراجي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2007,
+      "title": "ژانی گەل",
+      "other_title": "Jani Gal",
+      "language": "الكردية",
+      "director": "جميل رستمي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2010,
+      "title": "ابن بابل",
+      "other_title": "Son of Babylon",
+      "language": "العربية",
+      "director": "محمد الدراجي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2014,
+      "title": "مردان",
+      "other_title": "Mardan",
+      "language": "الكردية",
+      "director": "باتين غوبادي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2015,
+      "title": "Bîranînen li ser kevirî",
+      "other_title": "",
+      "language": "الكردية",
+      "director": "شوكت أمين كوركي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2016,
+      "title": "الكلاسيكو",
+      "other_title": "El clásico",
+      "language": "الكردية",
+      "director": "هالكوت مصطفى",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2017,
+      "title": "العاصفة السوداء",
+      "other_title": "Reseba: The Dark Wind",
+      "language": "العربية، الكردية",
+      "director": "حسين حسان",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2018,
+      "title": "الرحلة",
+      "other_title": "The Journey",
+      "language": "العربية",
+      "director": "محمد الدراجي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2021,
+      "title": "أوروبا",
+      "other_title": "Europa",
+      "language": "العربية، البلغارية ، الإنجليزية",
+      "director": "حيدر راشد",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2022,
+      "title": "ئەزموون",
+      "other_title": "The Exam",
+      "language": "الكردية",
+      "director": "شوكت أمين كوركي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2023,
+      "title": "جنائن معلقة",
+      "other_title": "Hanging Gardens",
+      "language": "العربية",
+      "director": "أحمد ياسين الدراجي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2024,
+      "title": "ميسي بغداد",
+      "other_title": "Baghdad Messi",
+      "language": "العربية، الكردية",
+      "director": "سهيم عمر خليفة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "العراق",
+      "year": 2025,
+      "title": "مملكة القصب",
+      "other_title": "The President's Cake",
+      "language": "العربية",
+      "director": "حسن هادي",
+      "result": "القائمة القصيرة"
+    },
+    {
+      "country": "العراق",
+      "year": 2026,
+      "title": "لن ترى الجنة إذا قتلتك امرأة",
+      "other_title": "No Paradise If You Are Killed by a Woman",
+      "language": "العربية، الكردية",
+      "director": "هلكوت مصطفى",
+      "result": "في الانتظار"
+    },
+    {
+      "country": "الكويت",
+      "year": 1972,
+      "title": "بس يابحر",
+      "other_title": "The Cruel Sea",
+      "language": "",
+      "director": "خالد الصديق",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "الكويت",
+      "year": 1978,
+      "title": "عرس الزين",
+      "other_title": "The Wedding of Zein",
+      "language": "",
+      "director": "خالد الصديق",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 1977,
+      "title": "عرس الدم",
+      "other_title": "Blood Wedding",
+      "language": "",
+      "director": "سهيل بنبركة",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 1998,
+      "title": "مكتوب",
+      "other_title": "Mektoub",
+      "language": "",
+      "director": "نبيل عيوش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2000,
+      "title": "علي زاوا",
+      "other_title": "Ali Zaoua: Prince of the Streets",
+      "language": "",
+      "director": "نبيل عيوش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2006,
+      "title": "السمفونية المغربية",
+      "other_title": "The Moroccan Symphony",
+      "language": "",
+      "director": "كمال كمال",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2008,
+      "title": "وداعا أمهات",
+      "other_title": "Goodbye Mothers",
+      "language": "",
+      "director": "محمد إسماعيل",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2009,
+      "title": "كازانيكرا",
+      "other_title": "Casanegra",
+      "language": "",
+      "director": "نور الدين لخماري",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2011,
+      "title": "عمر قتلني",
+      "other_title": "Omar Killed Me",
+      "language": "",
+      "director": "رشدي زيم",
+      "result": "وُضع في القائمة المختصرة"
+    },
+    {
+      "country": "المغرب",
+      "year": 2012,
+      "title": "موت للبيع",
+      "other_title": "Death for Sale",
+      "language": "",
+      "director": "فوزي بنسعيدي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2013,
+      "title": "يا خيل الله",
+      "other_title": "Horses of God",
+      "language": "",
+      "director": "نبيل عيوش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2014,
+      "title": "القمر الأحمر",
+      "other_title": "The Red Moon",
+      "language": "",
+      "director": "حسن بنجلون",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2015,
+      "title": "عايدة",
+      "other_title": "Aida",
+      "language": "",
+      "director": "إدريس المريني",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2016,
+      "title": "مسافة ميل بحذائي",
+      "other_title": "A Mile in My Shoes",
+      "language": "",
+      "director": "سعيد خلاف",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2017,
+      "title": "غزية",
+      "other_title": "Razzia",
+      "language": "",
+      "director": "نبيل عيوش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2018,
+      "title": "بورن أوت",
+      "other_title": "Burnout",
+      "language": "",
+      "director": "نور الدين لخماري",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2019,
+      "title": "آدم",
+      "other_title": "Adam",
+      "language": "",
+      "director": "مريم التوزاني",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2020,
+      "title": "سيد المجهول",
+      "other_title": "The Unknown Saint",
+      "language": "",
+      "director": "علاء الدين الجم",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2021,
+      "title": "علي صوتك",
+      "other_title": "Casablanca Beats",
+      "language": "",
+      "director": "نبيل عيوش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "المغرب",
+      "year": 2022,
+      "title": "القفطان الأزرق",
+      "other_title": "The Blue Caftan",
+      "language": "",
+      "director": "مريم التوزاني",
+      "result": "وُضع في القائمة المختصرة"
+    },
+    {
+      "country": "المغرب",
+      "year": 2023,
+      "title": "كذب أبيض",
+      "other_title": "The Mother of All Lies",
+      "language": "",
+      "director": "أسماء المدير",
+      "result": "وُضع في القائمة المختصرة"
+    },
+    {
+      "country": "المغرب",
+      "year": 2024,
+      "title": "في حب تودا",
+      "other_title": "Everybody Loves Touda",
+      "language": "",
+      "director": "نبيل عيوش",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "اليمن",
+      "year": 2016,
+      "title": "أنا نجوم، عمري 10 سنوات ومطلقة",
+      "other_title": "",
+      "language": "العربية",
+      "director": "خديجة السلامي",
+      "result": "لم يرشح"
+    },
+    {
+      "country": "اليمن",
+      "year": 2018,
+      "title": "10 أيام قبل الزفاف",
+      "other_title": "",
+      "language": "العربية",
+      "director": "عمرو جمال",
+      "result": "لم يرشح"
+    },
+    {
+      "country": "اليمن",
+      "year": 2023,
+      "title": "المرهقون",
+      "other_title": "",
+      "language": "العربية",
+      "director": "عمرو جمال",
+      "result": "لم يرشح"
+    },
+    {
+      "country": "تونس",
+      "year": 1995,
+      "title": "السحر",
+      "other_title": "Le magique",
+      "language": "اللهجة التونسية ، الفرنسية",
+      "director": "عز الدين المليتي",
+      "result": "لم يُرشّح"
+    },
+    {
+      "country": "تونس",
+      "year": 2002,
+      "title": "صندوق عجب",
+      "other_title": "La Boîte magique",
+      "language": "الفرنسية ، اللهجة التونسية",
+      "director": "رضا الباهي",
+      "result": "لم يُرشّح"
+    },
+    {
+      "country": "تونس",
+      "year": 2016,
+      "title": "على حلة عيني",
+      "other_title": "À peine j'ouvre les yeux",
+      "language": "اللهجة التونسية ، الفرنسية",
+      "director": "ليلى بوزيد",
+      "result": "لم يُدرج في القائمة النهائية"
+    },
+    {
+      "country": "تونس",
+      "year": 2017,
+      "title": "آخر واحد فينا",
+      "other_title": "The Last of Us",
+      "language": "بدون حوار",
+      "director": "علاء الدين سليم",
+      "result": "لم يُرشّح"
+    },
+    {
+      "country": "تونس",
+      "year": 2018,
+      "title": "على كف عفريت",
+      "other_title": "Aala Kaf Ifrit",
+      "language": "اللهجة التونسية",
+      "director": "كوثر بن هنية",
+      "result": "لم يُرشّح"
+    },
+    {
+      "country": "تونس",
+      "year": 2019,
+      "title": "ولدي",
+      "other_title": "Weldi",
+      "language": "اللهجة التونسية",
+      "director": "محمد بن عطية",
+      "result": "لم يُرشّح"
+    },
+    {
+      "country": "سوريا",
+      "year": 2017,
+      "title": "غاندي الصغير",
+      "other_title": "",
+      "language": "العربية",
+      "director": "سام كادي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2003,
+      "title": "يد إلهية",
+      "other_title": "",
+      "language": "",
+      "director": "إيليا سليمان",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2004,
+      "title": "موسم الزيتون The Olive Harvest",
+      "other_title": "",
+      "language": "",
+      "director": "Hanna Elias",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2005,
+      "title": "الجنّة الآن",
+      "other_title": "",
+      "language": "",
+      "director": "هاني أبو أسعد",
+      "result": "ترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2008,
+      "title": "ملح هذا البحر",
+      "other_title": "",
+      "language": "",
+      "director": "آن ماري جاسر",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2012,
+      "title": "لما شفتك",
+      "other_title": "",
+      "language": "",
+      "director": "آن ماري جاسر",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2013,
+      "title": "عمر",
+      "other_title": "",
+      "language": "",
+      "director": "هاني أبو أسعد",
+      "result": "ترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2014,
+      "title": "عيون الحرامية",
+      "other_title": "",
+      "language": "",
+      "director": "نجوى نجار",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2015,
+      "title": "المطلوبون 18",
+      "other_title": "",
+      "language": "",
+      "director": "بول كوان وعامر شوملي",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2016,
+      "title": "The Idol",
+      "other_title": "",
+      "language": "",
+      "director": "هاني أبو أسعد",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2017,
+      "title": "واجب",
+      "other_title": "",
+      "language": "",
+      "director": "آن ماري جاسر",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2018,
+      "title": "اصطياد أشباح Ghost Hunting",
+      "other_title": "",
+      "language": "",
+      "director": "رائد أنضوني",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2019,
+      "title": "إن شئت كما في السماء",
+      "other_title": "",
+      "language": "",
+      "director": "إيليا سليمان",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "فلسطين",
+      "year": 2020,
+      "title": "غزة مونامور",
+      "other_title": "",
+      "language": "",
+      "director": "الإخوان طرزان وعرب ناصر",
+      "result": "لم يترشح"
+    },
+    {
+      "country": "موريتانيا",
+      "year": 2014,
+      "title": "تمبكتو",
+      "other_title": "Timbuktu",
+      "language": "البمبرية ، السونغاي ، الفرنسية",
+      "director": "عبد الرحمن سيساكو",
+      "result": "ترشّح"
+    }
+  ],
+  "meta": {
+    "title": "الأفلام العربية المقدمة لجائزة الأوسكار لأفضل فيلم دولي - Free Download",
+    "description": "قائمة بالأفلام التي قدمتها الدول العربية (عدا مصر) للترشيحات الأولية لجائزة الأوسكار لأفضل فيلم أجنبي/دولي، مع البلد والسنة والعنوان واللغة والمخرج ونتيجة الترشيح. Contains 101 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الأفلام العربية المقدمة لجائزة الأوسكار لأفضل فيلم دولي | ListBase",
+    "seo_description": "Download الأفلام العربية المقدمة لجائزة الأوسكار لأفضل فيلم دولي — 101 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 101 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الأفلام_الجزائرية_في_الترشيحات_الأولية_لجائزة_الأوسكار_لأفضل_فلم_أجنبي"
+    ]
+  }
+}
