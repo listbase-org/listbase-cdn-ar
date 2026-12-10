@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-09T02:17:55.041Z",
-  "total_datasets": 603,
-  "total_records": 159798,
+  "generated": "2026-12-10T02:07:59.584Z",
+  "total_datasets": 604,
+  "total_records": 159833,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3891,6 +3891,29 @@
         "xlsx": {
           "name": "ar-akalat-shaabiya-saudia_AR.xlsx",
           "size": 10394
+        }
+      }
+    },
+    {
+      "id": "ar-alakalat-alshabiya-alumaniya",
+      "name": "الأكلات الشعبية العمانية",
+      "category": "food",
+      "record_count": 35,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الأكلات_الشعبية_العمانية",
+      "updated": "2026-12",
+      "size": 10624,
+      "files": {
+        "csv": {
+          "name": "ar-alakalat-alshabiya-alumaniya_AR.csv",
+          "size": 7303
+        },
+        "xlsx": {
+          "name": "ar-alakalat-alshabiya-alumaniya_AR.xlsx",
+          "size": 9620
         }
       }
     },
