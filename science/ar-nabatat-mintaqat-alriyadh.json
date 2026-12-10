@@ -1,0 +1,1000 @@
+{
+  "id": "ar-nabatat-mintaqat-alriyadh",
+  "name": "نباتات منطقة الرياض",
+  "title": "نباتات منطقة الرياض",
+  "description": "قائمة النباتات البرية في منطقة الرياض بالسعودية مع الاسم المحلي والاسم العلمي والفصيلة ودورة الحياة وشكل النماء.",
+  "category": "science",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_نباتات_منطقة_الرياض",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_نباتات_منطقة_الرياض",
+  "updated": "2026-12",
+  "record_count": 118,
+  "columns": [
+    {
+      "key": "local_name",
+      "label": "Local Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "life_cycle",
+      "label": "Life Cycle",
+      "type": "string"
+    },
+    {
+      "key": "growth_form",
+      "label": "Growth Form",
+      "type": "string"
+    },
+    {
+      "key": "details",
+      "label": "Details",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "local_name": "قراص",
+      "scientific_name": "Aaronssohnia factorovsky War and Eig",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "دواء",
+      "scientific_name": "Aizoon canariense L",
+      "family": "ديمومية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات عشبي حولي ينتشر في المناطق الدافئة الجافة وشبه الجافة كشبه الجزيرة العريبة وشمال أفريقيا وجنوبها. يصل طول قطره لنحو 20 سم وأوراقه صغيرة ذات شكل شبيه بالملعقه بشعيرات دقيقة، أزهار النبات صفراء اللون وثمارها كبسولية خماسية الزوايا."
+    },
+    {
+      "local_name": "كراث",
+      "scientific_name": "Allium sphaerocephalon L",
+      "family": "ثومية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "نبات عشبي معمر يتبع جنس الثوم. يصل ارتفاعه إلى 116 تقريبًا، أزهاره ورديه اللون وقطرها يتراوح ما بين 3 و6 سم. يعد من النباتات الضرورية في حياة سكان المناطق التي يتكاثر فيها و يتناولونه بشكل مباشر، كما تجفف أزهاره وتطحن وتستخدم من ضمن التوابل في الطعام."
+    },
+    {
+      "local_name": "كف مريم",
+      "scientific_name": "Anastatica hierochuntica L",
+      "family": "كرنبية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات حولي عشبي يصل ارتفاعه إلى 13 سم وطول أوراقه 3 سم وعرضها 2 سم. أزهاره بيضاء اللون ويعد من النباتات الطبية ويساهم بتخفيف آلام ما بعد الولادة."
+    },
+    {
+      "local_name": "غفة",
+      "scientific_name": "Aristida adscensionis Hochst ex Rich",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "يصل ارتفاعه إلى 40 سم. وينبت بعد سقوط الأمطار بلون أخضر مصفر ما دام رطباً فإذا جف أصبح أبيضًا، تخرج من عيدان الغفة أوراق يصل طولها 10 سم، أما منابت الغفة فهي السهول الرملية الدمثة."
+    },
+    {
+      "local_name": "كحيل",
+      "scientific_name": "Arnebia decumbens",
+      "family": "حمحمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "عشبة موسمية ترتفع لأكثر من 25 سم، أوراقها رمحية الشكل و أزهارها صفراء صغيرة متقاربة، يكتسي النبات بأشواك قاسية صغيرة، تعد السهوب والصحاري موطنًا للنبات وتتوزع في شبة الجزيرة العربية وشمال أفريقيا والهند وباكستان."
+    },
+    {
+      "local_name": "بروق",
+      "scientific_name": "Asphodelus tenuifolius",
+      "family": "البروَقية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "أوراقه ملساء اسطوانية ومستدقة تدريجيًا، أزهارها معنقة ولونها أبيض مخطط بلون بنفسجي وثمرتها مكورة. يعتبر من النباتات الغير سامة لكن لا يُستساغ تناوله."
+    },
+    {
+      "local_name": "أم ضرس",
+      "scientific_name": "Atractylis cancellata L",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "شويكة",
+      "scientific_name": "Atractylis carduus (Forssk) C.Christ",
+      "family": "النجمية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "خردل بري",
+      "scientific_name": "Brassica tournefortii",
+      "family": "الصليبية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "أوراقه مسطحة خشنة مفترشة على الأرض بشكل دائري وتخرج من المنتصف ساق ترتفع للأعلى وتخرج منها الفروع و بعض الأوراق الصغيرة، وهي ملساء ناعمة. تظهر في نهاية الفروع أزهار صفراء صغيرة بقطر 3 إلى 4 مم، تتركب هذه الأزهار من أربعة بتلات متعامدة. و عند سقوط الأزهار يظهر مكانها قرون تحمل بذور هذه النبتة. ينمو النبات في جميع أنواع التربة (الرملية و الطينية و المتوسطة) و سواء كانت حمضية أو قاعدية أو متعادلة. إلا أنه يفضل المناطق المشمسة، و لا ينمو في الأماكن الظليلة."
+    },
+    {
+      "local_name": "زريع",
+      "scientific_name": "Bromus danthoniae Trin",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "يتراوح طولها ما بين 20 - 30 سم أوراقه ذات نصل منبسط وينتشر في التربة الرملية الطميية وفي شبه الجزيرة العربية والقوقاز وآسيا الوسطى والتبت ، زهرته ذات شكل غير محدد وسنبلات معنقة ويزهر عادة ما بين شهري مارس وأبريل."
+    },
+    {
+      "local_name": "زريع",
+      "scientific_name": "Bromus madritensis L",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": ""
+    },
+    {
+      "local_name": "حنوة",
+      "scientific_name": "Calendula arvensis L",
+      "family": "نجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات طبي تحتوي زهرته على مادة الصابونين وزيت عطري وحوامض وكحول وبعض آثار حامض الملح الصفصافي، بالإضافة لكونها مطهرة للجروح ومضادة للالتهابات."
+    },
+    {
+      "local_name": "عشبة الغراب",
+      "scientific_name": "Calendula tripterocarpa Rupr",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "تزهر عادة ما بين يناير ومارس ، زهورها صفراء اللون ذات رائحة عطرية نفاذة. وقد ذكرها معجم لسان العرب على أنها نبات سهلي طيب الريحة. ذُكرت في قصائد العرب قديمًا كقول ذو الرمة: أو نفحةٌ من أعالي حنوةٍ معجت فيها الصبا موهناً والروض مرهوم كما يقول الشاعر جميل بثينة: روضةٌ ذاتُ حَنوةٍ وخُزَامَى جادَ فيها الرّبيعُ من سَبَلِه بينَما هُنّ بالأراكِ معاً إذ بدا راكبٌ على جَمَلِه وقال النمر بن تولب يصف إحدى روضات شبة الجزيرة العربية: وكأَنَّ أَنماطَ الـمدائنِ حَوْلَها مِن نَوْرِ حَنْوَتها، ومِن جَرْجَارِها"
+    },
+    {
+      "local_name": "سبط",
+      "scientific_name": "Cenchrus ciliaris L",
+      "family": "النجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "سيقانها جوفاء يصل طولها إلى متر واحد، الأنصال الورقية شريطية مستدقة الطرف، وغالبًا ما تكون متعرجة بطول 10سم، السنيبلات الزهرية تكون فردية أحيانًا أو في مجموعات من اثنين وثلاثه، يوجد على كل تاج سنبلة (حسكة) أطول من البقية."
+    },
+    {
+      "local_name": "تنوم",
+      "scientific_name": "Chrozophora tinctoria (L) Raf",
+      "family": "الفربيونية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "ينتشر في المناطق الجافة، تتكون الثمار من ثلاث كرات ملتصقة بلون أخضر غامق، تحتوي كل كرة على ثلاثة بذور."
+    },
+    {
+      "local_name": "ذنون",
+      "scientific_name": "Cistanche tubulosa",
+      "family": "هالوكية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "يصل ارتفاعها إلى 85 سم، ساقها سميكة حرشفية بنية اللون وأزهارها بيضاء وأحيانًا صفراء اللون، للنبات استخدامات طبية من خلال سحقه وخلطه مع اللبن الرائب ويتم شربه لإيقاف الإسهال."
+    },
+    {
+      "local_name": "ثيل",
+      "scientific_name": "Cynodon dactylon (L) Pers",
+      "family": "نجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "يصل ارتفاع سيقانه القائمة إلى 45 سم تنتهي بعناقيد زهرية ونصل الأوراق رمحي منبسط لونه أخضر داكن، سنابل النبات رفيعه بطول يتراوح ما بين 2 - 5 سم وتترب فيها السنيبلات في صفين متبادلين على جانب واحد من المحور وتكون خضراء أو بنفسجية وتتحول إلى اللون الأصفر عند النضج، بذوره صغيرة للغاية بلون رمادي لماع."
+    },
+    {
+      "local_name": "طرثوث",
+      "scientific_name": "Cynomorium coccineum L",
+      "family": "طرثوثية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "نبات طفيلي معمر ومغطى البذور طويل مستدق كالفطر وله ساق سميك مرصع بقشور حرشفية، السنبلة طويلة كثيفة، القناب حرشفي عريض وأطول من كأس الزهرة ، نبات الطرثوث مليء بالعصارة المائية وليس له اوراق وهو نبات حولي يصل ارتفاعه في بعض الأحيان إلى 70سم، يتطفل على جذور بعض النباتات الصحراوية مثل نبات الغضا، وللطرثوت استخدامات كثيرة فهو يستعمل صبغاً احمر وكان البدو في السابق يجمعونه للتجارة من أجل استخلاص الصبغ الأحمر وتخلط هذه الصبغة مع بعض المأكولات. ويستخدم العرب هذه الصبغة في وسم مواشيهم. ويعرف رأس الطرثوت باسم «النكعة» ومن أمثال العرب في وصف الرجل شديد الحمرة بقولهم «أحمر مثل النكعة» ويقال «ثوب نكع». كما تصبغ الحلي بعصير النكعة فتأخذ اللون الأحمر. ويرد ذكر الطرثوت في المثل الشعبي في قولهم «مكتوب بطرثوث», يستخدم الطرثوث في صناعة الكثير من الأدوية العشبية العربية والأوربية والصينية."
+    },
+    {
+      "local_name": "عندب",
+      "scientific_name": "Cyperus conglomeratus Rottb agg",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "عشب معمر نجيلي الشكل بلون أخضر شاحب، أوراقه اسطوانية مستدقة الطرفين غبرية الرأس ولها عرق وسطي مغمور وسنابله الزهرية حمراء مشعرة متجمعة."
+    },
+    {
+      "local_name": "جهق",
+      "scientific_name": "Diplotaxis acris (Forssk) Boiss",
+      "family": "الكرنبية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نوع من النباتات تتبع جنس الخفج يصل طوله إلى 35 سم ولديه فروع جانبيه، أوراقه رمحية وأحيانًا مستطيلة الشكل، أزهاره قرمزية اللون وثماره طويلة شريطية ويتواجد عادة بالمناطق الصخرية."
+    },
+    {
+      "local_name": "عنبصيص",
+      "scientific_name": "Emex spinosus (L) Campd",
+      "family": "بطباطية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات عشبي حولي من فصيلة البطباطية. موطنه المناطق الدافئة وينبت في التربة الرملية النبات ذو سيقان تميل للون الأحمر وطولها 60 سم، أوراقه معنقة بيضوية مستطيلة الشكل وطولها ما بين 1.5 إلى 10 سم وعرضها ما بين 1 إلى 7 سم. أزهار النبته تظهر بلون أخضر بلا رائحة تنمو ثمار النبات داخل كأس شوكاني أحمر."
+    },
+    {
+      "local_name": "غريراء",
+      "scientific_name": "Eremobium aegyptiacum (Spreng) Schweinf and Asch",
+      "family": "كرنبية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يتواجد في الطبقات الرملية الضحلة والكتل الرملية، زهوره بيضاء مائلة للون الأرجواني، بينما الجزء السفلي من النبات يكون لزجًا وقابلًا لالتصاق حبيبات الرمل عليه."
+    },
+    {
+      "local_name": "رقم",
+      "scientific_name": "Erodium laciniatum (Cav) willd",
+      "family": "الغرنوقية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "تسمى أيضًا الدهمة، تنتشر النبته في بعض مناطق حوض البحر الأبيض المتوسط وشبه الجزيرة العربية."
+    },
+    {
+      "local_name": "أم التراب",
+      "scientific_name": "Fagonia glutinosa Del",
+      "family": "القديسية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "تسمى أيضًا شكعة."
+    },
+    {
+      "local_name": "دريماء",
+      "scientific_name": "Fagonia indica Burm f",
+      "family": "قديسية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "يستخدم نبات دريماء في مجال الطب الشعبي."
+    },
+    {
+      "local_name": "قطينة",
+      "scientific_name": "Filago desertorum Pomel",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "حميرا",
+      "scientific_name": "Fumaria parviflora Lam",
+      "family": "خشخاشية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "له خصائص طبية و أزهاره ثنائية الجنس، ثماره تحوي جوزة بداخلها بذرة واحدة."
+    },
+    {
+      "local_name": "مسيكة",
+      "scientific_name": "Haplophyllum tuberculatum Forssk",
+      "family": "سذابية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "يسمى أيضًا مسيكا وعفنة، شجرة الغزال، شجرة الكلب، قرن الغزال، جرجيح مسيكة، شجرة البعوض، شجرة الريح، صنان التيس، ظفرة التيس، ذكره ابن بيطار في قوله: يذهب النفخ والريح وصالحًا لوجع الصدر والسعال وعرق النسا ووجع المفاصل، بينما يذكر ابن جزلة أن المسيكا يذهب البهق والثآليل والجرب أما التفليس فذكر أنه مفيد للجذام."
+    },
+    {
+      "local_name": "رقروق",
+      "scientific_name": "Helianthemum ledifolium (L) Mill",
+      "family": "القريضية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يبلغ ارتفاع النبته ما بين 10 - 20 سم، أوراقه صغيرة صفراء وتصطف على شمراخ زهري، يتواجد النبات في التربة الرملية الطميية ويعد ملازمًا لنبات الفقع."
+    },
+    {
+      "local_name": "رمرام",
+      "scientific_name": "Heliotropium bacciferum Forssk",
+      "family": "الحِمحِمية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": "لنبات الرمرام شعيرات قاسية على أوراقه ، يرتفع النبات إلى 35 سم، أوراقه منقارية ضيقة وأزهاره بيضاء صغيرة تتجمع في نورة عقربية، ثماره كبيرة بيضاء ذات شكل دائري، ينتشر النبات في التربة الرملية والجيرية وأيضًا في السهول اداخلية. يستخدم النبات طبيًا كعلاج للبثور ولدغات الثعابين."
+    },
+    {
+      "local_name": "زريقة",
+      "scientific_name": "Herniaria hirsuta L",
+      "family": "قرنفلية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "عشب حولي صغير متمدد على الأرض. يستخدم في الطب التقليدي لعلاج التهاب الحلق"
+    },
+    {
+      "local_name": "أم القرين",
+      "scientific_name": "Hippocrepis unisiliquosa L",
+      "family": "البقولية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يطلق عليها أيضًا تسمية حدوة الحصان وحيدة الثمر."
+    },
+    {
+      "local_name": "سكران",
+      "scientific_name": "Hyoscyamus pusillus L",
+      "family": "الباذنجانية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يسمى أيضًا بنج صفاري."
+    },
+    {
+      "local_name": "أم الثريب",
+      "scientific_name": "Hypecoum pendulum L",
+      "family": "خشخاشية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "ينتشر في شبه الجزيرة العربية وآسيا وشمال أفريقيا ، يُطلق عليه عدة تسميات مختلفة مثل: حشيش و هشيم وديدحان"
+    },
+    {
+      "local_name": "تربة",
+      "scientific_name": "Ifloga spicata (Dum) Nebelek",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات صحراوي ينتشر في شمال أفريقيا و غرب آسيا."
+    },
+    {
+      "local_name": "بابونج",
+      "scientific_name": "Matricaria aurea (Loefl) Sch Bip",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يرتفع حوالي 20 سم ويتفرع بدءًا من القاعدة، سيقانه دقيقة تنتهي برؤوس زهرية شبه مكورة أزهارها صفراء. يستعمل كمشروب وأحيانًا لمعالجة اضطرابات البطن."
+    },
+    {
+      "local_name": "شقارى",
+      "scientific_name": "Matthiola longipetala (Vent) DC",
+      "family": "كرنبية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "تسمى أيضًا شقارة تفوح منها رائحة عطرة مساءًا، أزهارها ذات لون ارجواني وعرضها ما بين 1 إلى 2 سم، يصل طول النبته إلى 45 سم. يستخدم النبات في الزراعة المنزلية والحدائق."
+    },
+    {
+      "local_name": "نفل",
+      "scientific_name": "Medicago laciniata (L) Mill",
+      "family": "البقولية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "لثمار النفل زوائد تساعدها على الإلتصاق بأجساد الحيوانات ناقلة بذورها إلى أماكن مختلفة كالأودية والمنخفضات، مما يساعد النبات على الانتشار في البيئات الملائمة لتكاثره."
+    },
+    {
+      "local_name": "سعدان",
+      "scientific_name": "Neurada procumbens L",
+      "family": "نورادية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "من النباتات الزاحفة، سيقانها المتفرعة مغطاة بشعيرات رمادية قصيرة، أزهاره صغيرة بيضاء مائلة للإصفرار وثماره مسطحة قرصية شوكية، عند وصول الثمر لمرحلة النضوج تصبح الأشواك حادة."
+    },
+    {
+      "local_name": "عويهرة",
+      "scientific_name": "Orobanche aegyptiaca Pers",
+      "family": "الهالوكية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يسمى أيضا زنبوح الأرض، أزهاره غير معنقة وبذوره شبه كروية إلى بيضوية الشكل، يستخدم النبات طبيًا لعلاج التقرحات والاسهال."
+    },
+    {
+      "local_name": "ثمام",
+      "scientific_name": "Panicum turgidum Forrsk",
+      "family": "نجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "عشبه كثيرة التفرع، أوراقها شريطية مستطيلة وسنابله منفرده شاحبة اللون ذات أزهار قليلة، ينتشر في جميع أنحاء المملكة العربية السعودية ويعد من النباتات الرعوية المتحملة للجفاف والملوحة."
+    },
+    {
+      "local_name": "ثيموم",
+      "scientific_name": "Pennisetum divisum (Gmel) Henr",
+      "family": "النجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "يطلق عليه أيضًا الأثموم."
+    },
+    {
+      "local_name": "سمح",
+      "scientific_name": "Mesembryanthemum forsskalei Hochst",
+      "family": "الديمومية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبته عصارية يصل طولها إلى 25 سم وأوراقها مخروطية الشكل، أزهارها بيضاء متفرقة."
+    },
+    {
+      "local_name": "قريطة",
+      "scientific_name": "Plantago afra L",
+      "family": "حملية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات صغير له أوراق متقلبة على ساق مفردة أو متفرعة."
+    },
+    {
+      "local_name": "قريطة",
+      "scientific_name": "Plantago ovata Forssk",
+      "family": "الحملية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "تسمى أيضًا الربلة، يصل ارتفاعها إلى 13 سم، أوراقها شريطية رمحية بطول 13 سم أيضًا، سنابلها بيضاء اسطوانية الشكل وتعد من النباتات الرعوية المفيدة للماشية. لها استعمالات طبية كمادة مسهلة وعلاج الأمراض التناسلية."
+    },
+    {
+      "local_name": "مكنان",
+      "scientific_name": "Reichardia tingitana (L) Roth",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يطلق عليه عدة تسميات مثل نكد أو المرار أو خزام، ذات ترتيب ورقاني قاعدي، يبلغ طولها ما بين 10 إلى 25 سم، أوراقها غُدية بيضاء وساقها الزهري يرتفع بطول 3 سم، أزهارها صفراء داكنة اللون في المنتصف، القنابات القلافية كبيرة وذات حافة شاحبة."
+    },
+    {
+      "local_name": "بختري",
+      "scientific_name": "Roemeria hybrida (L) DC",
+      "family": "الخشخاشية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يتراوح طولها بين 10 إلى 50 سم، سيقانها قائمة ومغطاة بشعر أبيض كثيف، يبلغ طول أوراقها الريشية 10 سم ولديها فصوص عميقة متصلة بالعرق الأوسط من الورقة، أزهارها وردية تسقط سريعًا، أما ثمارها فتظهر بلون أخضر شاحب مكتسية بشعيرات بيضاء خشنة. للنبات رائحة عطرة وتعد من الأعشاب الرعوية للماشية ، يستخدم طبيًا لعلاج ضغط الدم وإيقاف نزيف الدم، كما يمكن تناول أوراقه مباشرة، تقتصر المادة السامة في جذور النبات."
+    },
+    {
+      "local_name": "شعيرة",
+      "scientific_name": "Rostraria cristata (L) Tzvelev",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "يطلق عليها أيضًا سجيل."
+    },
+    {
+      "local_name": "حمبصيص",
+      "scientific_name": "Rumex pictus Forssk",
+      "family": "بطباطية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "تعد من النباتات القابلة للأكل ويتراوح طولها مابين 10 إلى 20 سم، أوراقها جذعية وأحيانًا تأتي بلون أحمر، أزهارها صغيرة وتأتي بلون وردي وربما تميل للإصفرار. تتكاثر في المناطق الرملية. وقد ورد ذكرها لدى الأصمعي والدينوري وقالوا عنه: الحمصيص من أحرار البقول طيب الطعم جعد الورق ينبت برمل عالج \"شمال حائل \" والدهناء تأكلها الناس والماشية."
+    },
+    {
+      "local_name": "حميض",
+      "scientific_name": "Rumex vesicarius L",
+      "family": "بطباطية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات ثنائي التفرع، أوراقه مدورة عند الطرف الطليق، بيضية ومستطيلة لها ما بين ثلاثة عروق إلى خمسة للأزهار. وأحياناً نتوءات ملتحمات. يتراوح ارتفاعه ما بين 10 - 30 سم، ثماره مجنحة ذات لون أخضر مصفر في بدايات تكوينها ثم تصبح بلون زهري لامع أو أحمر عند النضوج، ينتشر النبات في الاراضي الرملية المتامسكة وفي المنحدرات الصخرية وأحيانًا في السهول."
+    },
+    {
+      "local_name": "صميماء",
+      "scientific_name": "Schismus arabicus Nees",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "تسمى أيضًا حنيطة، يصل طول سيقانها إلى 16 سم."
+    },
+    {
+      "local_name": "صميماء",
+      "scientific_name": "Schismus barbatus (L) Thell",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "يطلق عليها عدة أسماء مثل سيسفان أو بهمة أو خافور، تنتشر في وسط وجنوب آسيا ، شمال أفريقيا ، غرب أوروبا ، وتعد من النباتات الدخيلة في المسكيك وأستراليا وجنوب غرب الولايات المتحدة."
+    },
+    {
+      "local_name": "هراس",
+      "scientific_name": "Sclerocephalus arabicus Boiss",
+      "family": "قرنفلية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "نبات شوكي حولي وحيد الجنس والنوع. أعطانه الكويت ، والسعودية ، الإمارات ، قطر ، البحرين."
+    },
+    {
+      "local_name": "جرجير",
+      "scientific_name": "Senecio glaucus",
+      "family": "النجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يصل طولها إلى 24 سم، أوراقها مستطيلة وقمتها صفراء اللون، أزهارها شعاعية طويلة تحيط بأزهار أنبوبية. يتكاثر النبات في المناطق الصحراوية الجافة."
+    },
+    {
+      "local_name": "صمعاء",
+      "scientific_name": "Stipa capensis Thunb",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "يصل ارتفاعه إلى 50 سم، تخرج من ساقها عقد من أوراق شريطية مغطاه من أعلاها بشعر ناعم. يصل طول ورقة الصمعاء لنحو 10 سم وبعرض 1 مليمتر، يعلو رأس ثمار النبته شوكة حادة يطلق عليها سقاة أو السِّفَا أو سماليل الصمعاء. تبدأ فترة ازهاره من شهر فبراير حتى مارس. يكمن خطر نبات الصمعاء بإلتصاقها بالملابس عند المرور بجانبها مسببة الأذى لجلد الشخص. كما قد تسبب الوفاة للمواشي بعد إلتصاقها بعد مسببة جروحًا وتقرحات في أفواهها ومفقدها للشهية، يعقبها تدهور حالتها الصحية ووفاتها. ورد ذكر نبته الصمعاء في قصيدة للشاعر الأموي غيلان العدوي التميمي والمعروف بلقب ذو الرمة، قائلًا: رَعَت بِأَرضِ البُهمى جَميماً وَبُسرَةً وَصَمعآءَ حَتّى آنَفَتها نِصالُها"
+    },
+    {
+      "local_name": "صليلة",
+      "scientific_name": "Stipagrostis obtusa (Del) Nees",
+      "family": "نجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "يعد من النباتات الرعوية ويتواجد أحيانًا في نفس بيئتها بعض أنواع العلقا. تنتشر في شمال أفريقيا ، شبه الجزيرة العربية ، باكستان ، جنوب أفريقيا."
+    },
+    {
+      "local_name": "شرشر",
+      "scientific_name": "Tribulus terrestris L",
+      "family": "قديسية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يطلق عليه أيضًا اسم أبو ضريس وأبو الهتراب، يتمدد على الأرض وتحيط الشعيرات بأفرعه، أوراقه متقابلة ريشية مركبة وأزهاره منفردة إبطية تكسوها الشعيرات، سبلاته مسننه وثماره كروية خشبية شوكية. يستخدم النبات في المجالات الطبية كمسكن وملطف ومدر للبول، ويُستفاد من ساقه كمادة ملينة."
+    },
+    {
+      "local_name": "قرمل",
+      "scientific_name": "Zygophyllum simplex Forssk",
+      "family": "قديسية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يصل ارتفاع النبات إلى 57 سم، أفرعه خشبية حمراء اللون، أوراقه عصيرية خضراء اللون وأزهاره صفراء، سنبلاته تظهر بشكل القلنسوة، أما ثماره مستطيلة بيضوية خماسية الأضلاع وتحوي ما بين 3 إلى 5 بذور. يستخدم النبات طبيًا في علاج رمد العيون وتستخدم البذور لطرد الديدان."
+    },
+    {
+      "local_name": "نفل",
+      "scientific_name": "Trigonella stellata",
+      "family": "بقولية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "لها رائحة عطرية، تستخدمه النساء بعد الطحن على شعورهن لإكسابها رائحة طيبة."
+    },
+    {
+      "local_name": "قرقاص",
+      "scientific_name": "Tripleurospermum auriculatum (Boiss) Rech f",
+      "family": "نجمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "أزهاره أنبوبية الشكل، يطلق عليه تسميات أخرى مثل قُراص أو قُرّيص."
+    },
+    {
+      "local_name": "درجل",
+      "scientific_name": "Trigonella hamosa I",
+      "family": "بقولية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "سيقانه قائمة وأحيانًا زاحفة بطول 30 سم. الطرف العلوي من الأوراق مسننة، أزهاره صفراء طولها 5 مم، ثماره قرنية مقوسة شعاعية وتأتي بلون أخضر ، يعتبر من النباتات الرعوية والمفيدة للماشية إلا أن كثرتها للحيوانات تسبب لها الانتفاخ."
+    },
+    {
+      "local_name": "ضريسة",
+      "scientific_name": "Tribulus macropterus Boiss",
+      "family": "القديسية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": "يسمى أيضًا زهر أو قيوب أو قطب و تنتشر في شبه الجزيرة العربية وجنوب آسيا وغربها بالإضافة إلى شمال أفريقيا."
+    },
+    {
+      "local_name": "نصي",
+      "scientific_name": "Stipagrostis plumosa L",
+      "family": "النجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "يبلغ طولها 60 سم، تتفرع سيقانها من كتل ورقية صغيرة متجمعة أعلى سطح التربة ، أوراقها خيطية ودقيقة ومتقعرة قليلًا نحو الداخل، للسنيبلات لون أصفر شاحب في الأعلى وبنفسجي في الأسفل. تغطي شعيرات كثيفة بيضاء أعلى النبات."
+    },
+    {
+      "local_name": "سبط",
+      "scientific_name": "Stipagrostis drarii Taeckh",
+      "family": "النجيلية",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": "يصل طولها إلى قرابة متر، يبلغ ارتفاع نصل الأوراق الملتفة إلى 40 سم و تنتشر في المناطق الرملية، تعد السبط من النباتات الرعوية الضرورية للماشية."
+    },
+    {
+      "local_name": "قليقلة",
+      "scientific_name": "Spergula fallax (Lowe) Krause",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "تربة",
+      "scientific_name": "Silene villosa Forssk",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "لصيق",
+      "scientific_name": "Silene villosa arabica Boiss",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "صفار",
+      "scientific_name": "Schimpera arabica Hochst ex Steud",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "وبيرة",
+      "scientific_name": "Scabiosa olivieri Coulter",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "قليقلان",
+      "scientific_name": "Savignya Parviflora (Del) Webb",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "شعيرة",
+      "scientific_name": "Rostraria pumila (Dest) Tzvelev",
+      "family": "نجيلية",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": "نوع من النباتات يتبع جنس المنقارية."
+    },
+    {
+      "local_name": "غبيرة",
+      "scientific_name": "Robbairea delileana Milne Redh",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "ذيل الخروف",
+      "scientific_name": "Reseda arabica Boiss",
+      "family": "البليحائية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "جثجاث",
+      "scientific_name": "Pulicaria guestii Rech f and Al-Rawi",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "شويلة",
+      "scientific_name": "Pteranthus dichotomus Forssk",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "مكر",
+      "scientific_name": "Polycarpaea repens (Forskk) Asch and Schweinf",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "ربلة",
+      "scientific_name": "Plantago psammophila Agnew and Chalabi Kaabi",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "قريطة",
+      "scientific_name": "Plantago ciliata Desf",
+      "family": "حملية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "ربلة",
+      "scientific_name": "Plantago boissieri Hausskn and Bornm",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "خنانة النعجة",
+      "scientific_name": "Plantago amplexicaulis Cav",
+      "family": "الحملية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "مرير بابلي أو حوذان",
+      "scientific_name": "Picris babylonica",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "شدق الجمل",
+      "scientific_name": "Paronychia arabica (L) D.C",
+      "family": "القرنفلية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "ذقن العاذر",
+      "scientific_name": "Orobanche cernua Loefl",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "تربة خضراء",
+      "scientific_name": "Ononis serrata Forssk",
+      "family": "البقولية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "تمير",
+      "scientific_name": "Onobrychis ptolemaica (Del) DC",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "عشبة أم سالم",
+      "scientific_name": "Notoceras bicornis (Air) Amo",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "قرنوة",
+      "scientific_name": "Monsonia nivea (Decne) ex Webb",
+      "family": "الغرنوقية",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "شلوة",
+      "scientific_name": "Malcolmia grandiflora (Bge) O. Kuntze",
+      "family": "كرنبية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "عيينة",
+      "scientific_name": "Lotus halophilus Boiss Et Sperun",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "رقيقة",
+      "scientific_name": "Leysera leyseroides (Desf) Maire",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "شلوة",
+      "scientific_name": "Linaria tenuis (Viv) Spreng",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "عضيد",
+      "scientific_name": "Launaea mucronata (Forssk) Muschl",
+      "family": "",
+      "life_cycle": "حولي أو معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "حواء",
+      "scientific_name": "Launaea capitata (Spreng) Dandy",
+      "family": "",
+      "life_cycle": "معمر أو حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "مرار",
+      "scientific_name": "Launaea angustifolia (Desrf) Kuntze",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "ضعة",
+      "scientific_name": "Lasiurus scindicus Henrard",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": ""
+    },
+    {
+      "local_name": "ذعلوق",
+      "scientific_name": "Koelpinia linearis Pall",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "بنج صفارى",
+      "scientific_name": "Hyoscyamus desertorum",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "خزامى",
+      "scientific_name": "Horwoodia dicksoniae Turrill",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "أم خويتم",
+      "scientific_name": "Hippocrepis bicontreta Lois",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "دريماء",
+      "scientific_name": "Fagonia olivieri DC",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "رقم",
+      "scientific_name": "Erodium deserti (Eig) Eig",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "عصنصل",
+      "scientific_name": "Dipcadi erythaeum Webb and Berth",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "سيسفان",
+      "scientific_name": "Cutandia memphitica (spreng) Benth",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "حشيشة",
+      "details": ""
+    },
+    {
+      "local_name": "خطمي",
+      "scientific_name": "Convolvulus pilosellifolius Desr",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "بسباس",
+      "scientific_name": "Anisosciadium lanatum Boiss",
+      "family": "الخيمية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "قحويان",
+      "scientific_name": "Anthemis deserti Boiss",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "أبو خويتم",
+      "scientific_name": "Astragalus annularis Forssk",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "خناصر العروس",
+      "scientific_name": "Astragalus bombycinus Boiss",
+      "family": "",
+      "life_cycle": "حولي أو معمر",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "أبو قرينة",
+      "scientific_name": "Astragalus corrugatus Bertol",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "قفعاء",
+      "scientific_name": "Astragalus hauarensis Boiss",
+      "family": "البقولية",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "كريدون أسود",
+      "scientific_name": "Astragalus schimperi Boiss",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "قفعاء",
+      "scientific_name": "astragalus tribuloides Del",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "سليح",
+      "scientific_name": "Cakile arabica Vel and Bornm",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "مرار",
+      "scientific_name": "Centaurea pseudosinaica Czerep",
+      "family": "",
+      "life_cycle": "حولي",
+      "growth_form": "عشبة",
+      "details": ""
+    },
+    {
+      "local_name": "زريع",
+      "scientific_name": "Centropodia forsskalii (vahl) Cope",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": ""
+    },
+    {
+      "local_name": "قصبا",
+      "scientific_name": "Centropodia fragilis (Guinet &Sauvage) Cope",
+      "family": "",
+      "life_cycle": "معمر",
+      "growth_form": "حشيشة",
+      "details": ""
+    },
+    {
+      "local_name": "المصادر:",
+      "scientific_name": "المصادر:",
+      "family": "المصادر:",
+      "life_cycle": "المصادر:",
+      "growth_form": "المصادر:",
+      "details": "المصادر:"
+    }
+  ],
+  "meta": {
+    "title": "نباتات منطقة الرياض - Free Download",
+    "description": "قائمة النباتات البرية في منطقة الرياض بالسعودية مع الاسم المحلي والاسم العلمي والفصيلة ودورة الحياة وشكل النماء. Contains 118 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "نباتات منطقة الرياض | ListBase",
+    "seo_description": "Download نباتات منطقة الرياض — 118 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 118 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_نباتات_منطقة_الرياض"
+    ]
+  }
+}

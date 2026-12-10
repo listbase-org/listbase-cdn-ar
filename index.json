@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-10T02:07:59.584Z",
-  "total_datasets": 604,
-  "total_records": 159833,
+  "generated": "2026-12-10T02:08:09.988Z",
+  "total_datasets": 605,
+  "total_records": 159951,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13680,6 +13680,33 @@
         "xlsx": {
           "name": "ar-faizun-jaizat-almalik-faisal-ulum_AR.xlsx",
           "size": 9367
+        }
+      }
+    },
+    {
+      "id": "ar-nabatat-mintaqat-alriyadh",
+      "name": "نباتات منطقة الرياض",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "local_name",
+        "scientific_name",
+        "family",
+        "life_cycle",
+        "growth_form",
+        "details"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_نباتات_منطقة_الرياض",
+      "updated": "2026-12",
+      "size": 48251,
+      "files": {
+        "csv": {
+          "name": "ar-nabatat-mintaqat-alriyadh_AR.csv",
+          "size": 30133
+        },
+        "xlsx": {
+          "name": "ar-nabatat-mintaqat-alriyadh_AR.xlsx",
+          "size": 19488
         }
       }
     },
