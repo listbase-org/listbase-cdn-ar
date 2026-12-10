@@ -1,0 +1,226 @@
+{
+  "id": "ar-kulliyat-altib-misr",
+  "name": "كليات الطب في مصر",
+  "title": "كليات الطب في مصر",
+  "description": "قائمة كليات الطب البشري في الجامعات المصرية مع المحافظة والمستشفيات الجامعية التابعة وسنة التأسيس.",
+  "category": "health",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_كليات_الطب_في_مصر",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_كليات_الطب_في_مصر",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "faculty",
+      "label": "Faculty",
+      "type": "string"
+    },
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "university_hospitals",
+      "label": "University Hospitals",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "faculty": "كلية طب القصر العيني (جامعة القاهرة)",
+      "governorate": "محافظة القاهرة",
+      "university_hospitals": "مستشفى قصر العيني التعليمي الجديد. مستشفى الأمراض الباطنة. مستشفى النساء والتوليد. مستشفى المنيل الجامعي. مستشفى المنيل التخصصي. مستشفى الاستقبال والطوارئ 185. مستشفى الطب النفسي. مستشفى أبو الريش المنيرة للأطفال. مستشفى أبو الريش الياباني للأطفال. مستشفى ثابت ثابت للأمراض الباطنة والمتوطنة. مستشفى الطلبة – جامعة القاهرة. مستشفى المعهد القومي للأورام الرئيسي. مستشفى الثدي التابع للمعهد القومي للأورام.",
+      "founded": 1827
+    },
+    {
+      "faculty": "كلية الطب بجامعة عين شمس",
+      "governorate": "محافظة القاهرة",
+      "university_hospitals": "مستشفى الدمرداش الجامعي، مستشفى عين شمس الجامعي، مستشفى عين شمس التخصصي",
+      "founded": 1947
+    },
+    {
+      "faculty": "كلية طب جامعة المنصورة",
+      "governorate": "محافظة الدقهلية",
+      "university_hospitals": "مستشفيات جامعة المنصورة",
+      "founded": 1962
+    },
+    {
+      "faculty": "كلية الطب بجامعة الإسكندرية",
+      "governorate": "محافظة الإسكندرية",
+      "university_hospitals": "المستشفى الرئيسي الجامعي، مستشفيات الشاطبي، مستشفى المواساة الجامعي، مستشفى الحضرة الجامعي",
+      "founded": 1942
+    },
+    {
+      "faculty": "كلية طب جامعة العاصمة (حلوان سابقًا)",
+      "governorate": "محافظة القاهرة (حلوان)",
+      "university_hospitals": "مستشفى بدر الجامعي، مستشفى الطلبة بحلوان",
+      "founded": 2013
+    },
+    {
+      "faculty": "كلية طب جامعة أسيوط",
+      "governorate": "محافظة أسيوط",
+      "university_hospitals": "مستشفيات جامعة أسيوط",
+      "founded": 1960
+    },
+    {
+      "faculty": "كلية طب الأزهر بالقاهرة",
+      "governorate": "محافظة القاهرة",
+      "university_hospitals": "مستشفى سيد جلال الجامعي ، مستشفى الزهراء الجامعي",
+      "founded": 1961
+    },
+    {
+      "faculty": "كلية طب الأزهر بأسيوط",
+      "governorate": "محافظة أسيوط",
+      "university_hospitals": "",
+      "founded": 1982
+    },
+    {
+      "faculty": "كلية طب الأزهر بدمياط",
+      "governorate": "محافظة دمياط",
+      "university_hospitals": "مستشفيات جامعة الأزهر بدمياط الجديدة",
+      "founded": 2000
+    },
+    {
+      "faculty": "كلية طب جامعة الفيوم",
+      "governorate": "محافظة الفيوم",
+      "university_hospitals": "مستشفى نفيسة الحصري الجامعي",
+      "founded": 1995
+    },
+    {
+      "faculty": "كلية طب جامعة المنيا",
+      "governorate": "محافظة المنيا",
+      "university_hospitals": "المستشفى الجامعي الرئيسي، مستشفى النساء والأطفال، مستشفى القلب والصدر",
+      "founded": 1976
+    },
+    {
+      "faculty": "كلية طب جامعة بنها",
+      "governorate": "محافظة القليوبية",
+      "university_hospitals": "مستشفيات بنها الجامعية",
+      "founded": 1976
+    },
+    {
+      "faculty": "كلية طب جامعة بني سويف",
+      "governorate": "محافظة بني سويف",
+      "university_hospitals": "المستشفى الجامعي ببني سويف",
+      "founded": 1995
+    },
+    {
+      "faculty": "كلية طب جامعة كفر الشيخ",
+      "governorate": "محافظة كفر الشيخ",
+      "university_hospitals": "مستشفى كفر الشيخ الجامعي",
+      "founded": 2013
+    },
+    {
+      "faculty": "كلية طب جامعة المنوفية",
+      "governorate": "محافظة المنوفية",
+      "university_hospitals": "مستشفيات جامعة المنوفية (مستشفى الجامعة بشبين الكوم)",
+      "founded": 1976
+    },
+    {
+      "faculty": "كلية طب قنا (جامعة جنوب الوادي)",
+      "governorate": "محافظة قنا",
+      "university_hospitals": "المستشفى الجامعي بقنا",
+      "founded": 2006
+    },
+    {
+      "faculty": "كلية طب جامعة قناة السويس",
+      "governorate": "محافظة الإسماعيلية",
+      "university_hospitals": "المستشفى الجامعي بالإسماعيلية",
+      "founded": 1977
+    },
+    {
+      "faculty": "كلية طب جامعة طنطا",
+      "governorate": "محافظة الغربية",
+      "university_hospitals": "مستشفيات طنطا الجامعية",
+      "founded": 1962
+    },
+    {
+      "faculty": "كلية طب جامعة الزقازيق",
+      "governorate": "محافظة الشرقية",
+      "university_hospitals": "المستشفيات الجامعية بجامعة الزقازيق",
+      "founded": 1974
+    },
+    {
+      "faculty": "كلية الطب البشري بفاقوس (جامعة الزقازيق)",
+      "governorate": "محافظة الشرقية (فاقوس)",
+      "university_hospitals": "",
+      "founded": 2020
+    },
+    {
+      "faculty": "كلية طب جامعة سوهاج",
+      "governorate": "محافظة سوهاج",
+      "university_hospitals": "المستشفى الجامعي بسوهاج",
+      "founded": 1978
+    },
+    {
+      "faculty": "كلية طب جامعة بورسعيد",
+      "governorate": "محافظة بورسعيد",
+      "university_hospitals": "المستشفى الجامعي ببورسعيد",
+      "founded": 2013
+    },
+    {
+      "faculty": "كلية طب جامعة أسوان",
+      "governorate": "محافظة أسوان",
+      "university_hospitals": "مستشفى أسوان الجامعي",
+      "founded": 2013
+    },
+    {
+      "faculty": "كلية طب جامعة دمياط",
+      "governorate": "محافظة دمياط",
+      "university_hospitals": "",
+      "founded": 2020
+    },
+    {
+      "faculty": "كلية طب جامعة السويس",
+      "governorate": "محافظة السويس",
+      "university_hospitals": "المستشفى الجامعي بجامعة السويس (افتتحت مرحلته الأولى في 29 أكتوبر 2026)",
+      "founded": 2017
+    },
+    {
+      "faculty": "كلية طب القوات المسلحة",
+      "governorate": "محافظة القاهرة",
+      "university_hospitals": "",
+      "founded": 2013
+    },
+    {
+      "faculty": "كلية طب جامعة الوادي الجديد",
+      "governorate": "محافظة الوادي الجديد",
+      "university_hospitals": "المستشفى الجامعي بالوادي الجديد (قيد الإنشاء)",
+      "founded": 2021
+    },
+    {
+      "faculty": "كلية الطب جامعة الأقصر",
+      "governorate": "محافظة الأقصر",
+      "university_hospitals": "مستشفى الكرنك الدولي (موقع تدريب إكلينيكي متعاقد عليه؛ لا أدرج هنا مستشفى جامعي مستقلًا لعدم ثبوت تشغيله)",
+      "founded": 2021
+    },
+    {
+      "faculty": "كلية الطب جامعة العريش",
+      "governorate": "محافظة شمال سيناء",
+      "university_hospitals": "مستشفى العريش العام (موقع تدريب إكلينيكي لطلاب الكلية، وليس مستشفى جامعيًا مستقلًا)",
+      "founded": 2019
+    },
+    {
+      "faculty": "كلية الطب جامعة مدينة السادات",
+      "governorate": "محافظة المنوفية (مدينة السادات)",
+      "university_hospitals": "",
+      "founded": 2025
+    }
+  ],
+  "meta": {
+    "title": "كليات الطب في مصر - Free Download",
+    "description": "قائمة كليات الطب البشري في الجامعات المصرية مع المحافظة والمستشفيات الجامعية التابعة وسنة التأسيس. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "كليات الطب في مصر | ListBase",
+    "seo_description": "Download كليات الطب في مصر — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_كليات_الطب_في_مصر"
+    ]
+  }
+}

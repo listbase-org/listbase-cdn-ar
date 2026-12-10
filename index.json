@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-10T02:08:09.988Z",
-  "total_datasets": 605,
-  "total_records": 159951,
+  "generated": "2026-12-10T02:08:19.209Z",
+  "total_datasets": 606,
+  "total_records": 159981,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -10031,6 +10031,31 @@
         "xlsx": {
           "name": "ar-kulliyat-altib-alsaudia_AR.xlsx",
           "size": 7530
+        }
+      }
+    },
+    {
+      "id": "ar-kulliyat-altib-misr",
+      "name": "كليات الطب في مصر",
+      "category": "health",
+      "record_count": 30,
+      "columns": [
+        "faculty",
+        "governorate",
+        "university_hospitals",
+        "founded"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_كليات_الطب_في_مصر",
+      "updated": "2026-12",
+      "size": 10038,
+      "files": {
+        "csv": {
+          "name": "ar-kulliyat-altib-misr_AR.csv",
+          "size": 5369
+        },
+        "xlsx": {
+          "name": "ar-kulliyat-altib-misr_AR.xlsx",
+          "size": 8590
         }
       }
     },
