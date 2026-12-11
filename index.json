@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-11T02:15:39.168Z",
-  "total_datasets": 607,
-  "total_records": 160095,
+  "generated": "2026-12-11T02:16:25.780Z",
+  "total_datasets": 608,
+  "total_records": 160115,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -1629,6 +1629,31 @@
         "xlsx": {
           "name": "ar-almahmiyat-altabiiya-alurdun_AR.xlsx",
           "size": 7955
+        }
+      }
+    },
+    {
+      "id": "ar-almahmiyat-altabiiya-oman",
+      "name": "المحميات الطبيعية في سلطنة عمان",
+      "category": "environment",
+      "record_count": 20,
+      "columns": [
+        "name",
+        "location",
+        "area",
+        "declared"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_المحميات_الطبيعية_في_سلطنة_عمان",
+      "updated": "2026-12",
+      "size": 5597,
+      "files": {
+        "csv": {
+          "name": "ar-almahmiyat-altabiiya-oman_AR.csv",
+          "size": 2200
+        },
+        "xlsx": {
+          "name": "ar-almahmiyat-altabiiya-oman_AR.xlsx",
+          "size": 7785
         }
       }
     },

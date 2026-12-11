@@ -1,0 +1,166 @@
+{
+  "id": "ar-almahmiyat-altabiiya-oman",
+  "name": "المحميات الطبيعية في سلطنة عمان",
+  "title": "المحميات الطبيعية في سلطنة عمان",
+  "description": "قائمة المحميات الطبيعية في سلطنة عمان مع موقع كل محمية ومساحتها وتاريخ إعلانها.",
+  "category": "environment",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_المحميات_الطبيعية_في_سلطنة_عمان",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_المحميات_الطبيعية_في_سلطنة_عمان",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "declared",
+      "label": "Declared",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "محمية الكائنات الحية والفطرية",
+      "location": "المحافظة الوسطى",
+      "area": "27,500 كم 2",
+      "declared": 1994
+    },
+    {
+      "name": "محمية السليل الطبيعية",
+      "location": "ولاية الكامل والوافي ، جنوب الشرقية",
+      "area": "220 كم 2",
+      "declared": 1997
+    },
+    {
+      "name": "محمية السلاحف برأس الحد",
+      "location": "ولاية صور ، المنطقة الشرقية",
+      "area": "120 كم 2",
+      "declared": 1996
+    },
+    {
+      "name": "محمية جبل سمحان",
+      "location": "محافظة ظفار",
+      "area": "4500 كم 2",
+      "declared": 1997
+    },
+    {
+      "name": "محمية جزر الديمانيات الطبيعية",
+      "location": "محافظة مسقط",
+      "area": "203 كم 2",
+      "declared": 1997
+    },
+    {
+      "name": "محميات الأخوار التسعة",
+      "location": "محافظة ظفار",
+      "area": "أكثر من 100 هكتار",
+      "declared": 1997
+    },
+    {
+      "name": "بندر خيران",
+      "location": "محافظة مسقط",
+      "area": "",
+      "declared": ""
+    },
+    {
+      "name": "محمية الجبل الأخضر",
+      "location": "الجبل الأخضر ، محافظة الداخلية",
+      "area": "122 كم2",
+      "declared": 2011
+    },
+    {
+      "name": "محمية وادي السرين",
+      "location": "جبال الحجر الشرقي، غرب محافظة مسقط",
+      "area": "780 كم2",
+      "declared": 1974
+    },
+    {
+      "name": "محمية الحجر الغربي لأضواء النجوم",
+      "location": "السلسلة الأعلى لجبال الحجر الغربي",
+      "area": "386 كم2",
+      "declared": 2019
+    },
+    {
+      "name": "محمية خور خرفوت الأثري",
+      "location": "محافظة ظفار",
+      "area": "143,4 كم2",
+      "declared": 2021
+    },
+    {
+      "name": "محمية الرستاق للحياة البرية",
+      "location": "ولاية الرستاق ، محافظة جنوب الباطنة",
+      "area": "253 كم2",
+      "declared": 2019
+    },
+    {
+      "name": "محمية المها العربية",
+      "location": "محافظة الوسطى",
+      "area": "28240 كم2",
+      "declared": 1994
+    },
+    {
+      "name": "محمية رأس الشجر الطبيعية",
+      "location": "بين ولاية قريات بمحافظة مسقط وولاية صور بمحافظة جنوب الشرقية",
+      "area": "93,7 كم2",
+      "declared": 1982
+    },
+    {
+      "name": "محمية الخوير الطبيعية",
+      "location": "محافظة مسقط",
+      "area": "29,6 هكتارًا",
+      "declared": ""
+    },
+    {
+      "name": "محمية جبل قهوان الطبيعية",
+      "location": "محافظة جنوب الشرقية",
+      "area": "290 كم2",
+      "declared": 2014
+    },
+    {
+      "name": "محمية المنتزه الوطني الطبيعي",
+      "location": "محافظة مسندم",
+      "area": "1149.40 كم2",
+      "declared": 2022
+    },
+    {
+      "name": "محمية الأراضي الرطبة",
+      "location": "محافظة الوسطى",
+      "area": "2621 كم2",
+      "declared": 2014
+    },
+    {
+      "name": "محمية خور صلالة",
+      "location": "مدينة صلالة، محافظة ظفار",
+      "area": "57 هكتارًا",
+      "declared": ""
+    },
+    {
+      "name": "محمية القرم الطبيعية",
+      "location": "محافظة مسقط",
+      "area": "1,718,657 م2",
+      "declared": 1975
+    }
+  ],
+  "meta": {
+    "title": "المحميات الطبيعية في سلطنة عمان - Free Download",
+    "description": "قائمة المحميات الطبيعية في سلطنة عمان مع موقع كل محمية ومساحتها وتاريخ إعلانها. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "المحميات الطبيعية في سلطنة عمان | ListBase",
+    "seo_description": "Download المحميات الطبيعية في سلطنة عمان — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_المحميات_الطبيعية_في_سلطنة_عمان"
+    ]
+  }
+}
