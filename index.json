@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-11T02:16:25.780Z",
-  "total_datasets": 608,
-  "total_records": 160115,
+  "generated": "2026-12-11T02:16:44.910Z",
+  "total_datasets": 609,
+  "total_records": 160136,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -10428,6 +10428,34 @@
         "xlsx": {
           "name": "ar-hukkam-oman-alyaariba-walbusaid_AR.xlsx",
           "size": 7954
+        }
+      }
+    },
+    {
+      "id": "ar-hurub-alkuwait",
+      "name": "حروب ومعارك الكويت عبر التاريخ",
+      "category": "history",
+      "record_count": 21,
+      "columns": [
+        "war",
+        "kuwait_and_allies",
+        "opponents",
+        "result",
+        "military_losses",
+        "civilian_losses",
+        "ruler"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_حروب_الكويت",
+      "updated": "2026-12",
+      "size": 12623,
+      "files": {
+        "csv": {
+          "name": "ar-hurub-alkuwait_AR.csv",
+          "size": 7194
+        },
+        "xlsx": {
+          "name": "ar-hurub-alkuwait_AR.xlsx",
+          "size": 9352
         }
       }
     },
