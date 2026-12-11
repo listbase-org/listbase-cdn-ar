@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-10T02:08:19.209Z",
-  "total_datasets": 606,
-  "total_records": 159981,
+  "generated": "2026-12-11T02:15:39.168Z",
+  "total_datasets": 607,
+  "total_records": 160095,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -10403,6 +10403,35 @@
         "xlsx": {
           "name": "ar-hukkam-oman-alyaariba-walbusaid_AR.xlsx",
           "size": 7954
+        }
+      }
+    },
+    {
+      "id": "ar-hurub-alsaudia",
+      "name": "حروب ومعارك المملكة العربية السعودية عبر التاريخ",
+      "category": "history",
+      "record_count": 114,
+      "columns": [
+        "conflict",
+        "period",
+        "side_a",
+        "side_b",
+        "outcome",
+        "result",
+        "ruler",
+        "casualties"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_حروب_السعودية",
+      "updated": "2026-12",
+      "size": 63265,
+      "files": {
+        "csv": {
+          "name": "ar-hurub-alsaudia_AR.csv",
+          "size": 43306
+        },
+        "xlsx": {
+          "name": "ar-hurub-alsaudia_AR.xlsx",
+          "size": 18061
         }
       }
     },
