@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-11T02:16:44.910Z",
-  "total_datasets": 609,
-  "total_records": 160136,
+  "generated": "2026-12-14T02:15:45.862Z",
+  "total_datasets": 610,
+  "total_records": 160167,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -737,6 +737,34 @@
         "xlsx": {
           "name": "ar-almanatiq-alhurra-alimarat_AR.xlsx",
           "size": 19725
+        }
+      }
+    },
+    {
+      "id": "ar-alsharikat-alkuwaitiya",
+      "name": "الشركات الكويتية الكبرى",
+      "category": "economy",
+      "record_count": 31,
+      "columns": [
+        "name",
+        "industry",
+        "sector",
+        "headquarters",
+        "founded",
+        "notes",
+        "status"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الشركات_الكويتية",
+      "updated": "2026-12",
+      "size": 11426,
+      "files": {
+        "csv": {
+          "name": "ar-alsharikat-alkuwaitiya_AR.csv",
+          "size": 5341
+        },
+        "xlsx": {
+          "name": "ar-alsharikat-alkuwaitiya_AR.xlsx",
+          "size": 8803
         }
       }
     },

@@ -1,0 +1,340 @@
+{
+  "id": "ar-alsharikat-alkuwaitiya",
+  "name": "الشركات الكويتية الكبرى",
+  "title": "الشركات الكويتية الكبرى",
+  "description": "قائمة بأبرز الشركات الكويتية مع الصناعة والقطاع والمقر الرئيسي وسنة التأسيس.",
+  "category": "economy",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الشركات_الكويتية",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الشركات_الكويتية",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "industry",
+      "label": "Industry",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "أجيليتي للخدمات اللوجستية",
+      "industry": "الصناعات",
+      "sector": "خدمات التوصيل",
+      "headquarters": "الصليبية",
+      "founded": 1979,
+      "notes": "النقل",
+      "status": "قائمة"
+    },
+    {
+      "name": "مجموعة الغانم",
+      "industry": "التكتلات",
+      "sector": "",
+      "headquarters": "مدينة الكويت",
+      "founded": 1932,
+      "notes": "الإعلام، السلع الاستهلاكية، الصناعات",
+      "status": "قائمة"
+    },
+    {
+      "name": "مجموعة الملا",
+      "industry": "التكتلات",
+      "sector": "",
+      "headquarters": "مدينة الكويت",
+      "founded": 1938,
+      "notes": "السلع الاستهلاكية، المالية، الصناعات",
+      "status": "قائمة"
+    },
+    {
+      "name": "مجموعة أمريكانا",
+      "industry": "السلع الاستهلاكية",
+      "sector": "المنتجات الغذائية",
+      "headquarters": "مدينة الكويت",
+      "founded": 1964,
+      "notes": "شركة أغذية متكاملة",
+      "status": "قائمة"
+    },
+    {
+      "name": "بنك بوبيان",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 2004,
+      "notes": "بنك إسلامي",
+      "status": "قائمة"
+    },
+    {
+      "name": "بنك برقان",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 1977,
+      "notes": "بنك، تابع لشركة مشاريع الكويت (كيبكو)",
+      "status": "قائمة"
+    },
+    {
+      "name": "بنك الكويت المركزي",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 1969,
+      "notes": "البنك المركزي",
+      "status": "سيادية"
+    },
+    {
+      "name": "سينسكيب",
+      "industry": "الخدمات الاستهلاكية",
+      "sector": "الخدمات الترفيهية",
+      "headquarters": "مدينة الكويت",
+      "founded": 1954,
+      "notes": "سلسلة دور سينما",
+      "status": "قائمة"
+    },
+    {
+      "name": "فاست للاتصالات",
+      "industry": "الاتصالات",
+      "sector": "الاتصالات الثابتة",
+      "headquarters": "مدينة الكويت",
+      "founded": 2001,
+      "notes": "مزود خدمة إنترنت",
+      "status": "قائمة"
+    },
+    {
+      "name": "بنك الخليج",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 1960,
+      "notes": "بنك",
+      "status": "قائمة"
+    },
+    {
+      "name": "جلف سات",
+      "industry": "الاتصالات",
+      "sector": "الاتصالات المتنقلة",
+      "headquarters": "مدينة الكويت",
+      "founded": 1995,
+      "notes": "خدمات الأقمار الصناعية، تابعة لشركة كيبكو",
+      "status": "قائمة"
+    },
+    {
+      "name": "بنك الصناعة الكويتي",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 1973,
+      "notes": "بنك",
+      "status": "سيادية"
+    },
+    {
+      "name": "طيران الجزيرة",
+      "industry": "الخدمات الاستهلاكية",
+      "sector": "شركات الطيران",
+      "headquarters": "مدينة الكويت",
+      "founded": 2004,
+      "notes": "شركة طيران",
+      "status": "قائمة"
+    },
+    {
+      "name": "شركة مشاريع الكويت (كيبكو)",
+      "industry": "المالية",
+      "sector": "الاستثمار العقاري والتطوير",
+      "headquarters": "مدينة الكويت",
+      "founded": 1975,
+      "notes": "شركة قابضة",
+      "status": "قائمة"
+    },
+    {
+      "name": "الخطوط الجوية الكويتية",
+      "industry": "الخدمات الاستهلاكية",
+      "sector": "شركات الطيران",
+      "headquarters": "مدينة الكويت",
+      "founded": 1953,
+      "notes": "شركة طيران",
+      "status": "قائمة"
+    },
+    {
+      "name": "بيت التمويل الكويتي (بيتك)",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 1977,
+      "notes": "بنك إسلامي",
+      "status": "قائمة"
+    },
+    {
+      "name": "شركة البترول الوطنية الكويتية",
+      "industry": "النفط والغاز",
+      "sector": "الاستكشاف والإنتاج",
+      "headquarters": "مدينة الكويت",
+      "founded": 1960,
+      "notes": "بتروكيماويات",
+      "status": "سيادية"
+    },
+    {
+      "name": "شركة نفط الكويت",
+      "industry": "النفط والغاز",
+      "sector": "الاستكشاف والإنتاج",
+      "headquarters": "الأحمدي",
+      "founded": 1934,
+      "notes": "استكشاف النفط، تابعة لمؤسسة البترول الكويتية",
+      "status": "قائمة"
+    },
+    {
+      "name": "شركة الكويت للأوكسجين والأسيتيلين (تابعة لشركة جلف كرايو)",
+      "industry": "الصناعة الكيميائية",
+      "sector": "الغازات الصناعية",
+      "headquarters": "مدينة الكويت",
+      "founded": 1953,
+      "notes": "مواد كيميائية",
+      "status": "قائمة"
+    },
+    {
+      "name": "مؤسسة البترول الكويتية",
+      "industry": "النفط والغاز",
+      "sector": "الاستكشاف والإنتاج",
+      "headquarters": "ميناء الشويخ",
+      "founded": 1980,
+      "notes": "بترول",
+      "status": "سيادية"
+    },
+    {
+      "name": "شركة البترول الكويتية العالمية",
+      "industry": "النفط والغاز",
+      "sector": "الاستكشاف والإنتاج",
+      "headquarters": "مدينة الكويت",
+      "founded": 1983,
+      "notes": "نفط وغاز",
+      "status": "قائمة"
+    },
+    {
+      "name": "مجموعة الخرافي",
+      "industry": "التكتلات",
+      "sector": "",
+      "headquarters": "مدينة الكويت",
+      "founded": 1956,
+      "notes": "صناعات، مالية، اتصالات",
+      "status": "قائمة"
+    },
+    {
+      "name": "شركة المسيلة للتجارة",
+      "industry": "الخدمات الاستهلاكية",
+      "sector": "متاجر متخصصة",
+      "headquarters": "مدينة الكويت",
+      "founded": 1972,
+      "notes": "سلع استهلاكية متنوعة",
+      "status": "قائمة"
+    },
+    {
+      "name": "شركة محمد حمود الشايع",
+      "industry": "التكتلات",
+      "sector": "",
+      "headquarters": "مدينة الكويت",
+      "founded": 1890,
+      "notes": "تجارة تجزئة، مطاعم",
+      "status": "قائمة"
+    },
+    {
+      "name": "بنك الكويت الوطني",
+      "industry": "المالية",
+      "sector": "البنوك",
+      "headquarters": "مدينة الكويت",
+      "founded": 1952,
+      "notes": "بنك",
+      "status": "قائمة"
+    },
+    {
+      "name": "شركة الوطني للاستثمار (NBK Capital)",
+      "industry": "المالية",
+      "sector": "إدارة الأصول",
+      "headquarters": "مدينة الكويت",
+      "founded": 2005,
+      "notes": "خدمات مالية",
+      "status": "قائمة"
+    },
+    {
+      "name": "فنادق ومنتجعات سفير",
+      "industry": "الخدمات الاستهلاكية",
+      "sector": "الفنادق",
+      "headquarters": "غير معروف",
+      "founded": "غير معروف",
+      "notes": "فنادق",
+      "status": "قائمة"
+    },
+    {
+      "name": "مركز سلطان",
+      "industry": "الخدمات الاستهلاكية",
+      "sector": "متاجر وموزعون غذائيون",
+      "headquarters": "مدينة الكويت",
+      "founded": 1976,
+      "notes": "تجارة التجزئة والبقالة",
+      "status": "قائمة"
+    },
+    {
+      "name": "الشركة المتحدة لصيد الأسماك",
+      "industry": "السلع الاستهلاكية",
+      "sector": "الزراعة وصيد الأسماك",
+      "headquarters": "غير معروف",
+      "founded": "غير معروف",
+      "notes": "أسماك وروبيان",
+      "status": "قائمة"
+    },
+    {
+      "name": "الشبكات المتحدة",
+      "industry": "الاتصالات",
+      "sector": "الاتصالات الثابتة",
+      "headquarters": "مدينة الكويت",
+      "founded": 2005,
+      "notes": "مزود إنترنت وتوزيع",
+      "status": "قائمة"
+    },
+    {
+      "name": "زين",
+      "industry": "الاتصالات",
+      "sector": "الاتصالات المتنقلة",
+      "headquarters": "مدينة الكويت",
+      "founded": 1983,
+      "notes": "مزود خدمات الهاتف النقال",
+      "status": "قائمة"
+    }
+  ],
+  "meta": {
+    "title": "الشركات الكويتية الكبرى - Free Download",
+    "description": "قائمة بأبرز الشركات الكويتية مع الصناعة والقطاع والمقر الرئيسي وسنة التأسيس. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الشركات الكويتية الكبرى | ListBase",
+    "seo_description": "Download الشركات الكويتية الكبرى — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الشركات_الكويتية"
+    ]
+  }
+}
