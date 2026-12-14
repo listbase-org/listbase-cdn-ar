@@ -1,0 +1,310 @@
+{
+  "id": "ar-mahattat-tawlid-altaqa-aliraq",
+  "name": "محطات توليد الطاقة الكهربائية في العراق",
+  "title": "محطات توليد الطاقة الكهربائية في العراق",
+  "description": "قائمة بمحطات توليد الطاقة الكهربائية في العراق مع موقع كل محطة وقدرتها بالميغاواط ونوعها (حرارية، غازية، كهرومائية).",
+  "category": "tech",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_العراق",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_العراق",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mw",
+      "label": "Capacity Mw",
+      "type": "number"
+    },
+    {
+      "key": "plant_type",
+      "label": "Plant Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "station": "الشمال",
+      "location": "الموصل",
+      "capacity_mw": 2100,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "المسيب",
+      "location": "بابل",
+      "capacity_mw": 1280,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "الدورة",
+      "location": "بغداد",
+      "capacity_mw": 640,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "بيجي",
+      "location": "صلاح الدين",
+      "capacity_mw": 1320,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "الخيرات",
+      "location": "جنوب كربلاء",
+      "capacity_mw": 2800,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "جنوب بغداد",
+      "location": "بغداد",
+      "capacity_mw": 355,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "الهارثة",
+      "location": "البصرة",
+      "capacity_mw": 400,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "الناصرية",
+      "location": "ذي قار",
+      "capacity_mw": 800,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "الزبيدية",
+      "location": "واسط",
+      "capacity_mw": 1930,
+      "plant_type": "محطات الطاقة الحرارية"
+    },
+    {
+      "station": "الرميلة",
+      "location": "البصرة",
+      "capacity_mw": 1460,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "شط البصرة",
+      "location": "البصرة",
+      "capacity_mw": 1250,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "ملا عبد الله",
+      "location": "كركوك",
+      "capacity_mw": 222,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "خور الزبير",
+      "location": "البصرة",
+      "capacity_mw": 500,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "المنصورية",
+      "location": "ديالى",
+      "capacity_mw": 728,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الأنبار",
+      "location": "الأنبار",
+      "capacity_mw": 1646,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "أربيل",
+      "location": "أربيل",
+      "capacity_mw": 1500,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "جنوب بغداد 1",
+      "location": "بغداد",
+      "capacity_mw": 246,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "جنوب بغداد 2",
+      "location": "بغداد",
+      "capacity_mw": 400,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الدورة 1",
+      "location": "بغداد",
+      "capacity_mw": 146,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الدورة 2",
+      "location": "بغداد",
+      "capacity_mw": 700,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الرشيد 1",
+      "location": "بغداد",
+      "capacity_mw": 94,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "التاجي 1",
+      "location": "بغداد",
+      "capacity_mw": 156,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "التاجي 2",
+      "location": "بغداد",
+      "capacity_mw": 160,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الصدر",
+      "location": "بغداد",
+      "capacity_mw": 160,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "القدس 1",
+      "location": "بغداد",
+      "capacity_mw": 450,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "القدس 2",
+      "location": "بغداد",
+      "capacity_mw": 450,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "القدس 3",
+      "location": "بغداد",
+      "capacity_mw": 500,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "النجيبية",
+      "location": "البصرة",
+      "capacity_mw": 500,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "السليمانية",
+      "location": "السليمانية",
+      "capacity_mw": 1500,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "دهوك",
+      "location": "دهوك",
+      "capacity_mw": 500,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "تازة",
+      "location": "كركوك",
+      "capacity_mw": 292,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الحلة",
+      "location": "بابل",
+      "capacity_mw": 250,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "كربلاء",
+      "location": "كربلاء",
+      "capacity_mw": 250,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "النجف",
+      "location": "النجف",
+      "capacity_mw": 430,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الناصرية",
+      "location": "ذي قار",
+      "capacity_mw": 60,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "الزبيدية الغازية",
+      "location": "واسط",
+      "capacity_mw": 584,
+      "plant_type": "محطات الغاز الطبيعي"
+    },
+    {
+      "station": "سد العظيم",
+      "location": "صلاح الدين",
+      "capacity_mw": 27,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد دربندخان",
+      "location": "السليمانية",
+      "capacity_mw": 248,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد دوكان",
+      "location": "السليمانية",
+      "capacity_mw": 400,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد حديثة",
+      "location": "الأنبار",
+      "capacity_mw": 660,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد حمرين",
+      "location": "ديالي",
+      "capacity_mw": 50,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد سامراء",
+      "location": "صلاح الدين",
+      "capacity_mw": 84,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد الموصل",
+      "location": "نينوي",
+      "capacity_mw": 1052,
+      "plant_type": "المحطات الكهرومائية"
+    },
+    {
+      "station": "سد الموصل",
+      "location": "نينوي",
+      "capacity_mw": 62,
+      "plant_type": "المحطات الكهرومائية"
+    }
+  ],
+  "meta": {
+    "title": "محطات توليد الطاقة الكهربائية في العراق - Free Download",
+    "description": "قائمة بمحطات توليد الطاقة الكهربائية في العراق مع موقع كل محطة وقدرتها بالميغاواط ونوعها (حرارية، غازية، كهرومائية). Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "محطات توليد الطاقة الكهربائية في العراق | ListBase",
+    "seo_description": "Download محطات توليد الطاقة الكهربائية في العراق — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_العراق"
+    ]
+  }
+}

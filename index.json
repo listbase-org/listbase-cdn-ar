@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-14T02:15:55.648Z",
-  "total_datasets": 611,
-  "total_records": 160188,
+  "generated": "2026-12-14T02:16:05.073Z",
+  "total_datasets": 612,
+  "total_records": 160232,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -14734,6 +14734,31 @@
         "xlsx": {
           "name": "ar-mahattat-tawlid-alkahraba-aljazair_AR.xlsx",
           "size": 8125
+        }
+      }
+    },
+    {
+      "id": "ar-mahattat-tawlid-altaqa-aliraq",
+      "name": "محطات توليد الطاقة الكهربائية في العراق",
+      "category": "tech",
+      "record_count": 44,
+      "columns": [
+        "station",
+        "location",
+        "capacity_mw",
+        "plant_type"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_العراق",
+      "updated": "2026-12",
+      "size": 9524,
+      "files": {
+        "csv": {
+          "name": "ar-mahattat-tawlid-altaqa-aliraq_AR.csv",
+          "size": 3525
+        },
+        "xlsx": {
+          "name": "ar-mahattat-tawlid-altaqa-aliraq_AR.xlsx",
+          "size": 8091
         }
       }
     },
