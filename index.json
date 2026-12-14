@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-14T02:15:45.862Z",
-  "total_datasets": 610,
-  "total_records": 160167,
+  "generated": "2026-12-14T02:15:55.648Z",
+  "total_datasets": 611,
+  "total_records": 160188,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -10649,6 +10649,30 @@
         "xlsx": {
           "name": "ar-almuthannayat_AR.xlsx",
           "size": 13865
+        }
+      }
+    },
+    {
+      "id": "ar-altadwin-alriyadi-alarabi",
+      "name": "التدوين الرياضي العربي: الرموز ومقابلاتها اللاتينية",
+      "category": "language",
+      "record_count": 21,
+      "columns": [
+        "term",
+        "arabic",
+        "latin"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/تدوين_رياضي_عربي",
+      "updated": "2026-12",
+      "size": 3950,
+      "files": {
+        "csv": {
+          "name": "ar-altadwin-alriyadi-alarabi_AR.csv",
+          "size": 789
+        },
+        "xlsx": {
+          "name": "ar-altadwin-alriyadi-alarabi_AR.xlsx",
+          "size": 7378
         }
       }
     },

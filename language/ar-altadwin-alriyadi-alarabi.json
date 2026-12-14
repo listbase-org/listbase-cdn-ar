@@ -1,0 +1,146 @@
+{
+  "id": "ar-altadwin-alriyadi-alarabi",
+  "name": "التدوين الرياضي العربي: الرموز ومقابلاتها اللاتينية",
+  "title": "التدوين الرياضي العربي: الرموز ومقابلاتها اللاتينية",
+  "description": "رموز التدوين الرياضي المستخدمة في المناهج العربية (مثل س، ص، جا، جتا) ومقابلاتها في التدوين اللاتيني.",
+  "category": "language",
+  "source": "https://ar.wikipedia.org/wiki/تدوين_رياضي_عربي",
+  "source_url": "https://ar.wikipedia.org/wiki/تدوين_رياضي_عربي",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "arabic",
+      "label": "Arabic",
+      "type": "string"
+    },
+    {
+      "key": "latin",
+      "label": "Latin",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "term": "الإحداثي السيني",
+      "arabic": "س",
+      "latin": "x"
+    },
+    {
+      "term": "الإحداثي الصادي",
+      "arabic": "ص",
+      "latin": "y"
+    },
+    {
+      "term": "قاعدة",
+      "arabic": "ق",
+      "latin": "b"
+    },
+    {
+      "term": "ارتفاع",
+      "arabic": "ل",
+      "latin": "h"
+    },
+    {
+      "term": "قياس زاوية",
+      "arabic": "حـ ا ٮ",
+      "latin": "m ∠ A B C"
+    },
+    {
+      "term": "زوج مرتب",
+      "arabic": "(ا، ب)",
+      "latin": "(a, b)"
+    },
+    {
+      "term": "قطعة مستقيمة",
+      "arabic": "اب",
+      "latin": "A B ‾"
+    },
+    {
+      "term": "محيط الدائرة",
+      "arabic": "مح",
+      "latin": "C"
+    },
+    {
+      "term": "مركز الدائرة",
+      "arabic": "م",
+      "latin": "O"
+    },
+    {
+      "term": "مساحة",
+      "arabic": "م",
+      "latin": "A"
+    },
+    {
+      "term": "مستقيم",
+      "arabic": "م",
+      "latin": "A B ↔"
+    },
+    {
+      "term": "مسافة بين نقطتين",
+      "arabic": "ف",
+      "latin": "d"
+    },
+    {
+      "term": "نصف قطر الدائرة",
+      "arabic": "؈",
+      "latin": "r"
+    },
+    {
+      "term": "نصف مستقيم",
+      "arabic": "اب",
+      "latin": "A B →"
+    },
+    {
+      "term": "نقطة الأصل",
+      "arabic": "م",
+      "latin": "O"
+    },
+    {
+      "term": "دالة مثلثية",
+      "arabic": "جا",
+      "latin": "sin"
+    },
+    {
+      "term": "دالة مثلثية",
+      "arabic": "جتا",
+      "latin": "cos"
+    },
+    {
+      "term": "دالة مثلثية",
+      "arabic": "ظا",
+      "latin": "tan"
+    },
+    {
+      "term": "دالة مثلثية",
+      "arabic": "ظتا",
+      "latin": "cot"
+    },
+    {
+      "term": "دالة مثلثية",
+      "arabic": "قا",
+      "latin": "sec"
+    },
+    {
+      "term": "دالة مثلثية",
+      "arabic": "قتا",
+      "latin": "csc"
+    }
+  ],
+  "meta": {
+    "title": "التدوين الرياضي العربي: الرموز ومقابلاتها اللاتينية - Free Download",
+    "description": "رموز التدوين الرياضي المستخدمة في المناهج العربية (مثل س، ص، جا، جتا) ومقابلاتها في التدوين اللاتيني. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "التدوين الرياضي العربي: الرموز ومقابلاتها اللاتينية | ListBase",
+    "seo_description": "Download التدوين الرياضي العربي: الرموز ومقابلاتها اللاتينية — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/تدوين_رياضي_عربي"
+    ]
+  }
+}
