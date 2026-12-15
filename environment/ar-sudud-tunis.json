@@ -1,0 +1,212 @@
+{
+  "id": "ar-sudud-tunis",
+  "name": "سدود تونس",
+  "title": "سدود تونس",
+  "description": "قائمة السدود في تونس مع النهر (الوادي) وسنة التشييد والولاية وسعة الحقينة بملايين الأمتار المكعبة.",
+  "category": "environment",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_سدود_تونس",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_سدود_تونس",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "dam",
+      "label": "Dam",
+      "type": "string"
+    },
+    {
+      "key": "river",
+      "label": "River",
+      "type": "string"
+    },
+    {
+      "key": "year_built",
+      "label": "Year Built",
+      "type": "number"
+    },
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "capacity_million_m3",
+      "label": "Capacity Million M3",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "dam": "سد الأخماس",
+      "river": "وادي الأخماس",
+      "year_built": 1966,
+      "governorate": "سليانة",
+      "capacity_million_m3": 14.6
+    },
+    {
+      "dam": "سد بئر مشارقة",
+      "river": "وادي مليان",
+      "year_built": 1971,
+      "governorate": "زغوان",
+      "capacity_million_m3": 130
+    },
+    {
+      "dam": "سد بني مطير",
+      "river": "وادي الليل",
+      "year_built": 1954,
+      "governorate": "جندوبة",
+      "capacity_million_m3": 70
+    },
+    {
+      "dam": "سد المصري",
+      "river": "وادي المصري",
+      "year_built": 1968,
+      "governorate": "نابل",
+      "capacity_million_m3": 7
+    },
+    {
+      "dam": "سد بزيرك",
+      "river": "وادي بزيرك",
+      "year_built": 1959,
+      "governorate": "نابل",
+      "capacity_million_m3": 6
+    },
+    {
+      "dam": "سد بوهرتمة",
+      "river": "وادي الليل",
+      "year_built": 1976,
+      "governorate": "جندوبة",
+      "capacity_million_m3": 117
+    },
+    {
+      "dam": "سد سجنان",
+      "river": "وادي سجنان",
+      "year_built": 1994,
+      "governorate": "بنزرت",
+      "capacity_million_m3": 160
+    },
+    {
+      "dam": "سد سليانة",
+      "river": "",
+      "year_built": 1987,
+      "governorate": "سليانة",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد سيدي البراق",
+      "river": "وادي الزوارع",
+      "year_built": 1999,
+      "governorate": "باجة",
+      "capacity_million_m3": 320
+    },
+    {
+      "dam": "سد سيدي سالم",
+      "river": "واد مجردة",
+      "year_built": 1981,
+      "governorate": "باجة",
+      "capacity_million_m3": 643
+    },
+    {
+      "dam": "سد سيدي سعد",
+      "river": "وادي زرود",
+      "year_built": 1981,
+      "governorate": "القيروان",
+      "capacity_million_m3": 200
+    },
+    {
+      "dam": "سد شيبة",
+      "river": "",
+      "year_built": 1963,
+      "governorate": "نابل",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد قمقوم",
+      "river": "",
+      "year_built": 2012,
+      "governorate": "بنزرت",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد كساب",
+      "river": "",
+      "year_built": 1969,
+      "governorate": "باجة",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد ملاق",
+      "river": "وادي ملاق",
+      "year_built": 1956,
+      "governorate": "الكاف",
+      "capacity_million_m3": 65
+    },
+    {
+      "dam": "سد الهوارب",
+      "river": "وادي مرق الليل",
+      "year_built": 1989,
+      "governorate": "القيروان",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد وادي الرمل",
+      "river": "وادي الحمام وادي زغوان",
+      "year_built": 1994,
+      "governorate": "زغوان",
+      "capacity_million_m3": 20
+    },
+    {
+      "dam": "سد جومين",
+      "river": "",
+      "year_built": 1983,
+      "governorate": "بنزرت",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد سيدي يعيش",
+      "river": "",
+      "year_built": 1997,
+      "governorate": "قفصة",
+      "capacity_million_m3": ""
+    },
+    {
+      "dam": "سد غدير القلة",
+      "river": "",
+      "year_built": 1968,
+      "governorate": "تونس",
+      "capacity_million_m3": 2.8
+    },
+    {
+      "dam": "سد الكبير",
+      "river": "وادي الكبير",
+      "year_built": 2010,
+      "governorate": "جندوبة",
+      "capacity_million_m3": 24.7
+    },
+    {
+      "dam": "سد مرناقية",
+      "river": "",
+      "year_built": "",
+      "governorate": "منوبة",
+      "capacity_million_m3": 13
+    },
+    {
+      "dam": "سد سفيسيفة",
+      "river": "واد سفيسيفة",
+      "year_built": "",
+      "governorate": "القصرين",
+      "capacity_million_m3": 7.984
+    }
+  ],
+  "meta": {
+    "title": "سدود تونس - Free Download",
+    "description": "قائمة السدود في تونس مع النهر (الوادي) وسنة التشييد والولاية وسعة الحقينة بملايين الأمتار المكعبة. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "سدود تونس | ListBase",
+    "seo_description": "Download سدود تونس — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_سدود_تونس"
+    ]
+  }
+}

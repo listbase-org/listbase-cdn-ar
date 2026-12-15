@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-14T02:16:05.073Z",
-  "total_datasets": 612,
-  "total_records": 160232,
+  "generated": "2026-12-15T02:13:45.238Z",
+  "total_datasets": 613,
+  "total_records": 160255,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -1889,6 +1889,32 @@
         "xlsx": {
           "name": "ar-sudud-mintaqat-asir_AR.xlsx",
           "size": 14360
+        }
+      }
+    },
+    {
+      "id": "ar-sudud-tunis",
+      "name": "سدود تونس",
+      "category": "environment",
+      "record_count": 23,
+      "columns": [
+        "dam",
+        "river",
+        "year_built",
+        "governorate",
+        "capacity_million_m3"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_سدود_تونس",
+      "updated": "2026-12",
+      "size": 5748,
+      "files": {
+        "csv": {
+          "name": "ar-sudud-tunis_AR.csv",
+          "size": 1527
+        },
+        "xlsx": {
+          "name": "ar-sudud-tunis_AR.xlsx",
+          "size": 7772
         }
       }
     },
