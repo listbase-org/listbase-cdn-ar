@@ -1,12 +1,12 @@
 {
   "lang": "ar",
-  "generated": "2026-12-15T02:13:45.238Z",
-  "total_datasets": 613,
-  "total_records": 160255,
+  "generated": "2026-12-15T02:13:55.661Z",
+  "total_datasets": 614,
+  "total_records": 160269,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -242,6 +242,34 @@
         "xlsx": {
           "name": "ar-marakiz-albuhuth-alziraiya-aljamiat-aliraqiya_AR.xlsx",
           "size": 7259
+        }
+      }
+    },
+    {
+      "id": "ar-sudud-alurdun",
+      "name": "سدود الأردن",
+      "category": "agriculture",
+      "record_count": 14,
+      "columns": [
+        "dam",
+        "capacity_million_m3",
+        "location",
+        "year_built",
+        "service_start",
+        "dam_type",
+        "uses"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_سدود_الأردن",
+      "updated": "2026-12",
+      "size": 5726,
+      "files": {
+        "csv": {
+          "name": "ar-sudud-alurdun_AR.csv",
+          "size": 1687
+        },
+        "xlsx": {
+          "name": "ar-sudud-alurdun_AR.xlsx",
+          "size": 7679
         }
       }
     },

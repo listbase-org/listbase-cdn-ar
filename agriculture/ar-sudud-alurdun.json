@@ -1,0 +1,187 @@
+{
+  "id": "ar-sudud-alurdun",
+  "name": "سدود الأردن",
+  "title": "سدود الأردن",
+  "description": "قائمة السدود في الأردن مع السعة بملايين الأمتار المكعبة والمحافظة وسنة الإنشاء ونوع السد واستعمالاته (الري، الشرب، توليد الكهرباء).",
+  "category": "agriculture",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_سدود_الأردن",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_سدود_الأردن",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "dam",
+      "label": "Dam",
+      "type": "string"
+    },
+    {
+      "key": "capacity_million_m3",
+      "label": "Capacity Million M3",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "year_built",
+      "label": "Year Built",
+      "type": "number"
+    },
+    {
+      "key": "service_start",
+      "label": "Service Start",
+      "type": "number"
+    },
+    {
+      "key": "dam_type",
+      "label": "Dam Type",
+      "type": "string"
+    },
+    {
+      "key": "uses",
+      "label": "Uses",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dam": "سد الملك طلال",
+      "capacity_million_m3": 75,
+      "location": "محافظة جرش",
+      "year_built": 1971,
+      "service_start": 1977,
+      "dam_type": "ركامي صخري",
+      "uses": "الري وتوليد الكهرباء"
+    },
+    {
+      "dam": "سد الكفرين",
+      "capacity_million_m3": 8.45,
+      "location": "محافظة البلقاء",
+      "year_built": "",
+      "service_start": 1968,
+      "dam_type": "ترابي",
+      "uses": "الري والتغذية"
+    },
+    {
+      "dam": "سد الوالة",
+      "capacity_million_m3": 8.18,
+      "location": "محافظة مأدبا",
+      "year_built": 1999,
+      "service_start": 2002,
+      "dam_type": "خرساني وترابي متجانس",
+      "uses": "الري والتغذية الجوفية"
+    },
+    {
+      "dam": "سد وادي العرب",
+      "capacity_million_m3": 16.8,
+      "location": "محافظة إربد",
+      "year_built": 1982,
+      "service_start": 1986,
+      "dam_type": "ركامي صخري",
+      "uses": "الري ومياة الشرب"
+    },
+    {
+      "dam": "سد وادي شعيب",
+      "capacity_million_m3": 1.43,
+      "location": "محافظة البلقاء",
+      "year_built": "",
+      "service_start": 1969,
+      "dam_type": "ترابي",
+      "uses": "الري والتغذية"
+    },
+    {
+      "dam": "سد الوحدة",
+      "capacity_million_m3": 110,
+      "location": "محافظة إربد (نهر اليرموك)",
+      "year_built": 2003,
+      "service_start": 2010,
+      "dam_type": "خرساني",
+      "uses": "الشرب والري"
+    },
+    {
+      "dam": "سد شرحبيل بن حسنة",
+      "capacity_million_m3": 4,
+      "location": "الأغوار",
+      "year_built": 1960,
+      "service_start": 1964,
+      "dam_type": "ترابي",
+      "uses": "الري"
+    },
+    {
+      "dam": "سد الكرامة",
+      "capacity_million_m3": 55,
+      "location": "الأغوار",
+      "year_built": 1993,
+      "service_start": 1997,
+      "dam_type": "ترابي",
+      "uses": "الري"
+    },
+    {
+      "dam": "سد وادي الموجب",
+      "capacity_million_m3": 30,
+      "location": "محافظة مأدبا",
+      "year_built": 1999,
+      "service_start": 2003,
+      "dam_type": "خرساني وترابي متجانس",
+      "uses": "الشرب والصناعة والري"
+    },
+    {
+      "dam": "سد التنور",
+      "capacity_million_m3": 16.8,
+      "location": "محافظة الطفيلة",
+      "year_built": 1999,
+      "service_start": 2003,
+      "dam_type": "خرساني مدحول",
+      "uses": "الري"
+    },
+    {
+      "dam": "سد كفرنجة",
+      "capacity_million_m3": 7.8,
+      "location": "محافظة عجلون",
+      "year_built": 2011,
+      "service_start": 2017,
+      "dam_type": "خرساني",
+      "uses": "الري"
+    },
+    {
+      "dam": "سد وادي الكرك",
+      "capacity_million_m3": 2,
+      "location": "محافظة الكرك",
+      "year_built": 2014,
+      "service_start": 2017,
+      "dam_type": "خرساني",
+      "uses": "الري"
+    },
+    {
+      "dam": "سد وادي ابن حماد",
+      "capacity_million_m3": 4,
+      "location": "محافظة الكرك",
+      "year_built": 2014,
+      "service_start": 2022,
+      "dam_type": "خرساني مدحول",
+      "uses": "الري"
+    },
+    {
+      "dam": "سد زرقاء ماعين",
+      "capacity_million_m3": 2,
+      "location": "محافظة مأدبا",
+      "year_built": 2016,
+      "service_start": 2017,
+      "dam_type": "خرساني",
+      "uses": "الري"
+    }
+  ],
+  "meta": {
+    "title": "سدود الأردن - Free Download",
+    "description": "قائمة السدود في الأردن مع السعة بملايين الأمتار المكعبة والمحافظة وسنة الإنشاء ونوع السد واستعمالاته (الري، الشرب، توليد الكهرباء). Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "سدود الأردن | ListBase",
+    "seo_description": "Download سدود الأردن — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_سدود_الأردن"
+    ]
+  }
+}
