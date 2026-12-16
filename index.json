@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-16T02:14:37.750Z",
-  "total_datasets": 615,
-  "total_records": 160327,
+  "generated": "2026-12-16T02:14:57.997Z",
+  "total_datasets": 616,
+  "total_records": 160338,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -11669,6 +11669,31 @@
         "xlsx": {
           "name": "ar-ruasa-wuzara-aliraq_AR.xlsx",
           "size": 12341
+        }
+      }
+    },
+    {
+      "id": "ar-ruasa-wuzara-alkuwait",
+      "name": "رؤساء مجلس الوزراء في الكويت",
+      "category": "politics",
+      "record_count": 11,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_رؤساء_وزراء_الكويت",
+      "updated": "2026-12",
+      "size": 3978,
+      "files": {
+        "csv": {
+          "name": "ar-ruasa-wuzara-alkuwait_AR.csv",
+          "size": 1314
+        },
+        "xlsx": {
+          "name": "ar-ruasa-wuzara-alkuwait_AR.xlsx",
+          "size": 7312
         }
       }
     },

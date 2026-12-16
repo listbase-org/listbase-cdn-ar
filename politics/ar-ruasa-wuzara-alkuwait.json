@@ -1,0 +1,112 @@
+{
+  "id": "ar-ruasa-wuzara-alkuwait",
+  "name": "رؤساء مجلس الوزراء في الكويت",
+  "title": "رؤساء مجلس الوزراء في الكويت",
+  "description": "قائمة رؤساء مجلس الوزراء في دولة الكويت منذ عام 1962 مع تاريخ بداية ونهاية فترة تولي المنصب.",
+  "category": "politics",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_رؤساء_وزراء_الكويت",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_رؤساء_وزراء_الكويت",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "term_start",
+      "label": "Term Start",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": 1,
+      "name": "الشيخ عبدالله السالم الصباح (1895–1965)",
+      "term_start": "17 يناير 1962",
+      "term_end": "26 يناير 1963"
+    },
+    {
+      "number": 2,
+      "name": "الشيخ صباح السالم الصباح (1913–1977)",
+      "term_start": "2 فبراير 1963",
+      "term_end": "24 نوفمبر 1965"
+    },
+    {
+      "number": 3,
+      "name": "الشيخ جابر الأحمد الصباح (1926–2006)",
+      "term_start": "30 نوفمبر 1965",
+      "term_end": "31 ديسمبر 1977"
+    },
+    {
+      "number": 4,
+      "name": "الشيخ سعد العبدالله السالم الصباح (1930–2008)",
+      "term_start": "8 فبراير 1978",
+      "term_end": "13 يوليو 2003"
+    },
+    {
+      "number": 5,
+      "name": "الشيخ صباح الأحمد الصباح (1929–2020)",
+      "term_start": "13 يوليو 2003",
+      "term_end": "29 يناير 2006"
+    },
+    {
+      "number": 6,
+      "name": "الشيخ ناصر المحمد الأحمد الصباح (1940 –)",
+      "term_start": "7 فبراير 2006",
+      "term_end": "30 نوفمبر 2011"
+    },
+    {
+      "number": 7,
+      "name": "الشيخ جابر مبارك الحمد الصباح (1942–2024)",
+      "term_start": "30 نوفمبر 2011",
+      "term_end": "19 نوفمبر 2019"
+    },
+    {
+      "number": 8,
+      "name": "الشيخ صباح خالد الحمد الصباح (1953 –)",
+      "term_start": "19 نوفمبر 2019",
+      "term_end": "24 يوليو 2022"
+    },
+    {
+      "number": 9,
+      "name": "الشيخ أحمد نواف الأحمد الصباح (1956 –)",
+      "term_start": "24 يوليو 2022",
+      "term_end": "4 يناير 2024"
+    },
+    {
+      "number": 10,
+      "name": "الشيخ محمد صباح السالم الصباح (1955 –)",
+      "term_start": "4 يناير 2024",
+      "term_end": "15 أبريل 2024"
+    },
+    {
+      "number": 11,
+      "name": "الشيخ أحمد عبدالله الأحمد الصباح (1952 –)",
+      "term_start": "15 أبريل 2024",
+      "term_end": "حتى الآن"
+    }
+  ],
+  "meta": {
+    "title": "رؤساء مجلس الوزراء في الكويت - Free Download",
+    "description": "قائمة رؤساء مجلس الوزراء في دولة الكويت منذ عام 1962 مع تاريخ بداية ونهاية فترة تولي المنصب. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "رؤساء مجلس الوزراء في الكويت | ListBase",
+    "seo_description": "Download رؤساء مجلس الوزراء في الكويت — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_رؤساء_وزراء_الكويت"
+    ]
+  }
+}
