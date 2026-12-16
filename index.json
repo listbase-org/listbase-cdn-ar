@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-15T02:13:55.661Z",
-  "total_datasets": 614,
-  "total_records": 160269,
+  "generated": "2026-12-16T02:14:37.750Z",
+  "total_datasets": 615,
+  "total_records": 160327,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -11697,6 +11697,35 @@
         "xlsx": {
           "name": "ar-ruasa-wuzara-alurdun_AR.xlsx",
           "size": 13070
+        }
+      }
+    },
+    {
+      "id": "ar-ruasa-wuzara-lubnan",
+      "name": "رؤساء وزراء لبنان منذ الاستقلال",
+      "category": "politics",
+      "record_count": 58,
+      "columns": [
+        "number",
+        "name",
+        "term_start",
+        "term_end",
+        "duration",
+        "end_reason",
+        "party",
+        "president"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_رؤساء_وزراء_لبنان",
+      "updated": "2026-12",
+      "size": 22616,
+      "files": {
+        "csv": {
+          "name": "ar-ruasa-wuzara-lubnan_AR.csv",
+          "size": 11214
+        },
+        "xlsx": {
+          "name": "ar-ruasa-wuzara-lubnan_AR.xlsx",
+          "size": 10493
         }
       }
     },
