@@ -1,0 +1,264 @@
+{
+  "id": "ar-atwal-almabani-abu-dhabi",
+  "name": "أطول المباني في أبوظبي",
+  "title": "أطول المباني في أبوظبي",
+  "description": "قائمة أطول المباني وناطحات السحاب المكتملة في مدينة أبوظبي بالإمارات العربية المتحدة مع الارتفاع بالمتر والقدم وعدد الطوابق وسنة اكتمال البناء.",
+  "category": "reference",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_أطول_المباني_في_أبوظبي",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_أطول_المباني_في_أبوظبي",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "height_m",
+      "label": "Height M",
+      "type": "number"
+    },
+    {
+      "key": "height_ft",
+      "label": "Height Ft",
+      "type": "number"
+    },
+    {
+      "key": "floors",
+      "label": "Floors",
+      "type": "number"
+    },
+    {
+      "key": "year_completed",
+      "label": "Year Completed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "name": "برج محمد بن راشد",
+      "height_m": 381,
+      "height_ft": 1250,
+      "floors": 88,
+      "year_completed": 2014
+    },
+    {
+      "rank": 2,
+      "name": "البرج الرئيس لشركة أدنوك",
+      "height_m": 342,
+      "height_ft": 1122,
+      "floors": 65,
+      "year_completed": 2015
+    },
+    {
+      "rank": 3,
+      "name": "برج لاند مارك",
+      "height_m": 324,
+      "height_ft": 1063,
+      "floors": 72,
+      "year_completed": 2013
+    },
+    {
+      "rank": 4,
+      "name": "أبراج الاتحاد (برج رقم 2)",
+      "height_m": 305,
+      "height_ft": 1001,
+      "floors": 77,
+      "year_completed": 2011
+    },
+    {
+      "rank": 5,
+      "name": "برج سكاي",
+      "height_m": 292,
+      "height_ft": 959,
+      "floors": 74,
+      "year_completed": 2010
+    },
+    {
+      "rank": 6,
+      "name": "برج أدداكس",
+      "height_m": 282,
+      "height_ft": 928,
+      "floors": 62,
+      "year_completed": 2015
+    },
+    {
+      "rank": 7,
+      "name": "Trust Tower",
+      "height_m": 278,
+      "height_ft": 916,
+      "floors": 60,
+      "year_completed": 2013
+    },
+    {
+      "rank": 8,
+      "name": "أبراج الاتحاد (برج رقم 1)",
+      "height_m": 277,
+      "height_ft": 909,
+      "floors": 70,
+      "year_completed": 2011
+    },
+    {
+      "rank": 9,
+      "name": "أبراج الأمة (برج A)",
+      "height_m": 268,
+      "height_ft": 879,
+      "floors": 65,
+      "year_completed": 2011
+    },
+    {
+      "rank": 10,
+      "name": "أبراج الاتحاد (برج رقم 3)",
+      "height_m": 260,
+      "height_ft": 853,
+      "floors": 62,
+      "year_completed": 2011
+    },
+    {
+      "rank": 11,
+      "name": "برج الشمس",
+      "height_m": 247,
+      "height_ft": 810,
+      "floors": 65,
+      "year_completed": 2010
+    },
+    {
+      "rank": 12,
+      "name": "برج البوابة السكني 1",
+      "height_m": 240,
+      "height_ft": 787,
+      "floors": 66,
+      "year_completed": 2013
+    },
+    {
+      "rank": 12,
+      "name": "برج البوابة السكني 2",
+      "height_m": 240,
+      "height_ft": 787,
+      "floors": 66,
+      "year_completed": 2013
+    },
+    {
+      "rank": 12,
+      "name": "برج البوابة السكني 3",
+      "height_m": 240,
+      "height_ft": 787,
+      "floors": 66,
+      "year_completed": 2013
+    },
+    {
+      "rank": 15,
+      "name": "أبراج الاتحاد (برج رقم 4)",
+      "height_m": 234,
+      "height_ft": 768,
+      "floors": 61,
+      "year_completed": 2011
+    },
+    {
+      "rank": 16,
+      "name": "أبراج الأمة (برج B)",
+      "height_m": 233,
+      "height_ft": 764,
+      "floors": 52,
+      "year_completed": 2013
+    },
+    {
+      "rank": 17,
+      "name": "The Leaf",
+      "height_m": 228,
+      "height_ft": 748,
+      "floors": 60,
+      "year_completed": 2018
+    },
+    {
+      "rank": 18,
+      "name": "أبراج الاتحاد (برج رقم 5)",
+      "height_m": 217,
+      "height_ft": 712,
+      "floors": 56,
+      "year_completed": 2011
+    },
+    {
+      "rank": 19,
+      "name": "ريجنت الإمارات بيرل",
+      "height_m": 215,
+      "height_ft": 707,
+      "floors": 47,
+      "year_completed": 2015
+    },
+    {
+      "rank": 20,
+      "name": "برج سما",
+      "height_m": 215,
+      "height_ft": 705,
+      "floors": 50,
+      "year_completed": 2013
+    },
+    {
+      "rank": 21,
+      "name": "أبراج كابيتال بلازا السكنية",
+      "height_m": 210,
+      "height_ft": 689,
+      "floors": 51,
+      "year_completed": 2011
+    },
+    {
+      "rank": 22,
+      "name": "برج الأفق A",
+      "height_m": 205,
+      "height_ft": 673,
+      "floors": 63,
+      "year_completed": 2017
+    },
+    {
+      "rank": 23,
+      "name": "برج مكاتب كابيتال بلازا",
+      "height_m": 200,
+      "height_ft": 656,
+      "floors": 40,
+      "year_completed": 2011
+    },
+    {
+      "rank": 24,
+      "name": "برج العين",
+      "height_m": 194,
+      "height_ft": 636,
+      "floors": 50,
+      "year_completed": 2011
+    },
+    {
+      "rank": 25,
+      "name": "برج سرايا 1",
+      "height_m": 185,
+      "height_ft": 607,
+      "floors": 46,
+      "year_completed": 2017
+    },
+    {
+      "rank": 26,
+      "name": "برج مبادلة",
+      "height_m": 185,
+      "height_ft": 607,
+      "floors": 37,
+      "year_completed": 2013
+    }
+  ],
+  "meta": {
+    "title": "أطول المباني في أبوظبي - Free Download",
+    "description": "قائمة أطول المباني وناطحات السحاب المكتملة في مدينة أبوظبي بالإمارات العربية المتحدة مع الارتفاع بالمتر والقدم وعدد الطوابق وسنة اكتمال البناء. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "أطول المباني في أبوظبي | ListBase",
+    "seo_description": "Download أطول المباني في أبوظبي — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_أطول_المباني_في_أبوظبي"
+    ]
+  }
+}
