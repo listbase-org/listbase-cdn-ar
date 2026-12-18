@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-18T02:18:35.504Z",
-  "total_datasets": 619,
-  "total_records": 160428,
+  "generated": "2026-12-18T02:18:47.579Z",
+  "total_datasets": 620,
+  "total_records": 160473,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -11249,6 +11249,33 @@
         "xlsx": {
           "name": "ar-wuzara-aladl-misr_AR.xlsx",
           "size": 13093
+        }
+      }
+    },
+    {
+      "id": "ar-wuzara-aladl-tunis",
+      "name": "وزراء العدل في تونس (1921–الآن)",
+      "category": "law",
+      "record_count": 45,
+      "columns": [
+        "era",
+        "minister",
+        "party",
+        "government",
+        "term_start",
+        "term_end"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14895,
+      "files": {
+        "csv": {
+          "name": "ar-wuzara-aladl-tunis_AR.csv",
+          "size": 7656
+        },
+        "xlsx": {
+          "name": "ar-wuzara-aladl-tunis_AR.xlsx",
+          "size": 9284
         }
       }
     },
