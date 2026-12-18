@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-18T02:18:23.502Z",
-  "total_datasets": 618,
-  "total_records": 160404,
+  "generated": "2026-12-18T02:18:35.504Z",
+  "total_datasets": 619,
+  "total_records": 160428,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1085,6 +1085,31 @@
         "xlsx": {
           "name": "ar-jamiat-aljazair_AR.xlsx",
           "size": 10690
+        }
+      }
+    },
+    {
+      "id": "ar-jamiat-alkuwait",
+      "name": "قائمة الجامعات والكليات في الكويت",
+      "category": "education",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "category_type",
+        "location",
+        "founded_year"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6616,
+      "files": {
+        "csv": {
+          "name": "ar-jamiat-alkuwait_AR.csv",
+          "size": 2796
+        },
+        "xlsx": {
+          "name": "ar-jamiat-alkuwait_AR.xlsx",
+          "size": 7821
         }
       }
     },

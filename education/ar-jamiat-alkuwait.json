@@ -1,0 +1,190 @@
+{
+  "id": "ar-jamiat-alkuwait",
+  "name": "قائمة الجامعات والكليات في الكويت",
+  "title": "قائمة الجامعات والكليات في الكويت",
+  "description": "قائمة بالجامعات الحكومية والخاصة والكليات والمعاهد العليا في دولة الكويت مع الموقع وسنة التأسيس.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "category_type",
+      "label": "Category Type",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "founded_year",
+      "label": "Founded Year",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "جامعة الكويت",
+      "category_type": "قائمة الجامعات",
+      "location": "الشدادية",
+      "founded_year": 1966
+    },
+    {
+      "name": "الهيئة العامة للتعليم التطبيقي والتدريب",
+      "category_type": "قائمة الجامعات",
+      "location": "الشويخ التعليمية",
+      "founded_year": 1982
+    },
+    {
+      "name": "جامعة جابر الأحمد",
+      "category_type": "قائمة الجامعات",
+      "location": "العارضية",
+      "founded_year": 2012
+    },
+    {
+      "name": "جامعة عبد الله السالم",
+      "category_type": "قائمة الجامعات",
+      "location": "الخالدية",
+      "founded_year": 2019
+    },
+    {
+      "name": "جامعة الشرق الأوسط الأمريكية",
+      "category_type": "قائمة الجامعات",
+      "location": "العقيلة",
+      "founded_year": 2007
+    },
+    {
+      "name": "الجامعة الأسترالية",
+      "category_type": "قائمة الجامعات",
+      "location": "ضاحية مبارك العبد الله الجابر",
+      "founded_year": 2000
+    },
+    {
+      "name": "جامعة الخليج للعلوم والتكنولوجيا",
+      "category_type": "قائمة الجامعات",
+      "location": "ضاحية مبارك العبد الله الجابر",
+      "founded_year": 2002
+    },
+    {
+      "name": "الجامعة العربية المفتوحة في الكويت",
+      "category_type": "قائمة الجامعات",
+      "location": "العارضية",
+      "founded_year": 2002
+    },
+    {
+      "name": "الجامعة الأمريكية في الكويت",
+      "category_type": "قائمة الجامعات",
+      "location": "السالمية",
+      "founded_year": 2004
+    },
+    {
+      "name": "كلية ماسترخت لإدارة الأعمال",
+      "category_type": "الكليات",
+      "location": "الدسمة",
+      "founded_year": 2003
+    },
+    {
+      "name": "كلية القانون الكويتية العالمية",
+      "category_type": "الكليات",
+      "location": "الدوحة",
+      "founded_year": 2008
+    },
+    {
+      "name": "كلية بوكسهل للبنات في الكويت",
+      "category_type": "الكليات",
+      "location": "ابو حليفة",
+      "founded_year": 2010
+    },
+    {
+      "name": "كلية الكويت للعلوم والتكنولوجيا",
+      "category_type": "الكليات",
+      "location": "الدوحة",
+      "founded_year": 2015
+    },
+    {
+      "name": "كلية الجونكوين في الكويت",
+      "category_type": "الكليات",
+      "location": "النسيم",
+      "founded_year": 2015
+    },
+    {
+      "name": "كلية الشرق الأوسط الأمريكية",
+      "category_type": "الكليات",
+      "location": "العقيلة",
+      "founded_year": ""
+    },
+    {
+      "name": "كلية الكويت التقنية",
+      "category_type": "الكليات",
+      "location": "ابو حليفة",
+      "founded_year": ""
+    },
+    {
+      "name": "كلية تكنولوجيا الطيران",
+      "category_type": "الكليات",
+      "location": "أبو حليفة",
+      "founded_year": ""
+    },
+    {
+      "name": "المعهد العالي للفنون الموسيقية",
+      "category_type": "المؤسسات التعليمية الفنية",
+      "location": "السالمية",
+      "founded_year": 1972
+    },
+    {
+      "name": "المعهد العالي للفنون المسرحية",
+      "category_type": "المؤسسات التعليمية الفنية",
+      "location": "السالمية",
+      "founded_year": 1973
+    },
+    {
+      "name": "الأكاديمية الدولية للإعلام",
+      "category_type": "المؤسسات التعليمية الفنية",
+      "location": "حولي",
+      "founded_year": 2005
+    },
+    {
+      "name": "أكاديمية سعد العبدالله للعلوم الأمنية",
+      "category_type": "المؤسسات التعليمية العسكرية",
+      "location": "الشويخ",
+      "founded_year": 1956
+    },
+    {
+      "name": "كلية علي الصباح العسكرية",
+      "category_type": "المؤسسات التعليمية العسكرية",
+      "location": "الشويخ",
+      "founded_year": 1967
+    },
+    {
+      "name": "كلية مبارك العبدالله للقيادة والأركان المشتركة",
+      "category_type": "المؤسسات التعليمية العسكرية",
+      "location": "الكويت",
+      "founded_year": 1996
+    },
+    {
+      "name": "كلية أحمد الجابر الجوية",
+      "category_type": "المؤسسات التعليمية العسكرية",
+      "location": "الكويت",
+      "founded_year": 2015
+    }
+  ],
+  "meta": {
+    "title": "قائمة الجامعات والكليات في الكويت - Free Download",
+    "description": "قائمة بالجامعات الحكومية والخاصة والكليات والمعاهد العليا في دولة الكويت مع الموقع وسنة التأسيس. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة الجامعات والكليات في الكويت | ListBase",
+    "seo_description": "Download قائمة الجامعات والكليات في الكويت — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
