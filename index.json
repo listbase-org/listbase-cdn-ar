@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-17T02:13:29.795Z",
-  "total_datasets": 617,
-  "total_records": 160364,
+  "generated": "2026-12-18T02:18:23.502Z",
+  "total_datasets": 618,
+  "total_records": 160404,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1163,6 +1163,31 @@
         "xlsx": {
           "name": "ar-jamiat-libya_AR.xlsx",
           "size": 8174
+        }
+      }
+    },
+    {
+      "id": "ar-jamiat-lubnan",
+      "name": "قائمة الجامعات في لبنان",
+      "category": "education",
+      "record_count": 40,
+      "columns": [
+        "name",
+        "abbreviation",
+        "founded_year",
+        "website"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8303,
+      "files": {
+        "csv": {
+          "name": "ar-jamiat-lubnan_AR.csv",
+          "size": 3208
+        },
+        "xlsx": {
+          "name": "ar-jamiat-lubnan_AR.xlsx",
+          "size": 8610
         }
       }
     },

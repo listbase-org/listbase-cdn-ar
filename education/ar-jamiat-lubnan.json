@@ -1,0 +1,286 @@
+{
+  "id": "ar-jamiat-lubnan",
+  "name": "قائمة الجامعات في لبنان",
+  "title": "قائمة الجامعات في لبنان",
+  "description": "قائمة بالجامعات المعترف بها في لبنان، تشمل اسم الجامعة والاختصار وسنة التأسيس والموقع الإلكتروني.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "founded_year",
+      "label": "Founded Year",
+      "type": "number"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "جامعة فينيسيا",
+      "abbreviation": "PU",
+      "founded_year": 2015,
+      "website": "pu.edu.lb"
+    },
+    {
+      "name": "كلية المتن الجامعية للتكنولوجيا",
+      "abbreviation": "MUC",
+      "founded_year": 2014,
+      "website": "muc.edu.lb"
+    },
+    {
+      "name": "الجامعة اللبنانية",
+      "abbreviation": "UL",
+      "founded_year": 1951,
+      "website": "ul.edu.lb نسخة محفوظة 23 مارس 2010 على موقع واي باك مشين"
+    },
+    {
+      "name": "الجامعة الأميركية في بيروت",
+      "abbreviation": "AUB",
+      "founded_year": 1866,
+      "website": "aub.edu.lb"
+    },
+    {
+      "name": "جامعة الحكمة",
+      "abbreviation": "ULS",
+      "founded_year": 1875,
+      "website": "uls.edu.lb"
+    },
+    {
+      "name": "جامعة القديس يوسف",
+      "abbreviation": "USJ",
+      "founded_year": 1875,
+      "website": "usj.edu.lb"
+    },
+    {
+      "name": "الجامعة اللبنانية الأمريكية",
+      "abbreviation": "LAU",
+      "founded_year": 1924,
+      "website": "lau.edu.lb"
+    },
+    {
+      "name": "الأكاديمية اللبنانية للفنون الجميلة",
+      "abbreviation": "ALBA",
+      "founded_year": 1937,
+      "website": "alba.edu"
+    },
+    {
+      "name": "جامعة الشرق الأوسط",
+      "abbreviation": "MEU",
+      "founded_year": 1939,
+      "website": "meu.edu.lb"
+    },
+    {
+      "name": "جامعة الروح القدس - الكسليك",
+      "abbreviation": "USEK",
+      "founded_year": 1950,
+      "website": "usek.edu.lb نسخة محفوظة 11 يناير 2015 على موقع واي باك مشين"
+    },
+    {
+      "name": "جامعة هايكازيان",
+      "abbreviation": "HU",
+      "founded_year": 1955,
+      "website": "haigazian.edu.lb"
+    },
+    {
+      "name": "جامعة بيروت العربية",
+      "abbreviation": "BAU",
+      "founded_year": 1960,
+      "website": "bau.edu.lb"
+    },
+    {
+      "name": "المعهد الوطني للفنون والحرف اليدوية",
+      "abbreviation": "Cnam",
+      "founded_year": 1971,
+      "website": "cnam-liban.fr"
+    },
+    {
+      "name": "جامعة بيروت الإسلامية",
+      "abbreviation": "BIU",
+      "founded_year": 1982,
+      "website": "biu.edu.lb"
+    },
+    {
+      "name": "جامعة المقاصد في بيروت",
+      "abbreviation": "MU",
+      "founded_year": 1986,
+      "website": ""
+    },
+    {
+      "name": "جامعة طرابلس",
+      "abbreviation": "UT",
+      "founded_year": 1986,
+      "website": "ut.edu.lb"
+    },
+    {
+      "name": "جامعة سيدة اللويزة",
+      "abbreviation": "NDU",
+      "founded_year": 1987,
+      "website": "ndu.edu.lb"
+    },
+    {
+      "name": "جامعة الجنان",
+      "abbreviation": "JU",
+      "founded_year": 1988,
+      "website": "jinan.edu.lb"
+    },
+    {
+      "name": "جامعة البلمند",
+      "abbreviation": "UoB",
+      "founded_year": 1988,
+      "website": "balamand.edu.lb"
+    },
+    {
+      "name": "جامعة المدينة (جامعة المنار سابقا)",
+      "abbreviation": "CITYU",
+      "founded_year": 1990,
+      "website": "cityu.edu.lb"
+    },
+    {
+      "name": "الجامعة العالمية",
+      "abbreviation": "GU",
+      "founded_year": 1992,
+      "website": "gu.edu.lb"
+    },
+    {
+      "name": "الجامعة الأمريكية للعلوم والتكنولوجيا",
+      "abbreviation": "AUST",
+      "founded_year": 1994,
+      "website": "aust.edu.lb"
+    },
+    {
+      "name": "المعهد الوطني اللبناني العالي للموسيقى",
+      "abbreviation": "LNHCM",
+      "founded_year": 1995,
+      "website": "conservatory.gov.lb/"
+    },
+    {
+      "name": "الجامعة الأنطونية",
+      "abbreviation": "UA",
+      "founded_year": 1996,
+      "website": "ua.edu.lb"
+    },
+    {
+      "name": "الجامعة الإسلامية في لبنان",
+      "abbreviation": "IUL",
+      "founded_year": 1996,
+      "website": "iul.edu.lb"
+    },
+    {
+      "name": "الجامعة الأمريكية للتكنولوجيا",
+      "abbreviation": "AUT",
+      "founded_year": 1998,
+      "website": "aut.edu"
+    },
+    {
+      "name": "جامعة الآداب والعلوم والتكنولوجيا في لبنان",
+      "abbreviation": "AUL",
+      "founded_year": 1998,
+      "website": "aul.edu.lb"
+    },
+    {
+      "name": "جامعة الكفاءات",
+      "abbreviation": "AKU",
+      "founded_year": 1999,
+      "website": "aku.edu.lb"
+    },
+    {
+      "name": "جامعة رفيق الحريري",
+      "abbreviation": "RHU",
+      "founded_year": 1999,
+      "website": "rhu.edu.lb"
+    },
+    {
+      "name": "الجامعة الأمريكية للثقافة والتعليم",
+      "abbreviation": "AUCE",
+      "founded_year": 2000,
+      "website": "auce.edu.lb"
+    },
+    {
+      "name": "جامعة التكنولوجيا والعلوم التطبيقية اللبنانية-الفرنسية",
+      "abbreviation": "ULF",
+      "founded_year": 2000,
+      "website": "ulf.edu.lb"
+    },
+    {
+      "name": "الجامعة الحديثة للإدارة والعلوم",
+      "abbreviation": "MUBS",
+      "founded_year": 2000,
+      "website": "mubs.edu.lb"
+    },
+    {
+      "name": "جامعة العائلة المقدسة",
+      "abbreviation": "USF",
+      "founded_year": 2000,
+      "website": "usf.edu.lb"
+    },
+    {
+      "name": "الجامعة اللبنانية الدولية",
+      "abbreviation": "LIU",
+      "founded_year": 2001,
+      "website": "liu.edu.lb"
+    },
+    {
+      "name": "الجامعة العربية المفتوحة",
+      "abbreviation": "AOU",
+      "founded_year": 2002,
+      "website": "aou.edu.lb"
+    },
+    {
+      "name": "الجامعة اللبنانية الكندية",
+      "abbreviation": "LCU",
+      "founded_year": 2003,
+      "website": "lcu.edu.lb"
+    },
+    {
+      "name": "الجامعة اللبنانية الألمانية",
+      "abbreviation": "LGU",
+      "founded_year": 2008,
+      "website": "lgu.edu.lb"
+    },
+    {
+      "name": "جامعة العلوم والآداب اللبنانية",
+      "abbreviation": "USAL",
+      "founded_year": 2012,
+      "website": "usal.edu.lb"
+    },
+    {
+      "name": "جامعة المعارف",
+      "abbreviation": "MU",
+      "founded_year": 2015,
+      "website": "mu.edu.lb"
+    },
+    {
+      "name": "جامعة العزم",
+      "abbreviation": "AU",
+      "founded_year": 2015,
+      "website": "azmuniversity.edu.lb"
+    }
+  ],
+  "meta": {
+    "title": "قائمة الجامعات في لبنان - Free Download",
+    "description": "قائمة بالجامعات المعترف بها في لبنان، تشمل اسم الجامعة والاختصار وسنة التأسيس والموقع الإلكتروني. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة الجامعات في لبنان | ListBase",
+    "seo_description": "Download قائمة الجامعات في لبنان — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
