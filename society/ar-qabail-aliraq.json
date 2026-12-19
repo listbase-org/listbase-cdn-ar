@@ -1,0 +1,1388 @@
+{
+  "id": "ar-qabail-aliraq",
+  "name": "قائمة قبائل العراق",
+  "title": "قائمة قبائل العراق",
+  "description": "أسماء القبائل والعشائر في العراق كما وردت في قائمة قبائل العراق، مع الأسماء البديلة أو الملاحظات الواردة بين قوسين.",
+  "category": "society",
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%82%D8%A8%D8%A7%D8%A6%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%82%D8%A8%D8%A7%D8%A6%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+  "updated": "2026-12",
+  "record_count": 338,
+  "columns": [
+    {
+      "key": "tribe",
+      "label": "Tribe",
+      "type": "string"
+    },
+    {
+      "key": "alternate_name_or_note",
+      "label": "Alternate Name Or Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tribe": "عامر بن صعصعة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عقيل",
+      "alternate_name_or_note": "عگيل في اللهجة العراقية"
+    },
+    {
+      "tribe": "بنو هلال",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عبادة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "ربيعة",
+      "alternate_name_or_note": "الربيعي"
+    },
+    {
+      "tribe": "بني شيبان",
+      "alternate_name_or_note": "الشيباني"
+    },
+    {
+      "tribe": "بنو عجل وحنيفة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "تغلب الحمدانيين (البوحمدان) والغرير",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عنزة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحبلان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصقور",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السلقا",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السبعة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفدعان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "ولد سليمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرولة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرفيع",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الأشاجعة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البدور",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "تغلب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني ركاب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عتاب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عبد القيس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عبودة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "زبيد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجنابيون",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجبور",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العبيد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الدليم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العقيدات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجوابر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العونان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المجانين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجحيش",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السواعد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو شعبان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوسلطان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "اللهيب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو محمد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العزة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو محمد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو بكر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عواد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو طراز",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو غصيبة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حردان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو مسرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو موسى",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عجيل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حامد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو فراج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجيايلة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الملاطشة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حنظل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفريجات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبائِل جَبر أو عَرب جُبور وتشمل:",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة لُهيب المشهورة.",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة جُبور الخَوالِد وهم بني خالِد بن جَبرْ .",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة جغيف أو الجغايفة وهم بني حَمد الجَغاف أو أجرة حَمد.",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة الجُبور الأكراد أو الجُمور",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة جِبارة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة هَيكَلْ",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة عِجلْ",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة جُبور الواو",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة الدُعوم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة شُويخ",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة الجوذر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة جاموس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة مُلحِم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة البو جَمالْ",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة بنو نَجاد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة دَهمَش",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة بنو عَميرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة بنو طُعمة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة بنو خَطاب أو البو خَطاب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة بنو سالم أو البو سالم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة القُضاة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة قُريع أو القريعات أو الكريعات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة البو جابر السواكن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة العويليّين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة العويديين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عنزة منهم:",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العمارات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البدور",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الروله",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السبعة - الفدعان - ولد سليمان - العبادله",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الدليم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المحامدة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عزام",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عمران",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو شجل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو خالد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجريسات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفلاحات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المصالحة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو شهاب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السلمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو رديني",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عساف",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو خليفه",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو مرعي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عيثه",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو ذياب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو هزيم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "النمر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو جابر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفلاحات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو فراج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحلابسة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوعلوان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوفهد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حمزة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عرب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو موسى",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو صميدع",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الكرابلة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الملاحمة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عبيد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفتلة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "طيء",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "شمر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "شمر الجزيرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحلابسة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الشجيرية الشمرية",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المسعود",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الأسلم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "سنجارة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل جشعم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجعفر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "زوبع",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حيدر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني لام",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفضول",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل خرسان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل غزي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصرخة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل سلطان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الكثران",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "النبهان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العساف",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل مغيرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل خياري",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العشاوين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل غدفاء",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الظفير",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل سويط",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "القواسم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السعيدات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "أبا ذراع",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العساكرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المعاليم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل عائذ",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني حسين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المحلف",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "باقي طيء",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني حسن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحواتم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوعامر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عشيرة السواكن الطائية أحفاد الأمير عدي ابن حاتم الطائي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عشائر آل نبهان الطائية",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "هوازن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني خالد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الكلاك",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل غزالي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل شعيب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفارس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المساحلة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البحر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجنام",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل محمد العيسى",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل سيف الدين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل نصار",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل حميد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو جاسم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصفر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العبابسة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "مضر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "كنانة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قريش",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السادة والأشراف",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحسنيين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الكمر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجلالات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الزنيتات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الدراوشة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الدريسات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "النظامات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الكوامات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو ناجي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحياي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بيت بريسم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني صخر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المجاحيل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "القصاب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "اللويزيين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني ليث",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني أسد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني تميم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني سعد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني عمرو",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوحشمة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوخشمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوريشة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حسان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حسن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "هوازن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المنتفق",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "ثلث الأجود",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "ثلث بني سعيد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "ثلث بني مالك",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني سعد بن بكر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرباح",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الزريرات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل جارالله",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المريزات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل طاوة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الشحيلات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل غناوي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل الملة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل سلمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل ثويني",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحسامات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو ياسين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل كليب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البوياس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني كعب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "خفاجة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "مطير",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الدوشان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجشعم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجعافره",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العزايزه",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "زهران",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو مفرج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحليحل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو جامن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو منخي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الكراعنة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المريات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل كشكول",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو زركة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو صالح",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجزامي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو سليمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل منخي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الشويخات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل درويش",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو رزوقي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الأزد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الخزرج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المعامير",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المحامدة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو سليمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرحاحله",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفرج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الشطيطة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو صافي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حيدر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو سياب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البداحات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو شلش",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العبد الله",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البيانين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بن زريق",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "خزاعة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "جيس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني سيالة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بنو دراج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عذار",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو إبراهيم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو كرم الله",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو مساعد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حسون",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو راشد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عباس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "النصاصرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو مغيزل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حاجم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو سويط",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العوامر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قضاعة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "جهينة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البيات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرجبان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرفاعة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الريباوي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصوالحه",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "القوفة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "قبيلة الدواسر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البدارين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصخابرة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل نغيمش",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الحميد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الخليفة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السعد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "اليحي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الدايم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "خولان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "حرب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "جمعان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حجر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "المحاميد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حمزه",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الخنيفس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرحمة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البورفه",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو سليمان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصفران",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو صكر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الطولات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني حجيم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الأعاجيب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجوارين",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الظوالم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الصفران",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الأعبس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الجوابر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الزياد",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الفرطوس",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "آل توبة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البركات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البقارة",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو عرب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو حسن",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو فاضل",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو صالح",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السحاب",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الخنجر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو فرج",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "العبد الكريم",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الرفيع",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "البو بدران",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عشائر الشويلات",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "عشيرة الجدعان",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "الشحماني",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "السراي",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "ألبو ناصر",
+      "alternate_name_or_note": ""
+    },
+    {
+      "tribe": "بني حسن",
+      "alternate_name_or_note": ""
+    }
+  ],
+  "meta": {
+    "title": "قائمة قبائل العراق - Free Download",
+    "description": "أسماء القبائل والعشائر في العراق كما وردت في قائمة قبائل العراق، مع الأسماء البديلة أو الملاحظات الواردة بين قوسين. Contains 338 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة قبائل العراق | ListBase",
+    "seo_description": "Download قائمة قبائل العراق — 338 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 338 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%82%D8%A8%D8%A7%D8%A6%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82"
+    ]
+  }
+}
