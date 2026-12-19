@@ -1,0 +1,196 @@
+{
+  "id": "ar-almunazamat-alarabiya",
+  "name": "قائمة المنظمات العربية",
+  "title": "قائمة المنظمات العربية",
+  "description": "المنظمات والاتحادات العربية الإقليمية مصنفة حسب المجال: ثقافية، اقتصادية، تعليمية، سياسية، علمية، رياضية ومجالس الوزراء العرب.",
+  "category": "society",
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "organization",
+      "label": "Organization",
+      "type": "string"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "organization": "اتحاد إذاعات الدول العربية",
+      "category": "منظمات ثقافية",
+      "description": ""
+    },
+    {
+      "organization": "الاتحاد العربي للشطرنج",
+      "category": "منظمات ثقافية",
+      "description": ""
+    },
+    {
+      "organization": "الاتحاد العربي لمعاهد الشباب",
+      "category": "منظمات ثقافية",
+      "description": ""
+    },
+    {
+      "organization": "الاتحاد العام للغرف العربية",
+      "category": "منظمات ثقافية",
+      "description": ""
+    },
+    {
+      "organization": "المنظمة العربية للتنمية الصناعية والتعدين",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "صندوق النقد العربي",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "الهيئة العربية للتصنيع",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "الاتحاد العربي للإسمنت ومواد البناء",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "المنظمة العربية للتنمية الزراعية",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "المنظمة العربية للطيران المدني",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "مجلس الوحدة الاقتصادية العربية",
+      "category": "منظمات اقتصادية",
+      "description": "معاهدة صاغتها عدة دول عربية لإنشاء سوق عربية مشتركة. وقعت هذه المعاهدة عام 1997."
+    },
+    {
+      "organization": "مجلس التعاون لدول الخليج العربية",
+      "category": "منظمات اقتصادية",
+      "description": "منظمة عربية تهتم بالتعاون الاقتصادي وتضم جميع دول الخليج العربي باستثناء العراق. العراق واليمن عضوان محتملا الانضمام للمنظمة مستقبلاً."
+    },
+    {
+      "organization": "أوابك",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "المنظمة العربية للسياحة",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "المنظمة العربية للتنمية الإدارية",
+      "category": "منظمات اقتصادية",
+      "description": ""
+    },
+    {
+      "organization": "الجامعة العربية المفتوحة",
+      "category": "منظمات تعليمية",
+      "description": ""
+    },
+    {
+      "organization": "اتحاد الجامعات العربية",
+      "category": "منظمات تعليمية",
+      "description": ""
+    },
+    {
+      "organization": "رابطة الجامعات العربية والأوروبية",
+      "category": "منظمات تعليمية",
+      "description": ""
+    },
+    {
+      "organization": "جامعة الدول العربية",
+      "category": "منظمات سياسية",
+      "description": "منظمة تضم 22 عضواً ومراقبين اثنين، وتركز بشكل أساسي على القضايا السياسية وليس القضايا الاقتصادية والاجتماعية."
+    },
+    {
+      "organization": "البرلمان العربي",
+      "category": "منظمات سياسية",
+      "description": ""
+    },
+    {
+      "organization": "اتحاد المغرب العربي",
+      "category": "منظمات سياسية",
+      "description": "منظمة عربية صغيرة تضم كل من موريتانيا والمغرب والجزائر وتونس وليبيا. تأثرت المنظمة كثيراً بالصراع المستمر في الصحراء الغربية ."
+    },
+    {
+      "organization": "المنتدى العربي للبيئة والتنمية (AFED)",
+      "category": "منظمات علمية",
+      "description": ""
+    },
+    {
+      "organization": "الاتحاد العربي لعلم الفلك وعلوم الفضاء",
+      "category": "منظمات علمية",
+      "description": ""
+    },
+    {
+      "organization": "دورة الألعاب العربية",
+      "category": "منظمات رياضية",
+      "description": ""
+    },
+    {
+      "organization": "الاتحاد العربي لكرة القدم (UAFA)",
+      "category": "منظمات رياضية",
+      "description": ""
+    },
+    {
+      "organization": "وزراء الداخلية العرب",
+      "category": "مجالس الوزراء العرب",
+      "description": ""
+    },
+    {
+      "organization": "وزراء الشؤون الاجتماعية العرب",
+      "category": "مجالس الوزراء العرب",
+      "description": ""
+    },
+    {
+      "organization": "وزراء الشباب والرياضة العرب",
+      "category": "مجالس الوزراء العرب",
+      "description": ""
+    },
+    {
+      "organization": "وزراء البيئة العرب",
+      "category": "مجالس الوزراء العرب",
+      "description": ""
+    },
+    {
+      "organization": "وزراء الصحة",
+      "category": "مجالس الوزراء العرب",
+      "description": ""
+    },
+    {
+      "organization": "منظمة المدن العربية",
+      "category": "منظمات أخرى",
+      "description": ""
+    }
+  ],
+  "meta": {
+    "title": "قائمة المنظمات العربية - Free Download",
+    "description": "المنظمات والاتحادات العربية الإقليمية مصنفة حسب المجال: ثقافية، اقتصادية، تعليمية، سياسية، علمية، رياضية ومجالس الوزراء العرب. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة المنظمات العربية | ListBase",
+    "seo_description": "Download قائمة المنظمات العربية — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9"
+    ]
+  }
+}

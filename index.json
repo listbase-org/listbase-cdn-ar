@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-19T02:13:13.459Z",
-  "total_datasets": 621,
-  "total_records": 160500,
+  "generated": "2026-12-19T02:13:25.605Z",
+  "total_datasets": 622,
+  "total_records": 160531,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -14264,6 +14264,30 @@
         "xlsx": {
           "name": "ar-alihsaat-alhayawiya-almaghrib_AR.xlsx",
           "size": 9014
+        }
+      }
+    },
+    {
+      "id": "ar-almunazamat-alarabiya",
+      "name": "قائمة المنظمات العربية",
+      "category": "society",
+      "record_count": 31,
+      "columns": [
+        "organization",
+        "category",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 7868,
+      "files": {
+        "csv": {
+          "name": "ar-almunazamat-alarabiya_AR.csv",
+          "size": 3492
+        },
+        "xlsx": {
+          "name": "ar-almunazamat-alarabiya_AR.xlsx",
+          "size": 8036
         }
       }
     },
