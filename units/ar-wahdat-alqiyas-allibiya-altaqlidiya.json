@@ -1,0 +1,208 @@
+{
+  "id": "ar-wahdat-alqiyas-allibiya-altaqlidiya",
+  "name": "وحدات القياس التقليدية في ليبيا قبل النظام المتري",
+  "title": "وحدات القياس التقليدية في ليبيا قبل النظام المتري",
+  "description": "وحدات قياس الطول والكتلة والمساحة والسعة التي استُخدمت في ليبيا قبل اعتماد النظام المتري عام 1927، مع ما يعادلها.",
+  "category": "units",
+  "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "measure_type",
+      "label": "Measure Type",
+      "type": "string"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "type": "string"
+    },
+    {
+      "key": "equivalent",
+      "label": "Equivalent",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "measure_type": "طول",
+      "unit": "بيك",
+      "equivalent": "0.68 متر",
+      "notes": ""
+    },
+    {
+      "measure_type": "طول",
+      "unit": "هاندز",
+      "equivalent": "1 بيك",
+      "notes": ""
+    },
+    {
+      "measure_type": "طول",
+      "unit": "دراع",
+      "equivalent": "0.46 متر",
+      "notes": ""
+    },
+    {
+      "measure_type": "طول",
+      "unit": "الدرع (طرابلس)",
+      "equivalent": "26.42 بوصة",
+      "notes": "في طرابلس"
+    },
+    {
+      "measure_type": "طول",
+      "unit": "أربي دراع (بيك أصغر)",
+      "equivalent": "19.029 بوصة",
+      "notes": "في طرابلس"
+    },
+    {
+      "measure_type": "كتلة",
+      "unit": "الروتولو",
+      "equivalent": "0.512 من الكيلوغرام",
+      "notes": "النص المصدر: «0.512 أونصة الكيلوغرام»"
+    },
+    {
+      "measure_type": "كتلة",
+      "unit": "أوكا",
+      "equivalent": "2.5 روتولو = 1282 غرام",
+      "notes": ""
+    },
+    {
+      "measure_type": "كتلة",
+      "unit": "ميتيكال",
+      "equivalent": "4.76 غرام",
+      "notes": "في طرابلس كان الميتيكال (73.6 حبة) يُستخدم لقياس الذهب والفضة"
+    },
+    {
+      "measure_type": "كتلة",
+      "unit": "درام",
+      "equivalent": "0,160 أوكا",
+      "notes": ""
+    },
+    {
+      "measure_type": "كتلة",
+      "unit": "ماتارو",
+      "equivalent": "42 أوكا",
+      "notes": ""
+    },
+    {
+      "measure_type": "كتلة",
+      "unit": "قنطار",
+      "equivalent": "100 أوكا",
+      "notes": ""
+    },
+    {
+      "measure_type": "مساحة",
+      "unit": "البيك المربع",
+      "equivalent": "0.4624 متر مربع",
+      "notes": ""
+    },
+    {
+      "measure_type": "مساحة",
+      "unit": "denum",
+      "equivalent": "1600 pik²",
+      "notes": ""
+    },
+    {
+      "measure_type": "مساحة",
+      "unit": "جابية",
+      "equivalent": "1800 بيك²",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (جاف)",
+      "unit": "أوربا",
+      "equivalent": "7.5 لترًا",
+      "notes": "بحسب بعض المصادر 7.692 لترًا"
+    },
+    {
+      "measure_type": "سعة (جاف)",
+      "unit": "مارتا",
+      "equivalent": "2 أوربا",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (جاف)",
+      "unit": "kele",
+      "equivalent": "2 orba",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (جاف)",
+      "unit": "تيمين",
+      "equivalent": "4 أوربا",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (جاف)",
+      "unit": "أويبا",
+      "equivalent": "16 أوربا",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (جاف، بالوزن)",
+      "unit": "أوكا",
+      "equivalent": "1282 غرام",
+      "notes": "محدد بالمعادلة المترية"
+    },
+    {
+      "measure_type": "سعة (جاف، بالوزن)",
+      "unit": "مارتا",
+      "equivalent": "11-14 (أوكا من الماء)",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (جاف، بالوزن)",
+      "unit": "كيلي",
+      "equivalent": "2 مارتا",
+      "notes": "وفي طرابلس، كان 1 كافيزو (20 تيبيري) يساوي 1.152 بوشل"
+    },
+    {
+      "measure_type": "سعة (سائل)",
+      "unit": "باريل",
+      "equivalent": "64.8 لترًا",
+      "notes": "بحسب المصادر 62.4975 لترًا"
+    },
+    {
+      "measure_type": "سعة (سائل)",
+      "unit": "بوزة",
+      "equivalent": "1/24 باريل",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (سائل، بالوزن)",
+      "unit": "أوكا",
+      "equivalent": "1282 غرام",
+      "notes": "محدد بالمعادلة المترية"
+    },
+    {
+      "measure_type": "سعة (سائل، بالوزن)",
+      "unit": "غوراف",
+      "equivalent": "9.75 أوك (من الماء)",
+      "notes": ""
+    },
+    {
+      "measure_type": "سعة (سائل، بالوزن)",
+      "unit": "جيارا",
+      "equivalent": "58.5 أوكا",
+      "notes": "في طرابلس، ماتارو، كان النفط يعادل 9.163 جالون"
+    }
+  ],
+  "meta": {
+    "title": "وحدات القياس التقليدية في ليبيا قبل النظام المتري - Free Download",
+    "description": "وحدات قياس الطول والكتلة والمساحة والسعة التي استُخدمت في ليبيا قبل اعتماد النظام المتري عام 1927، مع ما يعادلها. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "وحدات القياس التقليدية في ليبيا قبل النظام المتري | ListBase",
+    "seo_description": "Download وحدات القياس التقليدية في ليبيا قبل النظام المتري — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9"
+    ]
+  }
+}

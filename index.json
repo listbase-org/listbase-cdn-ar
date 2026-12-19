@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-18T02:18:47.579Z",
-  "total_datasets": 620,
-  "total_records": 160473,
+  "generated": "2026-12-19T02:13:13.459Z",
+  "total_datasets": 621,
+  "total_records": 160500,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -17825,6 +17825,31 @@
         "xlsx": {
           "name": "ar-tashriat-almuwasafat-walqiyas-misr_AR.xlsx",
           "size": 8438
+        }
+      }
+    },
+    {
+      "id": "ar-wahdat-alqiyas-allibiya-altaqlidiya",
+      "name": "وحدات القياس التقليدية في ليبيا قبل النظام المتري",
+      "category": "units",
+      "record_count": 27,
+      "columns": [
+        "measure_type",
+        "unit",
+        "equivalent",
+        "notes"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 6634,
+      "files": {
+        "csv": {
+          "name": "ar-wahdat-alqiyas-allibiya-altaqlidiya_AR.csv",
+          "size": 2039
+        },
+        "xlsx": {
+          "name": "ar-wahdat-alqiyas-allibiya-altaqlidiya_AR.xlsx",
+          "size": 7928
         }
       }
     },
