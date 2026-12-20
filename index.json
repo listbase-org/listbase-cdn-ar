@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-20T02:15:49.844Z",
-  "total_datasets": 624,
-  "total_records": 160930,
+  "generated": "2026-12-20T02:16:01.239Z",
+  "total_datasets": 625,
+  "total_records": 160976,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -17838,6 +17838,30 @@
         "xlsx": {
           "name": "ar-almaqadir-alsharia_AR.xlsx",
           "size": 8495
+        }
+      }
+    },
+    {
+      "id": "ar-maqadir-shariya",
+      "name": "المقادير الشرعية (الأطوال والموازين والمكاييل)",
+      "category": "units",
+      "record_count": 46,
+      "columns": [
+        "measure",
+        "quantity",
+        "value"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%AF%D9%8A%D8%B1_%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 9548,
+      "files": {
+        "csv": {
+          "name": "ar-maqadir-shariya_AR.csv",
+          "size": 4710
+        },
+        "xlsx": {
+          "name": "ar-maqadir-shariya_AR.xlsx",
+          "size": 8348
         }
       }
     },
