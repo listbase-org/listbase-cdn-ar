@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-19T02:13:37.505Z",
-  "total_datasets": 623,
-  "total_records": 160869,
+  "generated": "2026-12-20T02:15:49.844Z",
+  "total_datasets": 624,
+  "total_records": 160930,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -15018,6 +15018,29 @@
         "xlsx": {
           "name": "ar-mahattat-tawlid-altaqa-aliraq_AR.xlsx",
           "size": 8091
+        }
+      }
+    },
+    {
+      "id": "ar-mustalahat-alhasub",
+      "name": "قائمة مصطلحات الحاسوب",
+      "category": "tech",
+      "record_count": 61,
+      "columns": [
+        "term_ar",
+        "definition_ar"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+      "updated": "2026-12",
+      "size": 31917,
+      "files": {
+        "csv": {
+          "name": "ar-mustalahat-alhasub_AR.csv",
+          "size": 26861
+        },
+        "xlsx": {
+          "name": "ar-mustalahat-alhasub_AR.xlsx",
+          "size": 16185
         }
       }
     },
