@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-21T02:22:23.006Z",
-  "total_datasets": 626,
-  "total_records": 161042,
+  "generated": "2026-12-21T02:22:32.151Z",
+  "total_datasets": 627,
+  "total_records": 161093,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -4220,6 +4220,30 @@
         "xlsx": {
           "name": "ar-almakulat-alfilastiniya_AR.xlsx",
           "size": 11542
+        }
+      }
+    },
+    {
+      "id": "ar-atbaq-almatbakh-allubnani",
+      "name": "الأطباق والحلويات في المطبخ اللبناني",
+      "category": "food",
+      "record_count": 51,
+      "columns": [
+        "name",
+        "description",
+        "type"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/مطبخ_لبناني",
+      "updated": "2026-12",
+      "size": 9530,
+      "files": {
+        "csv": {
+          "name": "ar-atbaq-almatbakh-allubnani_AR.csv",
+          "size": 4524
+        },
+        "xlsx": {
+          "name": "ar-atbaq-almatbakh-allubnani_AR.xlsx",
+          "size": 8847
         }
       }
     },
