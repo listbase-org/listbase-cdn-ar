@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-20T02:16:01.239Z",
-  "total_datasets": 625,
-  "total_records": 160976,
+  "generated": "2026-12-21T02:22:23.006Z",
+  "total_datasets": 626,
+  "total_records": 161042,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -10213,6 +10213,29 @@
         "xlsx": {
           "name": "ar-kulliyat-altib-misr_AR.xlsx",
           "size": 8590
+        }
+      }
+    },
+    {
+      "id": "ar-mustashfayat-alamilin-alhukumiyin-misr",
+      "name": "قائمة مستشفيات العاملين الحكوميين في مصر",
+      "category": "health",
+      "record_count": 66,
+      "columns": [
+        "name",
+        "affiliation"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_مستشفيات_العاملين_الحكوميين_(مصر)",
+      "updated": "2026-12",
+      "size": 10408,
+      "files": {
+        "csv": {
+          "name": "ar-mustashfayat-alamilin-alhukumiyin-misr_AR.csv",
+          "size": 5336
+        },
+        "xlsx": {
+          "name": "ar-mustashfayat-alamilin-alhukumiyin-misr_AR.xlsx",
+          "size": 8443
         }
       }
     },
