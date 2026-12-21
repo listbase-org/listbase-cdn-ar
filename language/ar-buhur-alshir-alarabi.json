@@ -1,0 +1,163 @@
+{
+  "id": "ar-buhur-alshir-alarabi",
+  "name": "بحور الشعر العربي وتفعيلاتها",
+  "title": "بحور الشعر العربي وتفعيلاتها",
+  "description": "بحور الشعر العربي الستة عشر وفق علم العروض: اسم البحر، وأصل تفاعيله، ومرات تكرار الأصل، ومفتاح البحر.",
+  "category": "language",
+  "source": "https://ar.wikipedia.org/wiki/عروض",
+  "source_url": "https://ar.wikipedia.org/wiki/عروض",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "number"
+    },
+    {
+      "key": "meter",
+      "label": "Meter",
+      "type": "string"
+    },
+    {
+      "key": "feet_pattern",
+      "label": "Feet Pattern",
+      "type": "string"
+    },
+    {
+      "key": "repetitions",
+      "label": "Repetitions",
+      "type": "number"
+    },
+    {
+      "key": "mnemonic_key",
+      "label": "Mnemonic Key",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "meter": "الطويل",
+      "feet_pattern": "فعولن مفاعيلن",
+      "repetitions": 4,
+      "mnemonic_key": "طويلٌ له دون البحور فضائلٌ فعولن مفاعيلن فعولن مفاعلن"
+    },
+    {
+      "order": 2,
+      "meter": "المديد",
+      "feet_pattern": "فاعلاتن فاعلن",
+      "repetitions": 4,
+      "mnemonic_key": "لمديد الشعر عندي صفاتُ فاعلاتن فاعلن فاعلاتن"
+    },
+    {
+      "order": 3,
+      "meter": "البسيط",
+      "feet_pattern": "مستفعلن فاعلن",
+      "repetitions": 4,
+      "mnemonic_key": "إن البسيط لديه يبسط الأملُ مستفعلن فعلن مستفعلن فعلن"
+    },
+    {
+      "order": 4,
+      "meter": "الوافر",
+      "feet_pattern": "مفاعلتن مفاعلتن فعولن",
+      "repetitions": 2,
+      "mnemonic_key": "بحور الشعر وافرها جميل مفاعلتن مفاعلتن فعولن"
+    },
+    {
+      "order": 5,
+      "meter": "الكامل",
+      "feet_pattern": "متفاعلن",
+      "repetitions": 6,
+      "mnemonic_key": "كمل الجمال من البحور الكامل متفاعلن متفاعلن متفاعلن"
+    },
+    {
+      "order": 6,
+      "meter": "الهزج",
+      "feet_pattern": "مفاعيلن",
+      "repetitions": 6,
+      "mnemonic_key": "على الأهزاج تسهيل مفاعيلن مفاعيلن"
+    },
+    {
+      "order": 7,
+      "meter": "الرجز",
+      "feet_pattern": "مستفعلن",
+      "repetitions": 6,
+      "mnemonic_key": "في أبحر الأرجاز بحرٌ يسهل مستفعلن مستفعلن مستفعلن"
+    },
+    {
+      "order": 8,
+      "meter": "الرمل",
+      "feet_pattern": "فاعلاتن",
+      "repetitions": 6,
+      "mnemonic_key": "رمل الأبحر ترويه الثقات فاعلاتن فاعلاتن فاعلاتن"
+    },
+    {
+      "order": 9,
+      "meter": "السريع",
+      "feet_pattern": "مستفعلن مستفعلن مفعولات",
+      "repetitions": 2,
+      "mnemonic_key": "بحرٌ سريع ماله ساحل مستفعلن مستفعلن فاعلن"
+    },
+    {
+      "order": 10,
+      "meter": "المنسرح",
+      "feet_pattern": "مستفعلن مفعولات مستفعلن",
+      "repetitions": 2,
+      "mnemonic_key": "منسرح فيه يضرب المثل مستفعلن مفعولات مفتعلن"
+    },
+    {
+      "order": 11,
+      "meter": "الخفيف",
+      "feet_pattern": "فاعلاتن مستفعلن فاعلاتن",
+      "repetitions": 2,
+      "mnemonic_key": "يا خفيفاً خفّت به الحركات فاعلاتن مستفعلن فاعلاتن"
+    },
+    {
+      "order": 12,
+      "meter": "المضارع",
+      "feet_pattern": "مفاعيلن فاعلاتن مفاعيلن",
+      "repetitions": 2,
+      "mnemonic_key": "تعدّ المضارعات مفاعيلُ فاعلاتن"
+    },
+    {
+      "order": 13,
+      "meter": "المقتضب",
+      "feet_pattern": "مفعولات مستفعلن",
+      "repetitions": 2,
+      "mnemonic_key": "اقتضب كما سألوا مفعلات مفتعلن"
+    },
+    {
+      "order": 14,
+      "meter": "المجتث",
+      "feet_pattern": "مستفعلن فاعلاتن",
+      "repetitions": 2,
+      "mnemonic_key": "أن جثت الحركات مستفعلن فاعلاتن"
+    },
+    {
+      "order": 15,
+      "meter": "المتقارب",
+      "feet_pattern": "فعولن",
+      "repetitions": 8,
+      "mnemonic_key": "عن المتقارب قال الخليل فعولن فعولن فعولن فعول"
+    },
+    {
+      "order": 16,
+      "meter": "المحدث (ويسمى الخبب أو المتدارك)",
+      "feet_pattern": "فاعلن",
+      "repetitions": 8,
+      "mnemonic_key": "حركات المحدث تنتقل فعلن فعلن فعلن فعل"
+    }
+  ],
+  "meta": {
+    "title": "بحور الشعر العربي وتفعيلاتها - Free Download",
+    "description": "بحور الشعر العربي الستة عشر وفق علم العروض: اسم البحر، وأصل تفاعيله، ومرات تكرار الأصل، ومفتاح البحر. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "بحور الشعر العربي وتفعيلاتها | ListBase",
+    "seo_description": "Download بحور الشعر العربي وتفعيلاتها — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/عروض"
+    ]
+  }
+}

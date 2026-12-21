@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-21T02:22:32.151Z",
-  "total_datasets": 627,
-  "total_records": 161093,
+  "generated": "2026-12-21T02:22:40.867Z",
+  "total_datasets": 628,
+  "total_records": 161109,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -10849,6 +10849,32 @@
         "xlsx": {
           "name": "ar-asma-alnujum-alarabiya_AR.xlsx",
           "size": 12932
+        }
+      }
+    },
+    {
+      "id": "ar-buhur-alshir-alarabi",
+      "name": "بحور الشعر العربي وتفعيلاتها",
+      "category": "language",
+      "record_count": 16,
+      "columns": [
+        "order",
+        "meter",
+        "feet_pattern",
+        "repetitions",
+        "mnemonic_key"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/عروض",
+      "updated": "2026-12",
+      "size": 5778,
+      "files": {
+        "csv": {
+          "name": "ar-buhur-alshir-alarabi_AR.csv",
+          "size": 2267
+        },
+        "xlsx": {
+          "name": "ar-buhur-alshir-alarabi_AR.xlsx",
+          "size": 7782
         }
       }
     },
