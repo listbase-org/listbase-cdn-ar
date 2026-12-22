@@ -1,0 +1,360 @@
+{
+  "id": "ar-malaib-kurat-alqadam-misr",
+  "name": "ملاعب كرة القدم في مصر",
+  "title": "ملاعب كرة القدم في مصر",
+  "description": "قائمة ملاعب كرة القدم في مصر مع السعة الجماهيرية والموقع والمحافظة والفريق وسنة الافتتاح.",
+  "category": "sports",
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%B9%D8%A8_%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%B9%D8%A8_%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "stadium",
+      "label": "Stadium",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "team",
+      "label": "Team",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "stadium": "ستاد العاصمه الجديدة",
+      "capacity": 96000,
+      "location": "العاصمة الإدارية الجديدة",
+      "governorate": "محافظة القاهرة",
+      "team": "منتخب مصر",
+      "opened": "2024"
+    },
+    {
+      "stadium": "ملعب برج العرب",
+      "capacity": 86000,
+      "location": "برج العرب",
+      "governorate": "محافظة الإسكندرية",
+      "team": "منتخب مصر والنادي المصري",
+      "opened": "2007"
+    },
+    {
+      "stadium": "ستاد القاهرة الدولي",
+      "capacity": 75000,
+      "location": "مدينة نصر",
+      "governorate": "محافظة القاهرة",
+      "team": "منتخب مصر ، الأهلي والزمالك",
+      "opened": "23 يوليو 1960"
+    },
+    {
+      "stadium": "ملعب دمنهور",
+      "capacity": 60000,
+      "location": "دمنهور",
+      "governorate": "محافظة البحيرة",
+      "team": "نادي ألعاب دمنهور",
+      "opened": ""
+    },
+    {
+      "stadium": "ستاد الجيش (السويس)",
+      "capacity": 45000,
+      "location": "",
+      "governorate": "محافظة السويس",
+      "team": "نادي بتروجيت",
+      "opened": "2009"
+    },
+    {
+      "stadium": "ملعب قناة السويس",
+      "capacity": 45000,
+      "location": "",
+      "governorate": "محافظة الإسماعيلية",
+      "team": "نادي القناة",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب المقاولون العرب",
+      "capacity": 35000,
+      "location": "مدينة نصر",
+      "governorate": "محافظة القاهرة",
+      "team": "نادي المقاولون العرب ونادي مصر",
+      "opened": "1979"
+    },
+    {
+      "stadium": "ملعب الإسماعيلية",
+      "capacity": 35000,
+      "location": "",
+      "governorate": "محافظة الإسماعيلية",
+      "team": "النادي الإسماعيلي",
+      "opened": "1934"
+    },
+    {
+      "stadium": "ستاد طنطا",
+      "capacity": 35000,
+      "location": "طنطا",
+      "governorate": "محافظة الغربية",
+      "team": "نادي طنطا",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب 30 يونيو",
+      "capacity": 30000,
+      "location": "التجمع الخامس",
+      "governorate": "محافظة القاهرة",
+      "team": "نادي بيراميدز ، نادي وادي دجلة",
+      "opened": "2009"
+    },
+    {
+      "stadium": "ستاد السلام",
+      "capacity": 30000,
+      "location": "مدينة السلام",
+      "governorate": "محافظة القاهرة",
+      "team": "نادي الإنتاج الحربي",
+      "opened": "2009"
+    },
+    {
+      "stadium": "ملعب بني عبيد",
+      "capacity": 30000,
+      "location": "بني عبيد",
+      "governorate": "محافظة الدقهلية",
+      "team": "نادي بني عبيد",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب مختار التتش",
+      "capacity": 30000,
+      "location": "الجزيرة",
+      "governorate": "محافظة القاهرة",
+      "team": "",
+      "opened": "1917"
+    },
+    {
+      "stadium": "ملعب المحلة",
+      "capacity": 29000,
+      "location": "المحلة الكبرى",
+      "governorate": "محافظة الغربية",
+      "team": "نادي بلدية المحلة ، نادي غزل المحلة ونادي الصيد",
+      "opened": "1947"
+    },
+    {
+      "stadium": "ملعب الكلية الحربية",
+      "capacity": 28500,
+      "location": "مصر الجديدة",
+      "governorate": "محافظة القاهرة",
+      "team": "-",
+      "opened": "1989"
+    },
+    {
+      "stadium": "ملعب السويس",
+      "capacity": 27000,
+      "location": "",
+      "governorate": "محافظة السويس",
+      "team": "نادي أسمنت السويس ونادي بتروجيت",
+      "opened": "1990"
+    },
+    {
+      "stadium": "ملعب السكة الحديد",
+      "capacity": 25000,
+      "location": "مدينة نصر",
+      "governorate": "محافظة القاهرة",
+      "team": "نادي السكة الحديد",
+      "opened": ""
+    },
+    {
+      "stadium": "ستاد حرس الحدود",
+      "capacity": 22000,
+      "location": "المكس",
+      "governorate": "محافظة الإسكندرية",
+      "team": "نادي حرس الحدود ونادي الرجاء",
+      "opened": ""
+    },
+    {
+      "stadium": "ستاد أسوان",
+      "capacity": 20000,
+      "location": "",
+      "governorate": "محافظة أسوان",
+      "team": "نادي أسوان",
+      "opened": "2014"
+    },
+    {
+      "stadium": "ستاد الفيوم",
+      "capacity": 20000,
+      "location": "",
+      "governorate": "محافظة الفيوم",
+      "team": "نادي مصر للمقاصة",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب سوهاج الرياضي",
+      "capacity": 20000,
+      "location": "مدينة ناصر",
+      "governorate": "محافظة سوهاج",
+      "team": "نادي سوهاج",
+      "opened": "1930"
+    },
+    {
+      "stadium": "ستاد جهاز الرياضة العسكري",
+      "capacity": 29000,
+      "location": "حي الوايلي",
+      "governorate": "محافظة القاهرة",
+      "team": "طلائع الجيش",
+      "opened": ""
+    },
+    {
+      "stadium": "ستاد هيئة قناة السويس",
+      "capacity": 21000,
+      "location": "",
+      "governorate": "محافظة الإسماعيلية",
+      "team": "",
+      "opened": "2022"
+    },
+    {
+      "stadium": "ملعب الزقازيق",
+      "capacity": 20000,
+      "location": "الزقازيق",
+      "governorate": "محافظة الشرقية",
+      "team": "نادي الشرقية",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب حلمي زامورا",
+      "capacity": 20000,
+      "location": "العجوزة",
+      "governorate": "محافظة الجيزة",
+      "team": "",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب المنصورة",
+      "capacity": 18000,
+      "location": "المنصورة",
+      "governorate": "محافظة الدقهلية",
+      "team": "نادي المنصورة",
+      "opened": "1962"
+    },
+    {
+      "stadium": "ملعب بورسعيد",
+      "capacity": 17000,
+      "location": "",
+      "governorate": "محافظة بورسعيد",
+      "team": "النادي المصري",
+      "opened": "1955"
+    },
+    {
+      "stadium": "ملعب بتروسبورت",
+      "capacity": 16000,
+      "location": "القاهرة الجديدة",
+      "governorate": "محافظة القاهرة",
+      "team": "نادي إنبي",
+      "opened": "2006"
+    },
+    {
+      "stadium": "ملعب الألومنيوم",
+      "capacity": 16000,
+      "location": "نجع حمادي",
+      "governorate": "محافظة قنا",
+      "team": "نادي الألومنيوم",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب جامعة أسيوط",
+      "capacity": 16000,
+      "location": "",
+      "governorate": "محافظة أسيوط",
+      "team": "نادي بترول أسيوط",
+      "opened": ""
+    },
+    {
+      "stadium": "ستاد الشمس",
+      "capacity": 15000,
+      "location": "مصر الجديدة",
+      "governorate": "محافظة القاهرة",
+      "team": "نادي الشمس",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب ميت عقبة",
+      "capacity": 15000,
+      "location": "العجوزة",
+      "governorate": "محافظة الجيزة",
+      "team": "نادي الترسانة",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب الإسكندرية",
+      "capacity": 13660,
+      "location": "",
+      "governorate": "محافظة الإسكندرية",
+      "team": "الاتحاد وسموحة",
+      "opened": "1929"
+    },
+    {
+      "stadium": "ملعب الجونة",
+      "capacity": 12000,
+      "location": "الجونة",
+      "governorate": "محافظة البحر الأحمر",
+      "team": "نادي الجونة",
+      "opened": "2009"
+    },
+    {
+      "stadium": "ستاد الشرطة",
+      "capacity": 12000,
+      "location": "حي الوايلي",
+      "governorate": "محافظة القاهرة",
+      "team": "اتحاد الشرطة والداخلية",
+      "opened": ""
+    },
+    {
+      "stadium": "ملعب بني سويف",
+      "capacity": 10000,
+      "location": "",
+      "governorate": "محافظة بني سويف",
+      "team": "نادي تليفونات بني سويف",
+      "opened": ""
+    },
+    {
+      "stadium": "ستاد دسوق الرياضي",
+      "capacity": 10000,
+      "location": "دسوق",
+      "governorate": "محافظة كفر الشيخ",
+      "team": "نادي دسوق",
+      "opened": "1 يناير 1976"
+    },
+    {
+      "stadium": "ستاد بنها",
+      "capacity": 10000,
+      "location": "بنها",
+      "governorate": "محافظة القليوبية",
+      "team": "نادي بنها",
+      "opened": ""
+    }
+  ],
+  "meta": {
+    "title": "ملاعب كرة القدم في مصر - Free Download",
+    "description": "قائمة ملاعب كرة القدم في مصر مع السعة الجماهيرية والموقع والمحافظة والفريق وسنة الافتتاح. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ملاعب كرة القدم في مصر | ListBase",
+    "seo_description": "Download ملاعب كرة القدم في مصر — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%B9%D8%A8_%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1"
+    ]
+  }
+}

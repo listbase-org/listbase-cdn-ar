@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-21T02:22:40.867Z",
-  "total_datasets": 628,
-  "total_records": 161109,
+  "generated": "2026-12-22T02:11:05.166Z",
+  "total_datasets": 629,
+  "total_records": 161147,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -14814,6 +14814,33 @@
         "xlsx": {
           "name": "ar-malaib-kurat-alqadam-almaghrib_AR.xlsx",
           "size": 7891
+        }
+      }
+    },
+    {
+      "id": "ar-malaib-kurat-alqadam-misr",
+      "name": "ملاعب كرة القدم في مصر",
+      "category": "sports",
+      "record_count": 38,
+      "columns": [
+        "stadium",
+        "capacity",
+        "location",
+        "governorate",
+        "team",
+        "opened"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%B9%D8%A8_%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1",
+      "updated": "2026-12",
+      "size": 11335,
+      "files": {
+        "csv": {
+          "name": "ar-malaib-kurat-alqadam-misr_AR.csv",
+          "size": 4714
+        },
+        "xlsx": {
+          "name": "ar-malaib-kurat-alqadam-misr_AR.xlsx",
+          "size": 8953
         }
       }
     },
