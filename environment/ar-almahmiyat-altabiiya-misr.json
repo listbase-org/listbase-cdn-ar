@@ -1,0 +1,275 @@
+{
+  "id": "ar-almahmiyat-altabiiya-misr",
+  "name": "قائمة المحميات الطبيعية في مصر",
+  "title": "قائمة المحميات الطبيعية في مصر",
+  "description": "المحميات الطبيعية في مصر مع الموقع والمساحة وتاريخ الإعلان والإحداثيات.",
+  "category": "environment",
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "reserve",
+      "label": "Reserve",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "declared",
+      "label": "Declared",
+      "type": "number"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "reserve": "محمية رأس محمد",
+      "location": "شرم الشيخ ، محافظة جنوب سيناء",
+      "area": "850 كم²",
+      "declared": "1983",
+      "coordinates": "27.18778°N 34.37056°E"
+    },
+    {
+      "reserve": "محمية جزر تيران وصنافير",
+      "location": "شرم الشيخ ، محافظة جنوب سيناء",
+      "area": "",
+      "declared": "",
+      "coordinates": "22.18778°N 36.37056°E"
+    },
+    {
+      "reserve": "محمية الزرانيق وسبخة البردويل",
+      "location": "محافظة شمال سيناء",
+      "area": "230 كم²",
+      "declared": "1985",
+      "coordinates": "31.10000°N 33.44194°E"
+    },
+    {
+      "reserve": "محمية الأحراش",
+      "location": "مدينة رفح ، محافظة شمال سيناء",
+      "area": "8 كم²",
+      "declared": "1985",
+      "coordinates": "31.29194°N 34.22028°E"
+    },
+    {
+      "reserve": "محمية جبل علبة",
+      "location": "حلايب ، محافظة البحر الأحمر",
+      "area": "35600 كم²",
+      "declared": "1986",
+      "coordinates": "22.18778°N 36.37056°E"
+    },
+    {
+      "reserve": "محمية العميد الطبيعية",
+      "location": "محافظة مطروح",
+      "area": "700 كم²",
+      "declared": "1986",
+      "coordinates": "30.81806°N 29.16222°E"
+    },
+    {
+      "reserve": "محمية سالوجا وغزال",
+      "location": "محافظة أسوان",
+      "area": "0.5 كم²",
+      "declared": "1986",
+      "coordinates": "24.09361°N 32.88694°E"
+    },
+    {
+      "reserve": "محمية أشتوم الجميل وجزيرة تنيس",
+      "location": "محافظة بورسعيد",
+      "area": "180 كم²",
+      "declared": "1998",
+      "coordinates": "31.25972°N 32.15944°E"
+    },
+    {
+      "reserve": "محمية سانت كاترين",
+      "location": "سانت كاترين ، محافظة جنوب سيناء",
+      "area": "4250 كم²",
+      "declared": "1988",
+      "coordinates": "28.55556°N 33.97611°E"
+    },
+    {
+      "reserve": "محمية وادي العلاقي",
+      "location": "محافظة أسوان",
+      "area": "30000 كم²",
+      "declared": "1989",
+      "coordinates": "20.33333°N 32.66667°E"
+    },
+    {
+      "reserve": "محمية الغابة المتحجرة",
+      "location": "المعادي ، محافظة القاهرة",
+      "area": "7 كم²",
+      "declared": "1989",
+      "coordinates": "29.98028°N 31.45750°E"
+    },
+    {
+      "reserve": "محمية وادي الأسيوطي",
+      "location": "محافظة أسيوط",
+      "area": "35 كم²",
+      "declared": "1989",
+      "coordinates": "27.21222°N 31.33917°E"
+    },
+    {
+      "reserve": "محمية وادي الريان (الشلالات، عيون الريان، جبل الريان، وادي الحيتان)",
+      "location": "محافظة الفيوم",
+      "area": "1759 كم²",
+      "declared": "1989",
+      "coordinates": "29.14778°N 30.39250°E"
+    },
+    {
+      "reserve": "محمية قارون",
+      "location": "محافظة الفيوم",
+      "area": "1385 كم²",
+      "declared": "1989",
+      "coordinates": "29.45361°N 30.58083°E"
+    },
+    {
+      "reserve": "محمية قبة الحسنة",
+      "location": "الجيزة",
+      "area": "1 كم²",
+      "declared": "1989",
+      "coordinates": "30.02722°N 31.06222°E"
+    },
+    {
+      "reserve": "محمية كهف وادي سنور",
+      "location": "محافظة بني سويف",
+      "area": "12 كم²",
+      "declared": "1992",
+      "coordinates": "28.62306°N 31.28639°E"
+    },
+    {
+      "reserve": "محمية نبق",
+      "location": "ما بين شرم الشيخ ودهب ، محافظة جنوب سيناء",
+      "area": "600 كم²",
+      "declared": "1992",
+      "coordinates": "28.27806°N 34.38000°E"
+    },
+    {
+      "reserve": "محمية أبو جالوم",
+      "location": "دهب ، محافظة جنوب سيناء",
+      "area": "500 كم²",
+      "declared": "1992",
+      "coordinates": "28.87361°N 34.45861°E"
+    },
+    {
+      "reserve": "محمية طابا",
+      "location": "طابا ، محافظة جنوب سيناء",
+      "area": "3595 كم²",
+      "declared": "1998",
+      "coordinates": "22.18778°N 36.37056°E"
+    },
+    {
+      "reserve": "محمية البرلس",
+      "location": "محافظة كفر الشيخ",
+      "area": "460 كم²",
+      "declared": "1998",
+      "coordinates": "31.483°N 30.867°E"
+    },
+    {
+      "reserve": "محميات جزر نهر النيل",
+      "location": "كل المحافظات المطلة على نهر النيل، وادي النيل",
+      "area": "160 كم²",
+      "declared": "1998",
+      "coordinates": "29.98417°N 31.22639°E"
+    },
+    {
+      "reserve": "محمية وادي دجلة",
+      "location": "المعادي ، محافظة القاهرة",
+      "area": "60 كم²",
+      "declared": "1999",
+      "coordinates": "29.93333°N 31.40000°E"
+    },
+    {
+      "reserve": "محمية سيوة",
+      "location": "سيوة ، محافظة مطروح",
+      "area": "7800 كم²",
+      "declared": "2002",
+      "coordinates": "29.18333°N 25.55000°E"
+    },
+    {
+      "reserve": "محمية الصحراء البيضاء",
+      "location": "الواحات البحرية ، محافظة الوادي الجديد",
+      "area": "3010 كم²",
+      "declared": "2002",
+      "coordinates": "27.05833°N 27.97000°E"
+    },
+    {
+      "reserve": "محمية وادي الجمال - حماطة",
+      "location": "مرسى علم ، محافظة البحر الأحمر",
+      "area": "7450 كم²",
+      "declared": "2003",
+      "coordinates": "22.18778°N 36.37056°E"
+    },
+    {
+      "reserve": "محمية الجزر الشمالية للبحر الأحمر",
+      "location": "البحر الأحمر",
+      "area": "1991 كم²",
+      "declared": "2007",
+      "coordinates": ""
+    },
+    {
+      "reserve": "محمية الجلف الكبير",
+      "location": "محافظة الوادي الجديد",
+      "area": "48523 كم²",
+      "declared": "2007",
+      "coordinates": "23.44139°N 25.83972°E"
+    },
+    {
+      "reserve": "محمية الدبابية",
+      "location": "إسنا ، محافظة الأقصر",
+      "area": "1 كم²",
+      "declared": "2007",
+      "coordinates": "25.504944°N 32.5281778°E"
+    },
+    {
+      "reserve": "محمية السلوم",
+      "location": "محافظة مطروح",
+      "area": "383 كم²",
+      "declared": "2010",
+      "coordinates": "22.18778°N 36.37056°E"
+    },
+    {
+      "reserve": "محمية الواحات البحرية (الصحراء السوداء، الدست والمغرفة، جبل الإنجليز)",
+      "location": "الواحات البحرية ، محافظة الوادي الجديد",
+      "area": "109 كم²",
+      "declared": "2010",
+      "coordinates": ""
+    },
+    {
+      "reserve": "محمية نيزك جبل كامل",
+      "location": "محافظة الوادي الجديد",
+      "area": "كم²",
+      "declared": "2012",
+      "coordinates": "22.18778°N 36.37056°E"
+    },
+    {
+      "reserve": "جبل الكريستال",
+      "location": "محافظة الوادي الجديد",
+      "area": "كم²",
+      "declared": "2012",
+      "coordinates": "22.18778°N 36.37056°E"
+    }
+  ],
+  "meta": {
+    "title": "قائمة المحميات الطبيعية في مصر - Free Download",
+    "description": "المحميات الطبيعية في مصر مع الموقع والمساحة وتاريخ الإعلان والإحداثيات. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة المحميات الطبيعية في مصر | ListBase",
+    "seo_description": "Download قائمة المحميات الطبيعية في مصر — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9_%D9%81%D9%8A_%D9%85%D8%B5%D8%B1"
+    ]
+  }
+}
