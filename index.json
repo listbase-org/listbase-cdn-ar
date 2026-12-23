@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-23T02:23:55.034Z",
-  "total_datasets": 632,
-  "total_records": 161216,
+  "generated": "2026-12-23T02:24:04.585Z",
+  "total_datasets": 633,
+  "total_records": 161255,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -14230,6 +14230,32 @@
         "xlsx": {
           "name": "ar-nabatat-mintaqat-alriyadh_AR.xlsx",
           "size": 19488
+        }
+      }
+    },
+    {
+      "id": "ar-nabatat-mustawtina-tunis",
+      "name": "قائمة النباتات المستوطنة في تونس",
+      "category": "science",
+      "record_count": 39,
+      "columns": [
+        "النبتة",
+        "التصنيف",
+        "المكتشف",
+        "السنة",
+        "أماكن التواجد"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15902,
+      "files": {
+        "csv": {
+          "name": "ar-nabatat-mustawtina-tunis_AR.csv",
+          "size": 8656
+        },
+        "xlsx": {
+          "name": "ar-nabatat-mustawtina-tunis_AR.xlsx",
+          "size": 10115
         }
       }
     },
