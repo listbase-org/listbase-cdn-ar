@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-23T02:24:04.585Z",
-  "total_datasets": 633,
-  "total_records": 161255,
+  "generated": "2026-12-23T02:24:14.141Z",
+  "total_datasets": 634,
+  "total_records": 161292,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -11688,6 +11688,30 @@
         "xlsx": {
           "name": "ar-albumat-amr-diab_AR.xlsx",
           "size": 8089
+        }
+      }
+    },
+    {
+      "id": "ar-maahid-musiqiya-maghrib",
+      "name": "معاهد الموسيقى في المغرب",
+      "category": "music",
+      "record_count": 37,
+      "columns": [
+        "المعهد",
+        "المدينة",
+        "الصنف"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8553,
+      "files": {
+        "csv": {
+          "name": "ar-maahid-musiqiya-maghrib_AR.csv",
+          "size": 4215
+        },
+        "xlsx": {
+          "name": "ar-maahid-musiqiya-maghrib_AR.xlsx",
+          "size": 7830
         }
       }
     },
