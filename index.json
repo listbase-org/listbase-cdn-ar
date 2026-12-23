@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-23T02:23:45.351Z",
-  "total_datasets": 631,
-  "total_records": 161193,
+  "generated": "2026-12-23T02:23:55.034Z",
+  "total_datasets": 632,
+  "total_records": 161216,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -11129,6 +11129,33 @@
         "xlsx": {
           "name": "ar-ittifaqiyat-aljazair-taslim-almujrimin_AR.xlsx",
           "size": 7539
+        }
+      }
+    },
+    {
+      "id": "ar-muassasat-dusturiya-maghrib",
+      "name": "قائمة المؤسسات الدستورية المغربية",
+      "category": "law",
+      "record_count": 23,
+      "columns": [
+        "الرقم",
+        "التسمية",
+        "الفصل من الدستور",
+        "تاريخ الإحداث",
+        "الظهير الشريف القاضي بالإحداث",
+        "ملاحظات"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10449,
+      "files": {
+        "csv": {
+          "name": "ar-muassasat-dusturiya-maghrib_AR.csv",
+          "size": 3401
+        },
+        "xlsx": {
+          "name": "ar-muassasat-dusturiya-maghrib_AR.xlsx",
+          "size": 8598
         }
       }
     },
