@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-22T02:11:09.384Z",
-  "total_datasets": 630,
-  "total_records": 161179,
+  "generated": "2026-12-23T02:23:45.351Z",
+  "total_datasets": 631,
+  "total_records": 161193,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1530,6 +1530,32 @@
         "xlsx": {
           "name": "ar-almusalsalat-altarikhiya-alarabiya_AR.xlsx",
           "size": 17202
+        }
+      }
+    },
+    {
+      "id": "ar-mahrajanat-alurdun",
+      "name": "قائمة المهرجانات في الأردن",
+      "category": "entertainment",
+      "record_count": 14,
+      "columns": [
+        "الاسم",
+        "التأسيس",
+        "الفترة",
+        "الموقع",
+        "الوصف"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5351,
+      "files": {
+        "csv": {
+          "name": "ar-mahrajanat-alurdun_AR.csv",
+          "size": 1999
+        },
+        "xlsx": {
+          "name": "ar-mahrajanat-alurdun_AR.xlsx",
+          "size": 7712
         }
       }
     },
