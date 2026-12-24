@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-24T02:28:52.864Z",
-  "total_datasets": 635,
-  "total_records": 161309,
+  "generated": "2026-12-24T02:29:03.968Z",
+  "total_datasets": 636,
+  "total_records": 161422,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -550,6 +550,31 @@
         "xlsx": {
           "name": "ar-matahif_AR.xlsx",
           "size": 27191
+        }
+      }
+    },
+    {
+      "id": "ar-matahif-misr",
+      "name": "قائمة متاحف مصر",
+      "category": "culture",
+      "record_count": 113,
+      "columns": [
+        "mintaqa",
+        "ism_almathaf",
+        "nabdha",
+        "almawqie"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_متاحف_مصر",
+      "updated": "2026-12",
+      "size": 40751,
+      "files": {
+        "csv": {
+          "name": "ar-matahif-misr_AR.csv",
+          "size": 29092
+        },
+        "xlsx": {
+          "name": "ar-matahif-misr_AR.xlsx",
+          "size": 16063
         }
       }
     },
