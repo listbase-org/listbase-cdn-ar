@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-24T02:29:03.968Z",
-  "total_datasets": 636,
-  "total_records": 161422,
+  "generated": "2026-12-24T02:29:13.482Z",
+  "total_datasets": 637,
+  "total_records": 161442,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -15272,6 +15272,35 @@
         "xlsx": {
           "name": "ar-mahattat-tawlid-altaqa-aliraq_AR.xlsx",
           "size": 8091
+        }
+      }
+    },
+    {
+      "id": "ar-mahattat-tawlid-altaqa-almaghrib",
+      "name": "محطات توليد الطاقة في المغرب",
+      "category": "tech",
+      "record_count": 20,
+      "columns": [
+        "ism_almahata",
+        "almadina",
+        "alnaw",
+        "alsia_megawatt",
+        "sanat_alintiha",
+        "almalik",
+        "mulahazat",
+        "adad_turbinat_alriyah"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_المغرب",
+      "updated": "2026-12",
+      "size": 8160,
+      "files": {
+        "csv": {
+          "name": "ar-mahattat-tawlid-altaqa-almaghrib_AR.csv",
+          "size": 2043
+        },
+        "xlsx": {
+          "name": "ar-mahattat-tawlid-altaqa-almaghrib_AR.xlsx",
+          "size": 8110
         }
       }
     },

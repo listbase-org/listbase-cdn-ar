@@ -1,0 +1,266 @@
+{
+  "id": "ar-mahattat-tawlid-altaqa-almaghrib",
+  "name": "محطات توليد الطاقة في المغرب",
+  "title": "محطات توليد الطاقة في المغرب",
+  "description": "محطات توليد الطاقة في المغرب: الكهرمائية والحرارية والشمسية والريحية، مع المدينة والنوع والسعة بالميغاواط وسنة الانتهاء والمالك.",
+  "category": "tech",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_المغرب",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_المغرب",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "ism_almahata",
+      "label": "Ism Almahata",
+      "type": "string"
+    },
+    {
+      "key": "almadina",
+      "label": "Almadina",
+      "type": "string"
+    },
+    {
+      "key": "alnaw",
+      "label": "Alnaw",
+      "type": "string"
+    },
+    {
+      "key": "alsia_megawatt",
+      "label": "Alsia Megawatt",
+      "type": "number"
+    },
+    {
+      "key": "sanat_alintiha",
+      "label": "Sanat Alintiha",
+      "type": "number"
+    },
+    {
+      "key": "almalik",
+      "label": "Almalik",
+      "type": "string"
+    },
+    {
+      "key": "mulahazat",
+      "label": "Mulahazat",
+      "type": "string"
+    },
+    {
+      "key": "adad_turbinat_alriyah",
+      "label": "Adad Turbinat Alriyah",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ism_almahata": "محطة أفورار للطاقة الكهرمائية",
+      "almadina": "أفورار",
+      "alnaw": "سد مائي",
+      "alsia_megawatt": "465",
+      "sanat_alintiha": "2004",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد المسيرة",
+      "almadina": "سطات",
+      "alnaw": "سد مائي",
+      "alsia_megawatt": "128",
+      "sanat_alintiha": "1979",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد الوحدة",
+      "almadina": "إقليم تاونات",
+      "alnaw": "سد مائي",
+      "alsia_megawatt": "240",
+      "sanat_alintiha": "1997",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد بين الويدان",
+      "almadina": "بني ملال",
+      "alnaw": "سد مائي",
+      "alsia_megawatt": "135",
+      "sanat_alintiha": "1953",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد علال الفاسي",
+      "almadina": "",
+      "alnaw": "سد مائي",
+      "alsia_megawatt": "240",
+      "sanat_alintiha": "1994",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة شركة برج للطاقة الكهرومائية",
+      "almadina": "خنيفرة",
+      "alnaw": "على مجري نهر",
+      "alsia_megawatt": "22",
+      "sanat_alintiha": "",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد الحسن الأول",
+      "almadina": "دمنات",
+      "alnaw": "",
+      "alsia_megawatt": "67.2",
+      "sanat_alintiha": "1991",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد الإدريسي",
+      "almadina": "",
+      "alnaw": "",
+      "alsia_megawatt": "40",
+      "sanat_alintiha": "1978",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "الكانسيرا",
+      "almadina": "مكناس",
+      "alnaw": "",
+      "alsia_megawatt": "8.3",
+      "sanat_alintiha": "1946",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "سد محمد الخامس",
+      "almadina": "زايو",
+      "alnaw": "",
+      "alsia_megawatt": "23",
+      "sanat_alintiha": "1967",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة تنافنيت للطاقة الكهرومائية",
+      "almadina": "خنيفرة",
+      "alnaw": "على مجري نهر",
+      "alsia_megawatt": "18",
+      "sanat_alintiha": "",
+      "almalik": "",
+      "mulahazat": "",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة الجرف الأصفر",
+      "almadina": "الجرف الأصفر",
+      "alnaw": "فحم",
+      "alsia_megawatt": "1356",
+      "sanat_alintiha": "1997",
+      "almalik": "ONE*",
+      "mulahazat": "تعمل",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة Tahaddart",
+      "almadina": "طنجة",
+      "alnaw": "غاز طبيعي",
+      "alsia_megawatt": "384",
+      "sanat_alintiha": "2005",
+      "almalik": "Endesa/ONE*",
+      "mulahazat": "تعمل",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة الوحدة",
+      "almadina": "الوحدة",
+      "alnaw": "غاز طبيعي",
+      "alsia_megawatt": "800",
+      "sanat_alintiha": "2010",
+      "almalik": "Endesa/ONE*",
+      "mulahazat": "تعمل",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة المحمدية",
+      "almadina": "المحمدية",
+      "alnaw": "زيت الوقود وفحم",
+      "alsia_megawatt": "600",
+      "sanat_alintiha": "2007",
+      "almalik": "ONE*",
+      "mulahazat": "تعمل",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة عين بني مطهر المتكاملة للطاقة الحرارية الشمسيةالدورة المركبة",
+      "almadina": "عين بني مطهر",
+      "alnaw": "طاقة شمسية وغاز طبيعي",
+      "alsia_megawatt": "470",
+      "sanat_alintiha": "2011",
+      "almalik": "ONE*",
+      "mulahazat": "تعمل",
+      "adad_turbinat_alriyah": ""
+    },
+    {
+      "ism_almahata": "محطة أخفنير",
+      "almadina": "أخفنير",
+      "alnaw": "طاقة الرياح",
+      "adad_turbinat_alriyah": "",
+      "alsia_megawatt": "200",
+      "sanat_alintiha": "2013",
+      "almalik": "Nareva",
+      "mulahazat": "تعمل"
+    },
+    {
+      "ism_almahata": "محطة كيب سيم",
+      "almadina": "الصويرة",
+      "alnaw": "طاقة الرياح",
+      "adad_turbinat_alriyah": "",
+      "alsia_megawatt": "60",
+      "sanat_alintiha": "2006",
+      "almalik": "ONE*",
+      "mulahazat": "تعمل"
+    },
+    {
+      "ism_almahata": "محطة طنجة",
+      "almadina": "طنجة",
+      "alnaw": "طاقة الرياح",
+      "adad_turbinat_alriyah": "",
+      "alsia_megawatt": "240",
+      "sanat_alintiha": "2007",
+      "almalik": "ONE*",
+      "mulahazat": "تعمل"
+    },
+    {
+      "ism_almahata": "محطة طرفاية",
+      "almadina": "طرفاية",
+      "alnaw": "طاقة الرياح",
+      "adad_turbinat_alriyah": "131",
+      "alsia_megawatt": "301",
+      "sanat_alintiha": "2014",
+      "almalik": "Nareva",
+      "mulahazat": "تعمل"
+    }
+  ],
+  "meta": {
+    "title": "محطات توليد الطاقة في المغرب - Free Download",
+    "description": "محطات توليد الطاقة في المغرب: الكهرمائية والحرارية والشمسية والريحية، مع المدينة والنوع والسعة بالميغاواط وسنة الانتهاء والمالك. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "محطات توليد الطاقة في المغرب | ListBase",
+    "seo_description": "Download محطات توليد الطاقة في المغرب — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_بمحطات_توليد_الطاقة_في_المغرب"
+    ]
+  }
+}
