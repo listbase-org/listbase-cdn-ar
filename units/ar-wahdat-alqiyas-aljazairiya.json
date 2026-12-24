@@ -1,0 +1,126 @@
+{
+  "id": "ar-wahdat-alqiyas-aljazairiya",
+  "name": "وحدات القياس الجزائرية التقليدية قبل عام 1843",
+  "title": "وحدات القياس الجزائرية التقليدية قبل عام 1843",
+  "description": "وحدات قياس الطول والكتلة والسعة التي كانت مستخدمة في الجزائر قبل اعتماد النظام المتري عام 1843، مع معادلاتها.",
+  "category": "units",
+  "source": "https://ar.wikipedia.org/wiki/وحدات_القياس_الجزائرية",
+  "source_url": "https://ar.wikipedia.org/wiki/وحدات_القياس_الجزائرية",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "naw_alqiyas",
+      "label": "Naw Alqiyas",
+      "type": "string"
+    },
+    {
+      "key": "alwahda",
+      "label": "Alwahda",
+      "type": "string"
+    },
+    {
+      "key": "almuadil",
+      "label": "Almuadil",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "naw_alqiyas": "طول",
+      "alwahda": "البِك (dzera à torky)",
+      "almuadil": "0.64 متر أو 0.623 متر"
+    },
+    {
+      "naw_alqiyas": "طول",
+      "alwahda": "البِك الآخر (dzera à rabry)",
+      "almuadil": "0.48 متر أو 0.467 متر"
+    },
+    {
+      "naw_alqiyas": "طول",
+      "alwahda": "termin",
+      "almuadil": "1/8 pic"
+    },
+    {
+      "naw_alqiyas": "طول",
+      "alwahda": "rebia",
+      "almuadil": "1/4 pic"
+    },
+    {
+      "naw_alqiyas": "طول",
+      "alwahda": "nus",
+      "almuadil": "1/2 pic"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "ukkia (أوكيا)",
+      "almuadil": "0.03413 كيلوغرام"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "الميتيكال (ميتسكوات)",
+      "almuadil": "حوالي 0.0047 كيلوغرام"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "rottolo à thary",
+      "almuadil": "16 ukkia"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "rottolo à khadhary",
+      "almuadil": "18 ukkia"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "rottolo à kebyr",
+      "almuadil": "24 ukkia"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "قنطار",
+      "almuadil": "100 رطل"
+    },
+    {
+      "naw_alqiyas": "كتلة",
+      "alwahda": "الجيرال",
+      "almuadil": "207 ملغ"
+    },
+    {
+      "naw_alqiyas": "سعة (جاف)",
+      "alwahda": "كافيسو (أو كاليس)",
+      "almuadil": "317.47 لترًا"
+    },
+    {
+      "naw_alqiyas": "سعة (جاف)",
+      "alwahda": "saah (or ssah)",
+      "almuadil": "58 L"
+    },
+    {
+      "naw_alqiyas": "سعة (جاف)",
+      "alwahda": "tarri (or tarie)",
+      "almuadil": "1/12 caffiso"
+    },
+    {
+      "naw_alqiyas": "سعة (سائل)",
+      "alwahda": "khoull (أو khoul أو kolleh)",
+      "almuadil": "1 هيكتولتر = 6 khoull؛ أو 16 لترًا"
+    },
+    {
+      "naw_alqiyas": "سعة (سائل)",
+      "alwahda": "الميتالي (زيت)",
+      "almuadil": "17.90 لترًا"
+    }
+  ],
+  "meta": {
+    "title": "وحدات القياس الجزائرية التقليدية قبل عام 1843 - Free Download",
+    "description": "وحدات قياس الطول والكتلة والسعة التي كانت مستخدمة في الجزائر قبل اعتماد النظام المتري عام 1843، مع معادلاتها. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "وحدات القياس الجزائرية التقليدية قبل عام 1843 | ListBase",
+    "seo_description": "Download وحدات القياس الجزائرية التقليدية قبل عام 1843 — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/وحدات_القياس_الجزائرية"
+    ]
+  }
+}
