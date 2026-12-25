@@ -1,0 +1,136 @@
+{
+  "id": "ar-asnaf-alzaytun-alsuri",
+  "name": "أصناف الزيتون في سورية حسب المنطقة",
+  "title": "أصناف الزيتون في سورية حسب المنطقة",
+  "description": "أشهر أصناف الزيتون في سورية موزعة على مناطق إدلب وحلب وحمص وريف دمشق والساحل ودرعا والسويداء.",
+  "category": "agriculture",
+  "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%86%D8%A7%D9%81_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D8%A7%D9%84%D9%85%D8%B2%D8%B1%D9%88%D8%B9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%86%D8%A7%D9%81_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D8%A7%D9%84%D9%85%D8%B2%D8%B1%D9%88%D8%B9",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "variety",
+      "label": "Variety",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "country": "سورية",
+      "region": "إدلب",
+      "variety": "صوراني"
+    },
+    {
+      "country": "سورية",
+      "region": "إدلب",
+      "variety": "مصعبي"
+    },
+    {
+      "country": "سورية",
+      "region": "حلب",
+      "variety": "زيتي (أو كردي)"
+    },
+    {
+      "country": "سورية",
+      "region": "حلب",
+      "variety": "قيسي"
+    },
+    {
+      "country": "سورية",
+      "region": "حلب",
+      "variety": "صوراني"
+    },
+    {
+      "country": "سورية",
+      "region": "حمص",
+      "variety": "جلط تدمري"
+    },
+    {
+      "country": "سورية",
+      "region": "حمص",
+      "variety": "خضيري"
+    },
+    {
+      "country": "سورية",
+      "region": "حمص",
+      "variety": "محزم أبو سطل"
+    },
+    {
+      "country": "سورية",
+      "region": "حمص",
+      "variety": "تفاحي"
+    },
+    {
+      "country": "سورية",
+      "region": "حمص",
+      "variety": "عبادي أبو غبرة"
+    },
+    {
+      "country": "سورية",
+      "region": "حمص",
+      "variety": "صوراني"
+    },
+    {
+      "country": "سورية",
+      "region": "ريف دمشق",
+      "variety": "جلط"
+    },
+    {
+      "country": "سورية",
+      "region": "ريف دمشق",
+      "variety": "مهاطي"
+    },
+    {
+      "country": "سورية",
+      "region": "ريف دمشق",
+      "variety": "مصعبي"
+    },
+    {
+      "country": "سورية",
+      "region": "الساحل السوري (اللاذقية وطرطوس)",
+      "variety": "خضيري"
+    },
+    {
+      "country": "سورية",
+      "region": "الساحل السوري (اللاذقية وطرطوس)",
+      "variety": "دعيبلي"
+    },
+    {
+      "country": "سورية",
+      "region": "درعا والسويداء",
+      "variety": "جلط"
+    },
+    {
+      "country": "سورية",
+      "region": "درعا والسويداء",
+      "variety": "محزم أبو سطل"
+    },
+    {
+      "country": "سورية",
+      "region": "درعا والسويداء",
+      "variety": "صوراني"
+    }
+  ],
+  "meta": {
+    "title": "أصناف الزيتون في سورية حسب المنطقة - Free Download",
+    "description": "أشهر أصناف الزيتون في سورية موزعة على مناطق إدلب وحلب وحمص وريف دمشق والساحل ودرعا والسويداء. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "أصناف الزيتون في سورية حسب المنطقة | ListBase",
+    "seo_description": "Download أصناف الزيتون في سورية حسب المنطقة — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%86%D8%A7%D9%81_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D8%A7%D9%84%D9%85%D8%B2%D8%B1%D9%88%D8%B9"
+    ]
+  }
+}

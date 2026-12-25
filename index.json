@@ -1,12 +1,12 @@
 {
   "lang": "ar",
-  "generated": "2026-12-25T02:44:43.347Z",
-  "total_datasets": 638,
-  "total_records": 161452,
+  "generated": "2026-12-25T02:44:52.269Z",
+  "total_datasets": 639,
+  "total_records": 161471,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -194,6 +194,30 @@
         "xlsx": {
           "name": "ar-asnaf-altumur_AR.xlsx",
           "size": 9192
+        }
+      }
+    },
+    {
+      "id": "ar-asnaf-alzaytun-alsuri",
+      "name": "أصناف الزيتون في سورية حسب المنطقة",
+      "category": "agriculture",
+      "record_count": 19,
+      "columns": [
+        "country",
+        "region",
+        "variety"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%86%D8%A7%D9%81_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D8%A7%D9%84%D9%85%D8%B2%D8%B1%D9%88%D8%B9",
+      "updated": "2026-12",
+      "size": 4158,
+      "files": {
+        "csv": {
+          "name": "ar-asnaf-alzaytun-alsuri_AR.csv",
+          "size": 953
+        },
+        "xlsx": {
+          "name": "ar-asnaf-alzaytun-alsuri_AR.xlsx",
+          "size": 7164
         }
       }
     },
