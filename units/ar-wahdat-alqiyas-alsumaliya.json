@@ -1,0 +1,91 @@
+{
+  "id": "ar-wahdat-alqiyas-alsumaliya",
+  "name": "وحدات القياس الصومالية التقليدية قبل النظام المتري",
+  "title": "وحدات القياس الصومالية التقليدية قبل النظام المتري",
+  "description": "وحدات القياس التقليدية المستخدمة في الصومال للطول والكتلة والمساحة والسعة، مع مقاديرها كما وردت في المصدر.",
+  "category": "units",
+  "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "quantity",
+      "label": "Quantity",
+      "type": "string"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "type": "string"
+    },
+    {
+      "key": "equivalent",
+      "label": "Equivalent",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "quantity": "طول",
+      "unit": "الجزء العلوي",
+      "equivalent": "3.92 مترًا"
+    },
+    {
+      "quantity": "طول",
+      "unit": "المكعب",
+      "equivalent": "1/7 الجزء العلوي"
+    },
+    {
+      "quantity": "كتلة",
+      "unit": "الرطل",
+      "equivalent": "0.448 كجم"
+    },
+    {
+      "quantity": "كتلة",
+      "unit": "أوكيا (أونصة)",
+      "equivalent": "روتولو"
+    },
+    {
+      "quantity": "كتلة",
+      "unit": "فراسلا",
+      "equivalent": "36 روتولو"
+    },
+    {
+      "quantity": "كتلة",
+      "unit": "جيسلا",
+      "equivalent": "360 روتولو"
+    },
+    {
+      "quantity": "منطقة",
+      "unit": "الدارت",
+      "equivalent": "8000 متر مربع"
+    },
+    {
+      "quantity": "سعة جافة",
+      "unit": "شيلا",
+      "equivalent": "1.359 لترًا"
+    },
+    {
+      "quantity": "سعة جافة",
+      "unit": "جيسلا",
+      "equivalent": "120 شيلا"
+    },
+    {
+      "quantity": "سعة سائلة",
+      "unit": "الكابا",
+      "equivalent": "0.453 لترًا"
+    }
+  ],
+  "meta": {
+    "title": "وحدات القياس الصومالية التقليدية قبل النظام المتري - Free Download",
+    "description": "وحدات القياس التقليدية المستخدمة في الصومال للطول والكتلة والمساحة والسعة، مع مقاديرها كما وردت في المصدر. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "وحدات القياس الصومالية التقليدية قبل النظام المتري | ListBase",
+    "seo_description": "Download وحدات القياس الصومالية التقليدية قبل النظام المتري — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D8%A9"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-24T02:29:13.482Z",
-  "total_datasets": 637,
-  "total_records": 161442,
+  "generated": "2026-12-25T02:44:43.347Z",
+  "total_datasets": 638,
+  "total_records": 161452,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 11
+      "dataset_count": 12
     }
   ],
   "datasets": [
@@ -18299,6 +18299,30 @@
         "xlsx": {
           "name": "ar-wahdat-alqiyas-almisriya-alqarn-19_AR.xlsx",
           "size": 7571
+        }
+      }
+    },
+    {
+      "id": "ar-wahdat-alqiyas-alsumaliya",
+      "name": "وحدات القياس الصومالية التقليدية قبل النظام المتري",
+      "category": "units",
+      "record_count": 10,
+      "columns": [
+        "quantity",
+        "unit",
+        "equivalent"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 3382,
+      "files": {
+        "csv": {
+          "name": "ar-wahdat-alqiyas-alsumaliya_AR.csv",
+          "size": 517
+        },
+        "xlsx": {
+          "name": "ar-wahdat-alqiyas-alsumaliya_AR.xlsx",
+          "size": 7078
         }
       }
     },
