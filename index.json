@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-25T02:44:52.269Z",
-  "total_datasets": 639,
-  "total_records": 161471,
+  "generated": "2026-12-25T02:45:02.539Z",
+  "total_datasets": 640,
+  "total_records": 161656,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -4125,6 +4125,29 @@
         "xlsx": {
           "name": "ar-yaman-sanaa-bunuk_AR.xlsx",
           "size": 8135
+        }
+      }
+    },
+    {
+      "id": "ar-akalat-libiya",
+      "name": "الأكلات الليبية",
+      "category": "food",
+      "record_count": 185,
+      "columns": [
+        "letter",
+        "dish"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A3%D9%83%D9%84%D8%A7%D8%AA_%D9%84%D9%8A%D8%A8%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 17517,
+      "files": {
+        "csv": {
+          "name": "ar-akalat-libiya_AR.csv",
+          "size": 7838
+        },
+        "xlsx": {
+          "name": "ar-akalat-libiya_AR.xlsx",
+          "size": 10170
         }
       }
     },
