@@ -1,0 +1,160 @@
+{
+  "id": "ar-anwa-almusiqa-allibiya",
+  "name": "أنواع الموسيقى الليبية",
+  "title": "أنواع الموسيقى الليبية",
+  "description": "أنواع وألوان الموسيقى والغناء في ليبيا مرتبة حسب حروف الهجاء، كما وردت في قائمة ويكيبيديا العربية.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "genre",
+      "label": "Genre",
+      "type": "string"
+    },
+    {
+      "key": "letter_section",
+      "label": "Letter Section",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "genre": "الياس",
+      "letter_section": "حرف أ"
+    },
+    {
+      "genre": "ابتهال ( دينية )",
+      "letter_section": "حرف أ"
+    },
+    {
+      "genre": "بيت الطق",
+      "letter_section": "حرف ب"
+    },
+    {
+      "genre": "برهان ( البرهنة لصوفية )",
+      "letter_section": "حرف ب"
+    },
+    {
+      "genre": "تدريجة ( خاصة للعريس )",
+      "letter_section": "حرف ت"
+    },
+    {
+      "genre": "جر سواحلي",
+      "letter_section": "حرف ج"
+    },
+    {
+      "genre": "حجاوي",
+      "letter_section": "حرف ح"
+    },
+    {
+      "genre": "ريفي",
+      "letter_section": "حرف ر"
+    },
+    {
+      "genre": "زمزامات",
+      "letter_section": "حرف ز"
+    },
+    {
+      "genre": "شتاوى",
+      "letter_section": "حرف ش"
+    },
+    {
+      "genre": "صوب خليل",
+      "letter_section": "حرف ص"
+    },
+    {
+      "genre": "ضمة قشة",
+      "letter_section": "حرف ض"
+    },
+    {
+      "genre": "طبيلة",
+      "letter_section": "حرف ط"
+    },
+    {
+      "genre": "عقل",
+      "letter_section": "حرف ع"
+    },
+    {
+      "genre": "غيطة",
+      "letter_section": "حرف غ"
+    },
+    {
+      "genre": "غلاء",
+      "letter_section": "حرف غ"
+    },
+    {
+      "genre": "غناوي العلم",
+      "letter_section": "حرف غ"
+    },
+    {
+      "genre": "غناوي رحى",
+      "letter_section": "حرف غ"
+    },
+    {
+      "genre": "فراق",
+      "letter_section": "حرف ف"
+    },
+    {
+      "genre": "قذارة",
+      "letter_section": "حرف ق"
+    },
+    {
+      "genre": "كشك",
+      "letter_section": "حرف ك"
+    },
+    {
+      "genre": "مجرودة",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "مرهون",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "مالوف",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "موال الليبي",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "مرزقاوي ( المرسكاوي )",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "مدايح ( صوفية )",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "مناجات ( صوفية )",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "مهاجاة",
+      "letter_section": "حرف م"
+    },
+    {
+      "genre": "نجوع",
+      "letter_section": "حرف ن"
+    },
+    {
+      "genre": "وصاية ( صوفية )",
+      "letter_section": "حرف و"
+    }
+  ],
+  "meta": {
+    "title": "أنواع الموسيقى الليبية - Free Download",
+    "description": "أنواع وألوان الموسيقى والغناء في ليبيا مرتبة حسب حروف الهجاء، كما وردت في قائمة ويكيبيديا العربية. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "أنواع الموسيقى الليبية | ListBase",
+    "seo_description": "Download أنواع الموسيقى الليبية — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

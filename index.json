@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-26T02:45:58.825Z",
-  "total_datasets": 642,
-  "total_records": 161727,
+  "generated": "2026-12-26T02:46:09.259Z",
+  "total_datasets": 643,
+  "total_records": 161758,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -11787,6 +11787,29 @@
         "xlsx": {
           "name": "ar-albumat-amr-diab_AR.xlsx",
           "size": 8089
+        }
+      }
+    },
+    {
+      "id": "ar-anwa-almusiqa-allibiya",
+      "name": "أنواع الموسيقى الليبية",
+      "category": "music",
+      "record_count": 31,
+      "columns": [
+        "genre",
+        "letter_section"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4016,
+      "files": {
+        "csv": {
+          "name": "ar-anwa-almusiqa-allibiya_AR.csv",
+          "size": 992
+        },
+        "xlsx": {
+          "name": "ar-anwa-almusiqa-allibiya_AR.xlsx",
+          "size": 7466
         }
       }
     },
