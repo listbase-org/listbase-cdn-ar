@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-26T02:45:48.004Z",
-  "total_datasets": 641,
-  "total_records": 161671,
+  "generated": "2026-12-26T02:45:58.825Z",
+  "total_datasets": 642,
+  "total_records": 161727,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -11177,6 +11177,33 @@
         "xlsx": {
           "name": "ar-muqaranat-allahajat-alarabiya_AR.xlsx",
           "size": 8954
+        }
+      }
+    },
+    {
+      "id": "ar-silsilat-almaajim-almuwahhada",
+      "name": "إصدارات سلسلة المعاجم الموحدة",
+      "category": "language",
+      "record_count": 56,
+      "columns": [
+        "number",
+        "title",
+        "publication_year",
+        "pages",
+        "terms",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 32582,
+      "files": {
+        "csv": {
+          "name": "ar-silsilat-almaajim-almuwahhada_AR.csv",
+          "size": 23945
+        },
+        "xlsx": {
+          "name": "ar-silsilat-almaajim-almuwahhada_AR.xlsx",
+          "size": 13335
         }
       }
     },
