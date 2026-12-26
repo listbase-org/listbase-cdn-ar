@@ -1,0 +1,76 @@
+{
+  "id": "ar-falakiyyun-arab",
+  "name": "فلكيون عرب",
+  "title": "فلكيون عرب",
+  "description": "أسماء الفلكيين العرب كما وردت في تصنيف ويكيبيديا العربية «فلكيون عرب»، ومنهم ابن الهيثم ومسلمة المجريطي.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "أبو الحسن الرماني"
+    },
+    {
+      "name": "أبو النصر التكريتي"
+    },
+    {
+      "name": "ابن الهيثم"
+    },
+    {
+      "name": "ابن حبنطة"
+    },
+    {
+      "name": "الكراديسي"
+    },
+    {
+      "name": "بهاء الدين العاملي"
+    },
+    {
+      "name": "خليل قنصل"
+    },
+    {
+      "name": "عبد الرحيم بدر"
+    },
+    {
+      "name": "عبد السلام بن محمد العلمي"
+    },
+    {
+      "name": "محمد بن حسين بن حسين العطار"
+    },
+    {
+      "name": "محمد بن سليمان الروداني"
+    },
+    {
+      "name": "محمد بن عبد الرحمن العفالقي"
+    },
+    {
+      "name": "محمد بن عبد الرحمن النابلي"
+    },
+    {
+      "name": "محمد بن علي بن سلوم الوهيبي التميمي"
+    },
+    {
+      "name": "مسلمة المجريطي"
+    }
+  ],
+  "meta": {
+    "title": "فلكيون عرب - Free Download",
+    "description": "أسماء الفلكيين العرب كما وردت في تصنيف ويكيبيديا العربية «فلكيون عرب»، ومنهم ابن الهيثم ومسلمة المجريطي. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "فلكيون عرب | ListBase",
+    "seo_description": "Download فلكيون عرب — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
