@@ -1,0 +1,478 @@
+{
+  "id": "ar-alahzab-alsiyasiya-aljazair",
+  "name": "قائمة الأحزاب السياسية في الجزائر",
+  "title": "قائمة الأحزاب السياسية في الجزائر",
+  "description": "الأحزاب السياسية في الجزائر: أحزاب ما قبل 1962، والأحزاب المعتمدة قبل 2012 وبعده، والأحزاب المحظورة، مع الاختصار وتاريخ الترخيص أو التأسيس.",
+  "category": "politics",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الأحزاب_السياسية_في_الجزائر",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الأحزاب_السياسية_في_الجزائر",
+  "updated": "2026-12",
+  "record_count": 72,
+  "columns": [
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "founded_or_licensed",
+      "label": "Founded Or Licensed",
+      "type": "number"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "party": "الحزب الشيوعي الجزائري",
+      "abbreviation": "PCA",
+      "founded_or_licensed": "1920",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "نجم شمال إفريقيا",
+      "abbreviation": "ENA",
+      "founded_or_licensed": "مارس 1926",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "حزب الشعب",
+      "abbreviation": "PPA",
+      "founded_or_licensed": "11 مارس 1937",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "حركة انتصار الحريات الديمقراطية",
+      "abbreviation": "MTLD",
+      "founded_or_licensed": "ديسمبر 1946",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "الحركة الوطنية الجزائرية",
+      "abbreviation": "MNA",
+      "founded_or_licensed": "",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "الاتحاد الديمقراطي للبيان الجزائري",
+      "abbreviation": "UDMA",
+      "founded_or_licensed": "17 أفريل 1946",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "جبهة الجزائر الفرنسية",
+      "abbreviation": "FAF",
+      "founded_or_licensed": "1960",
+      "category": "قبل 1962"
+    },
+    {
+      "party": "جبهة التحرير الوطني",
+      "abbreviation": "FLN",
+      "founded_or_licensed": "23 أكتوبر 1954",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "التجمع الوطني الديمقراطي",
+      "abbreviation": "RND",
+      "founded_or_licensed": "26 فيفري 1997",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "جبهة القوى الاشتراكية",
+      "abbreviation": "FFS",
+      "founded_or_licensed": "29 سبتمبر 1963",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "التجمع من أجل الثقافة والديمقراطية",
+      "abbreviation": "RCD",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حركة النهضة الإسلامية",
+      "abbreviation": "Nahda",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حركة الإصلاح الوطني",
+      "abbreviation": "Islah",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الجبهة الوطنية الجزائرية",
+      "abbreviation": "FNA",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الجبهة الوطنية للأحرار من أجل الوئام",
+      "abbreviation": "FNIC",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حركة مجتمع السلم",
+      "abbreviation": "Hms",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الجبهة الوطنية الديمقراطية",
+      "abbreviation": "FND",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حزب العمال",
+      "abbreviation": "PT",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حزب العمال الاشتراكي",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حزب التجديد الجزائري",
+      "abbreviation": "PRA",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "التجمع الجزائري",
+      "abbreviation": "RA",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الحركة الوطنية من أجل الطبيعة ونمو",
+      "abbreviation": "MNND",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "عهد 54",
+      "abbreviation": "Ahd54",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "التجمع الوطني الجمهوري",
+      "abbreviation": "RPR",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "التحالف الوطني الجمهوري",
+      "abbreviation": "ANR",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الحركة من أجل شبيبة والديمقراطية",
+      "abbreviation": "MJD",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الحزب الوطني للتضامن والتنمية",
+      "abbreviation": "PNSD",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حركة الوفاق الوطني",
+      "abbreviation": "MEN",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حركة الانفتاح",
+      "abbreviation": "ME",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الحركة الوطنية للأمل",
+      "abbreviation": "MNE",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "الحزب الجمهوري التقدمي",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة قبل 2012"
+    },
+    {
+      "party": "حركة البناء الوطني",
+      "abbreviation": "BNA",
+      "founded_or_licensed": "الجمعة 22 مارس 2013",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الحرية والعدالة",
+      "abbreviation": "PLJ",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الجبهة الوطنية للعدالة الاجتماعية",
+      "abbreviation": "FNJS",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة المستقبل",
+      "abbreviation": "FM",
+      "founded_or_licensed": "فيفري 2012",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة الجزائر الجديدة",
+      "abbreviation": "FAN",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة العدالة والتنمية",
+      "abbreviation": "Adala",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الكرامة",
+      "abbreviation": "Karama",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الجبهة الوطنية للحريات",
+      "abbreviation": "FNL",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الحركة الشعبية الجزائرية",
+      "abbreviation": "MPA",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الفجر الجديد",
+      "abbreviation": "PFJ",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "اتحاد القوى الديمقراطية والاجتماعية",
+      "abbreviation": "Ittihad",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة التغيير",
+      "abbreviation": "FC",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حركة المواطنين الأحرار",
+      "abbreviation": "MCL",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الشباب",
+      "abbreviation": "PJ",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الحزب الوطني الجزائري",
+      "abbreviation": "PNA",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الشباب الديمقراطي",
+      "abbreviation": "PJD",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حركة الوطنيين الأحرار",
+      "abbreviation": "MNL",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب جيل جديد",
+      "abbreviation": "Jil",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الحزب الوطني الحر",
+      "abbreviation": "PPL",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب العدل والبيان",
+      "abbreviation": "PEP",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة الحكم الراشد",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب النور الجزائري",
+      "abbreviation": "PED",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الحزب الجزائري الأخضر للتنمية",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الأوفياء للوطن",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الجبهة الديمقراطية الحرة",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة النضال الوطني",
+      "abbreviation": "FMN",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الجبهة الوطنية للأصالة والحريات",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الإتحاد للتجمع الوطني",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "جبهة الشباب الديمقراطي للمواطنة",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الوسيط السياسي",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الوحدة الوطنية والتنمية",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الحظ الأصيل",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "تجمع أمل الجزائر",
+      "abbreviation": "TAJ",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب الاتحاد الوطني من أجل التنمية",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "حزب التجديد والتنمية",
+      "abbreviation": "PRD",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الإتحاد من أجل التغير والرقي",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الجبهة الجزائرية للتنمية والحرية والعدالة",
+      "abbreviation": "FADLE",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الحزب الجزائري للحرية والديمقراطية",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "طلائع الحريات",
+      "abbreviation": "Talaie El-Houriat",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المعتمدة بعد 2012"
+    },
+    {
+      "party": "الجبهة الإسلامية للإنقاذ",
+      "abbreviation": "FIS",
+      "founded_or_licensed": "18 فبراير 1989",
+      "category": "الأحزاب المحظورة"
+    },
+    {
+      "party": "حزب البعث العربي الاشتراكي",
+      "abbreviation": "",
+      "founded_or_licensed": "",
+      "category": "الأحزاب المحظورة"
+    }
+  ],
+  "meta": {
+    "title": "قائمة الأحزاب السياسية في الجزائر - Free Download",
+    "description": "الأحزاب السياسية في الجزائر: أحزاب ما قبل 1962، والأحزاب المعتمدة قبل 2012 وبعده، والأحزاب المحظورة، مع الاختصار وتاريخ الترخيص أو التأسيس. Contains 72 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة الأحزاب السياسية في الجزائر | ListBase",
+    "seo_description": "Download قائمة الأحزاب السياسية في الجزائر — 72 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 72 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الأحزاب_السياسية_في_الجزائر"
+    ]
+  }
+}

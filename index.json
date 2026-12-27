@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-26T02:46:09.259Z",
-  "total_datasets": 643,
-  "total_records": 161758,
+  "generated": "2026-12-27T02:24:45.828Z",
+  "total_datasets": 644,
+  "total_records": 161830,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -11858,6 +11858,31 @@
         "xlsx": {
           "name": "ar-maqamat-asasiya_AR.xlsx",
           "size": 7192
+        }
+      }
+    },
+    {
+      "id": "ar-alahzab-alsiyasiya-aljazair",
+      "name": "قائمة الأحزاب السياسية في الجزائر",
+      "category": "politics",
+      "record_count": 72,
+      "columns": [
+        "party",
+        "abbreviation",
+        "founded_or_licensed",
+        "category"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الأحزاب_السياسية_في_الجزائر",
+      "updated": "2026-12",
+      "size": 16383,
+      "files": {
+        "csv": {
+          "name": "ar-alahzab-alsiyasiya-aljazair_AR.csv",
+          "size": 7128
+        },
+        "xlsx": {
+          "name": "ar-alahzab-alsiyasiya-aljazair_AR.xlsx",
+          "size": 9353
         }
       }
     },
