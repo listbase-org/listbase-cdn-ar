@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-27T02:24:45.828Z",
-  "total_datasets": 644,
-  "total_records": 161830,
+  "generated": "2026-12-27T02:24:55.393Z",
+  "total_datasets": 645,
+  "total_records": 161918,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -10650,6 +10650,31 @@
         "xlsx": {
           "name": "ar-alkhulafa-alumawiyyun_AR.xlsx",
           "size": 9946
+        }
+      }
+    },
+    {
+      "id": "ar-almawaqi-alathariya-alurdun",
+      "name": "قائمة المواقع الأثرية في الأردن حسب المحافظة",
+      "category": "history",
+      "record_count": 88,
+      "columns": [
+        "name",
+        "period",
+        "location",
+        "governorate"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الآثار_والمواقع_الأثرية_في_الأردن",
+      "updated": "2026-12",
+      "size": 19558,
+      "files": {
+        "csv": {
+          "name": "ar-almawaqi-alathariya-alurdun_AR.csv",
+          "size": 10128
+        },
+        "xlsx": {
+          "name": "ar-almawaqi-alathariya-alurdun_AR.xlsx",
+          "size": 9835
         }
       }
     },
