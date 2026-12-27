@@ -1,0 +1,288 @@
+{
+  "id": "ar-matahif-almaghrib",
+  "name": "قائمة متاحف المغرب",
+  "title": "قائمة متاحف المغرب",
+  "description": "متاحف المغرب حسب المدينة، مع تاريخ الإنشاء أو الافتتاح والموضوع وجهة الإشراف والخصوصية.",
+  "category": "culture",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_متاحف_المغرب",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_متاحف_المغرب",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "museum",
+      "label": "Museum",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "subject",
+      "label": "Subject",
+      "type": "string"
+    },
+    {
+      "key": "supervision",
+      "label": "Supervision",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "museum": "متحف لوداية",
+      "city": "الرباط",
+      "established": "1915",
+      "subject": "المتحف الوطني للحلي; والظواهر الثقافية للأعراق والمجتمعات البشرية",
+      "supervision": "المؤسسة الوطنية للمتاحف",
+      "type": ""
+    },
+    {
+      "museum": "متحف التاريخ والحضارات",
+      "city": "الرباط",
+      "established": "1931",
+      "subject": "علم الآثار",
+      "supervision": "وزارة الثقافة المغربية",
+      "type": "عام"
+    },
+    {
+      "museum": "متحف ضريح محمد الخامس",
+      "city": "الرباط",
+      "established": "2005",
+      "subject": "تاريخ المغرب",
+      "supervision": "اللجنة المغربية للتاريخ العسكري",
+      "type": ""
+    },
+    {
+      "museum": "متحف محمد السادس للفن الحديث والمعاصر",
+      "city": "الرباط",
+      "established": "2014",
+      "subject": "الفن الحديث والمعاصر",
+      "supervision": "وزاة الثقافة المغربية",
+      "type": "متحف عام"
+    },
+    {
+      "museum": "متحف بريد المغرب",
+      "city": "الرباط",
+      "established": "1970",
+      "subject": "الطوابع البريدية",
+      "supervision": "بريد المغرب",
+      "type": ""
+    },
+    {
+      "museum": "متحف بنك المغرب",
+      "city": "الرباط",
+      "established": "2002",
+      "subject": "علم العملات",
+      "supervision": "بنك المغرب",
+      "type": ""
+    },
+    {
+      "museum": "متحف عبد الرحمن السلاوي",
+      "city": "الدار البيضاء",
+      "established": "2012",
+      "subject": "لوحات فنية مختلفة",
+      "supervision": "تحت إشراف مؤسسة عبد الرحمن السلاوي",
+      "type": "متحف خاص"
+    },
+    {
+      "museum": "متحف مسجد الحسن الثاني",
+      "city": "الدار البيضاء",
+      "established": "1993",
+      "subject": "تأريخ لكيفية بناء المسجد",
+      "supervision": "مؤسسة مسجد الحسن الثاني",
+      "type": "متحف عام"
+    },
+    {
+      "museum": "المتحف اليهودي المغربي",
+      "city": "الدار البيضاء",
+      "established": "1997",
+      "subject": "وصف الأعراق البشرية",
+      "supervision": "تحت إشراف مؤسسة التراث الثقافي اليهودي المغربي",
+      "type": "متحف خاص"
+    },
+    {
+      "museum": "المتحف الجامعي للنيازك",
+      "city": "أكادير",
+      "established": "12 فبراير 2016",
+      "subject": "كل ما يخص النيازك وعلوم الفضاء والفلك.",
+      "supervision": "تم تكليف إدارة المتحف بمختبر علم البترول والمعادن والنيازك ونادي ابن زهر للفلك، البروفيسور عبد الرحمن إبهي، الجيولوجي المتخصص في النيازك.",
+      "type": "عام"
+    },
+    {
+      "museum": "متحف التراث الأمازيغي بأكادير",
+      "city": "أكادير",
+      "established": "29 فبراير 2000",
+      "subject": "الثقافة الأمازيغية المحلية بمخطوطات وقطع أثرية",
+      "supervision": "وزارة الثقافة المغربية",
+      "type": ""
+    },
+    {
+      "museum": "متحف دار السي سعيد",
+      "city": "مراكش",
+      "established": "1932",
+      "subject": "وصف الأعراق البشرية",
+      "supervision": "وزارة الثقافة",
+      "type": ""
+    },
+    {
+      "museum": "متحف مراكش",
+      "city": "مراكش",
+      "established": "1996",
+      "subject": "وصف الأعراق البشرية والفن الحديث",
+      "supervision": "مؤسسة عمر بنجلون",
+      "type": "متحف خاص"
+    },
+    {
+      "museum": "متحف تيسكيوين",
+      "city": "مراكش",
+      "established": "1996",
+      "subject": "وصف الأعراق البشرية",
+      "supervision": "مؤسسة بيرت فلينت",
+      "type": "متحف خاص"
+    },
+    {
+      "museum": "متحف إيف سان لوران في مراكش",
+      "city": "مراكش",
+      "established": "2017",
+      "subject": "الموضة والفن الحديث",
+      "supervision": "مؤسسة بيير بيرجي إيف سان لوران",
+      "type": "متحف خاص"
+    },
+    {
+      "museum": "متحف سيدي محمد بن عبد الله",
+      "city": "الصويرة",
+      "established": "20 أكتوبر 1980",
+      "subject": "",
+      "supervision": "إشراف وزارة الثقافة",
+      "type": "عام"
+    },
+    {
+      "museum": "دار المخزن (طنجة)",
+      "city": "طنجة",
+      "established": "",
+      "subject": "",
+      "supervision": "",
+      "type": ""
+    },
+    {
+      "museum": "رواق الفن المعاصر (طنجة)",
+      "city": "طنجة",
+      "established": "2007",
+      "subject": "الفن التشكيلي للفنانين المغاربة",
+      "supervision": "وزارة الثقافة المغربية",
+      "type": ""
+    },
+    {
+      "museum": "متحف فيلا ھاريس",
+      "city": "طنجة",
+      "established": "2021",
+      "subject": "الفن التشكيلي الحديث والمعاصر للفنانين المغاربة والأجانب",
+      "supervision": "وزارة الثقافة المغربية ومؤسسة محمد السادس للمتاحف.",
+      "type": "ھو ليس مجرد متحف بل فيلا تاريخية لصحفي بريطاني \"والتر ھاريس\" بنيت نھاية القرن التاسع عشر وأعيد افتتاحھا مؤخرا كمتحف عصري بمواصفات مھنية."
+    },
+    {
+      "museum": "قصر دار الجامعي",
+      "city": "مكناس",
+      "established": "1920",
+      "subject": "",
+      "supervision": "وزارة الثقافة المغربية",
+      "type": ""
+    },
+    {
+      "museum": "المتحف العربي لسيان كيم",
+      "city": "مكناس",
+      "established": "2022",
+      "subject": "تاريخ المغرب",
+      "supervision": "الوزارة الداخلية و وزارة الثقافة المغربية",
+      "type": ""
+    },
+    {
+      "museum": "برج الشمال",
+      "city": "فاس",
+      "established": "1963",
+      "subject": "عسكري",
+      "supervision": "اللجنة المغربية للتاريخ العسكري",
+      "type": ""
+    },
+    {
+      "museum": "متحف البطحاء",
+      "city": "فاس",
+      "established": "1915",
+      "subject": "وصف الأعراق البشرية",
+      "supervision": "وزارة الثقافة المغربية",
+      "type": ""
+    },
+    {
+      "museum": "متحف دار بلغازي",
+      "city": "فاس",
+      "established": "1996",
+      "subject": "وصف الأعراق البشرية",
+      "supervision": "مؤسسة بلغازي",
+      "type": ""
+    },
+    {
+      "museum": "متحف تطوان الأثري",
+      "city": "تطوان",
+      "established": "1939",
+      "subject": "علم الآثار",
+      "supervision": "إشراف وزارة الثقافة",
+      "type": ""
+    },
+    {
+      "museum": "مركز تطوان للفن الحديث",
+      "city": "تطوان",
+      "established": "2013",
+      "subject": "الفن التشكيلي",
+      "supervision": "إشراف وزارة الثقافة",
+      "type": ""
+    },
+    {
+      "museum": "متحف شفشاون الإثنوغرافي",
+      "city": "شفشاون",
+      "established": "1985",
+      "subject": "وصف الأعراق البشرية",
+      "supervision": "وزارة الثقافة",
+      "type": ""
+    },
+    {
+      "museum": "المتحف الوطني للخزف",
+      "city": "أسفي",
+      "established": "1990",
+      "subject": "فن الخزف",
+      "supervision": "وزارة الثقافة",
+      "type": ""
+    },
+    {
+      "museum": "متحف الفنون الصحراوية بالعيون",
+      "city": "العيون",
+      "established": "2000",
+      "subject": "",
+      "supervision": "وزارة الثقافة المغربية",
+      "type": ""
+    }
+  ],
+  "meta": {
+    "title": "قائمة متاحف المغرب - Free Download",
+    "description": "متاحف المغرب حسب المدينة، مع تاريخ الإنشاء أو الافتتاح والموضوع وجهة الإشراف والخصوصية. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "قائمة متاحف المغرب | ListBase",
+    "seo_description": "Download قائمة متاحف المغرب — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_متاحف_المغرب"
+    ]
+  }
+}

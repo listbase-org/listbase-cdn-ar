@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-27T02:24:55.393Z",
-  "total_datasets": 645,
-  "total_records": 161918,
+  "generated": "2026-12-27T02:25:04.547Z",
+  "total_datasets": 646,
+  "total_records": 161947,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -574,6 +574,33 @@
         "xlsx": {
           "name": "ar-matahif_AR.xlsx",
           "size": 27191
+        }
+      }
+    },
+    {
+      "id": "ar-matahif-almaghrib",
+      "name": "قائمة متاحف المغرب",
+      "category": "culture",
+      "record_count": 29,
+      "columns": [
+        "museum",
+        "city",
+        "established",
+        "subject",
+        "supervision",
+        "type"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_متاحف_المغرب",
+      "updated": "2026-12",
+      "size": 10309,
+      "files": {
+        "csv": {
+          "name": "ar-matahif-almaghrib_AR.csv",
+          "size": 5017
+        },
+        "xlsx": {
+          "name": "ar-matahif-almaghrib_AR.xlsx",
+          "size": 8887
         }
       }
     },
