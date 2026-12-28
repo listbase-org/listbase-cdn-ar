@@ -1,0 +1,286 @@
+{
+  "id": "ar-andiyat-kurat-alqadam-alurdun",
+  "name": "أندية كرة القدم في الأردن",
+  "title": "أندية كرة القدم في الأردن",
+  "description": "قائمة أندية كرة القدم في الأردن مع سنة التأسيس والموقع ومجموع البطولات.",
+  "category": "sports",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "club",
+      "label": "Club",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "total_titles",
+      "label": "Total Titles",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "club": "نادي الأهلي",
+      "founded": "1944",
+      "location": "بيادر وادي السير",
+      "total_titles": "10"
+    },
+    {
+      "club": "نادي البقعة",
+      "founded": "1968",
+      "location": "مخيم البقعة",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الفصيلي",
+      "founded": "1932",
+      "location": "عمان",
+      "total_titles": "84"
+    },
+    {
+      "club": "نادي الحسين",
+      "founded": "1964",
+      "location": "إربد",
+      "total_titles": "11"
+    },
+    {
+      "club": "نادي الجزيرة",
+      "founded": "1947",
+      "location": "عمان",
+      "total_titles": "7"
+    },
+    {
+      "club": "نادي الرمثا",
+      "founded": "1966",
+      "location": "الرمثا",
+      "total_titles": "15"
+    },
+    {
+      "club": "نادي السلط",
+      "founded": "1965",
+      "location": "السلط",
+      "total_titles": "19"
+    },
+    {
+      "club": "نادي الصريح",
+      "founded": "1973",
+      "location": "إربد",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الوحدات",
+      "founded": "1956",
+      "location": "عمان",
+      "total_titles": "51"
+    },
+    {
+      "club": "نادي شباب الأردن",
+      "founded": "2002",
+      "location": "عمان",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي ذات راس",
+      "founded": "1980",
+      "location": "الكرك",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الكرمل",
+      "founded": "1969",
+      "location": "إربد",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الطرة",
+      "founded": "1979",
+      "location": "الطرة",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي اليرموك",
+      "founded": "1967",
+      "location": "عمان",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي اتحاد الرمثا",
+      "founded": "1990",
+      "location": "الرمثا",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي كفرسوم",
+      "founded": "1973",
+      "location": "كفر سوم",
+      "total_titles": "1"
+    },
+    {
+      "club": "نادي معان",
+      "founded": "1971",
+      "location": "معان",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي منشية بني حسن",
+      "founded": "1978",
+      "location": "-",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي سحاب",
+      "founded": "1972",
+      "location": "سحاب",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي شباب الحسين",
+      "founded": "1954",
+      "location": "عمان",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الأصالة",
+      "founded": "1995",
+      "location": "شفا بدران",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الجليل",
+      "founded": "1953",
+      "location": "إربد",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الشيخ حسين",
+      "founded": "1980",
+      "location": "الشيخ حسين",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الوحدة",
+      "founded": "1996",
+      "location": "مادبا",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي بلعما",
+      "founded": "1980",
+      "location": "المفرق",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي دار الدواء",
+      "founded": "2013",
+      "location": "عمان",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي سما السرحان",
+      "founded": "1977",
+      "location": "المفرق",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي عين كارم",
+      "founded": "1964",
+      "location": "-",
+      "total_titles": "-"
+    },
+    {
+      "club": "النادي العربي",
+      "founded": "1945",
+      "location": "إربد",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي البادية الوسطى",
+      "founded": "2003",
+      "location": "-",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي المغير",
+      "founded": "1992",
+      "location": "إربد",
+      "total_titles": "-"
+    },
+    {
+      "club": "النادي القوقازي",
+      "founded": "1921",
+      "location": "الزرقاء",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الطيبة",
+      "founded": "2006",
+      "location": "إربد",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي الزرقاء",
+      "founded": "1980",
+      "location": "الزرقاء",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي شيحان",
+      "founded": "1986",
+      "location": "الكرك",
+      "total_titles": "-"
+    },
+    {
+      "club": "اتحاد الزرقاء",
+      "founded": "2007",
+      "location": "الزرقاء",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي جرش",
+      "founded": "1972",
+      "location": "جرش",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي شباب العقبة",
+      "founded": "1965",
+      "location": "العقبة",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي دير أبي سعيد",
+      "founded": "1976",
+      "location": "إربد ، لواء الكورة",
+      "total_titles": "-"
+    },
+    {
+      "club": "نادي عمان",
+      "founded": "1976",
+      "location": "عمان",
+      "total_titles": "1"
+    }
+  ],
+  "meta": {
+    "title": "أندية كرة القدم في الأردن - Free Download",
+    "description": "قائمة أندية كرة القدم في الأردن مع سنة التأسيس والموقع ومجموع البطولات. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "أندية كرة القدم في الأردن | ListBase",
+    "seo_description": "Download أندية كرة القدم في الأردن — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

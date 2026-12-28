@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-28T02:19:47.820Z",
-  "total_datasets": 648,
-  "total_records": 162219,
+  "generated": "2026-12-28T02:19:57.589Z",
+  "total_datasets": 649,
+  "total_records": 162259,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -15083,6 +15083,31 @@
         "xlsx": {
           "name": "ar-aljamiat-alriyadiya-tunis_AR.xlsx",
           "size": 9672
+        }
+      }
+    },
+    {
+      "id": "ar-andiyat-kurat-alqadam-alurdun",
+      "name": "أندية كرة القدم في الأردن",
+      "category": "sports",
+      "record_count": 40,
+      "columns": [
+        "club",
+        "founded",
+        "location",
+        "total_titles"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7044,
+      "files": {
+        "csv": {
+          "name": "ar-andiyat-kurat-alqadam-alurdun_AR.csv",
+          "size": 2105
+        },
+        "xlsx": {
+          "name": "ar-andiyat-kurat-alqadam-alurdun_AR.xlsx",
+          "size": 8143
         }
       }
     },
