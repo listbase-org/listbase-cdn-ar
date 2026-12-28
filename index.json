@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-28T02:19:37.741Z",
-  "total_datasets": 647,
-  "total_records": 162184,
+  "generated": "2026-12-28T02:19:47.820Z",
+  "total_datasets": 648,
+  "total_records": 162219,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -15365,6 +15365,29 @@
         "xlsx": {
           "name": "ar-alab-fidyo-tadam-alarabiya_AR.xlsx",
           "size": 11854
+        }
+      }
+    },
+    {
+      "id": "ar-alkulliyat-altaqniya-alsaudia",
+      "name": "الكليات التقنية في السعودية",
+      "category": "tech",
+      "record_count": 35,
+      "columns": [
+        "college",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7860,
+      "files": {
+        "csv": {
+          "name": "ar-alkulliyat-altaqniya-alsaudia_AR.csv",
+          "size": 4611
+        },
+        "xlsx": {
+          "name": "ar-alkulliyat-altaqniya-alsaudia_AR.xlsx",
+          "size": 8305
         }
       }
     },
