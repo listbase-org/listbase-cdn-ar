@@ -1,12 +1,12 @@
 {
   "lang": "ar",
-  "generated": "2026-12-29T02:26:25.016Z",
-  "total_datasets": 651,
-  "total_records": 162443,
+  "generated": "2026-12-29T02:26:37.707Z",
+  "total_datasets": 652,
+  "total_records": 162451,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -266,6 +266,31 @@
         "xlsx": {
           "name": "ar-marakiz-albuhuth-alziraiya-aljamiat-aliraqiya_AR.xlsx",
           "size": 7259
+        }
+      }
+    },
+    {
+      "id": "ar-sudud-alsaudia",
+      "name": "سدود المملكة العربية السعودية وسعتها التخزينية",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "name",
+        "region",
+        "storage_capacity_m3",
+        "implementation_year_hijri"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B3%D8%AF%D9%88%D8%AF_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 3621,
+      "files": {
+        "csv": {
+          "name": "ar-sudud-alsaudia_AR.csv",
+          "size": 571
+        },
+        "xlsx": {
+          "name": "ar-sudud-alsaudia_AR.xlsx",
+          "size": 7121
         }
       }
     },

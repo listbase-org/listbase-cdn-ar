@@ -1,0 +1,94 @@
+{
+  "id": "ar-sudud-alsaudia",
+  "name": "سدود المملكة العربية السعودية وسعتها التخزينية",
+  "title": "سدود المملكة العربية السعودية وسعتها التخزينية",
+  "description": "أبرز السدود العاملة في المملكة العربية السعودية، مع المنطقة والسعة التخزينية وسنة التنفيذ بالهجري.",
+  "category": "agriculture",
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B3%D8%AF%D9%88%D8%AF_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B3%D8%AF%D9%88%D8%AF_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "storage_capacity_m3",
+      "label": "Storage Capacity M3",
+      "type": "number"
+    },
+    {
+      "key": "implementation_year_hijri",
+      "label": "Implementation Year Hijri",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "سد الملك فهد",
+      "region": "بيشة",
+      "storage_capacity_m3": "325000000",
+      "implementation_year_hijri": "1418هـ"
+    },
+    {
+      "name": "سد وادي حلي",
+      "region": "مكة المكرمة",
+      "storage_capacity_m3": "249860000",
+      "implementation_year_hijri": "1430هـ"
+    },
+    {
+      "name": "سد وادي رابغ",
+      "region": "مكة المكرمة",
+      "storage_capacity_m3": "220250000",
+      "implementation_year_hijri": "1426هـ"
+    },
+    {
+      "name": "سد وادي بيش",
+      "region": "جازان",
+      "storage_capacity_m3": "193644000",
+      "implementation_year_hijri": "1426هـ"
+    },
+    {
+      "name": "سد الليث",
+      "region": "مكة المكرمة",
+      "storage_capacity_m3": "88570000",
+      "implementation_year_hijri": ""
+    },
+    {
+      "name": "سد المضيق",
+      "region": "نجران",
+      "storage_capacity_m3": "86000000",
+      "implementation_year_hijri": "1400هـ"
+    },
+    {
+      "name": "سد جازان",
+      "region": "جازان",
+      "storage_capacity_m3": "51000000",
+      "implementation_year_hijri": "1390هـ"
+    },
+    {
+      "name": "سد قاع حظوظا",
+      "region": "المدينة المنورة",
+      "storage_capacity_m3": "40000000",
+      "implementation_year_hijri": "1421هـ"
+    }
+  ],
+  "meta": {
+    "title": "سدود المملكة العربية السعودية وسعتها التخزينية - Free Download",
+    "description": "أبرز السدود العاملة في المملكة العربية السعودية، مع المنطقة والسعة التخزينية وسنة التنفيذ بالهجري. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "سدود المملكة العربية السعودية وسعتها التخزينية | ListBase",
+    "seo_description": "Download سدود المملكة العربية السعودية وسعتها التخزينية — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B3%D8%AF%D9%88%D8%AF_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+    ]
+  }
+}
