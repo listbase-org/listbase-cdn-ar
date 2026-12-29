@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-29T02:26:11.938Z",
-  "total_datasets": 650,
-  "total_records": 162384,
+  "generated": "2026-12-29T02:26:25.016Z",
+  "total_datasets": 651,
+  "total_records": 162443,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -1451,6 +1451,34 @@
         "xlsx": {
           "name": "ar-afdal-100-film-misri_AR.xlsx",
           "size": 11413
+        }
+      }
+    },
+    {
+      "id": "ar-aflam-alimarat",
+      "name": "الأفلام المنتجة في الإمارات العربية المتحدة",
+      "category": "entertainment",
+      "record_count": 59,
+      "columns": [
+        "title",
+        "release_date",
+        "genre",
+        "writer_director",
+        "cast",
+        "production",
+        "summary"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D8%A3%D9%81%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+      "updated": "2026-12",
+      "size": 48140,
+      "files": {
+        "csv": {
+          "name": "ar-aflam-alimarat_AR.csv",
+          "size": 36566
+        },
+        "xlsx": {
+          "name": "ar-aflam-alimarat_AR.xlsx",
+          "size": 20565
         }
       }
     },
