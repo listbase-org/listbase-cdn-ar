@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-30T02:24:44.154Z",
-  "total_datasets": 654,
-  "total_records": 162686,
+  "generated": "2026-12-30T02:24:56.868Z",
+  "total_datasets": 655,
+  "total_records": 162773,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -15000,6 +15000,31 @@
         "xlsx": {
           "name": "ar-sukkan-alimarat-hasab-alimara_AR.xlsx",
           "size": 7062
+        }
+      }
+    },
+    {
+      "id": "ar-sukkan-alurdun-hasab-altaqsimat",
+      "name": "سكان الأردن حسب المحافظات والألوية والأقضية (2009–2010)",
+      "category": "society",
+      "record_count": 87,
+      "columns": [
+        "governorate",
+        "division",
+        "population_2009",
+        "population_2010"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/سكان_الأردن_حسب_التقسيم_الاداري",
+      "updated": "2026-12",
+      "size": 16834,
+      "files": {
+        "csv": {
+          "name": "ar-sukkan-alurdun-hasab-altaqsimat_AR.csv",
+          "size": 5993
+        },
+        "xlsx": {
+          "name": "ar-sukkan-alurdun-hasab-altaqsimat_AR.xlsx",
+          "size": 9327
         }
       }
     },

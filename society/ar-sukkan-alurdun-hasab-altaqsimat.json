@@ -1,0 +1,568 @@
+{
+  "id": "ar-sukkan-alurdun-hasab-altaqsimat",
+  "name": "سكان الأردن حسب المحافظات والألوية والأقضية (2009–2010)",
+  "title": "سكان الأردن حسب المحافظات والألوية والأقضية (2009–2010)",
+  "description": "أعداد السكان في محافظات الأردن وألويتها وأقضيتها في عامي 2009 و2010 كما وردت في المصدر.",
+  "category": "society",
+  "source": "https://ar.wikipedia.org/wiki/سكان_الأردن_حسب_التقسيم_الاداري",
+  "source_url": "https://ar.wikipedia.org/wiki/سكان_الأردن_حسب_التقسيم_الاداري",
+  "updated": "2026-12",
+  "record_count": 87,
+  "columns": [
+    {
+      "key": "governorate",
+      "label": "Governorate",
+      "type": "string"
+    },
+    {
+      "key": "division",
+      "label": "Division",
+      "type": "string"
+    },
+    {
+      "key": "population_2009",
+      "label": "Population 2009",
+      "type": "number"
+    },
+    {
+      "key": "population_2010",
+      "label": "Population 2010",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "governorate": "محافظة عمان",
+      "division": "محافظة عمان",
+      "population_2009": 2315600,
+      "population_2010": "2.367,000"
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء قصبة عمان",
+      "population_2009": 658770,
+      "population_2010": 673410
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء ماركا",
+      "population_2009": 576880,
+      "population_2010": 589680
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء القويسمة",
+      "population_2009": 306740,
+      "population_2010": 313550
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء الجامعة",
+      "population_2009": 333090,
+      "population_2010": 340480
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء وادي السير",
+      "population_2009": 207220,
+      "population_2010": 211820
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء سحاب",
+      "population_2009": 68010,
+      "population_2010": 69520
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء الجيزة",
+      "population_2009": 50140,
+      "population_2010": 51250
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء الجيزة",
+      "population_2009": 42160,
+      "population_2010": 43090
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء ام الرصاص",
+      "population_2009": 7980,
+      "population_2010": 8160
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء الموقر",
+      "population_2009": 35790,
+      "population_2010": 36580
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء الموقر",
+      "population_2009": 22320,
+      "population_2010": 22810
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء رجم الشامي",
+      "population_2009": 13470,
+      "population_2010": 13770
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "لواء ناعور",
+      "population_2009": 78960,
+      "population_2010": 80710
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء ناعور",
+      "population_2009": 47770,
+      "population_2010": 48820
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء ام البساتين",
+      "population_2009": 12430,
+      "population_2010": 12710
+    },
+    {
+      "governorate": "محافظة عمان",
+      "division": "قضاء حسبان",
+      "population_2009": 18760,
+      "population_2010": 19180
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "محافظة البلقاء",
+      "population_2009": 400600,
+      "population_2010": 409500
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "لواء قصبة السلط",
+      "population_2009": 127080,
+      "population_2010": 129910
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "قضاء السلط",
+      "population_2009": 89560,
+      "population_2010": 91560
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "قضاء العارضة",
+      "population_2009": 11320,
+      "population_2010": 11570
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "قضاء علان وزي",
+      "population_2009": 16190,
+      "population_2010": 16550
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "قضاء عيرا ويرقا",
+      "population_2009": 10010,
+      "population_2010": 10230
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "لواء الشونة الجنوبية",
+      "population_2009": 44830,
+      "population_2010": 45820
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "لواء دير علا",
+      "population_2009": 53760,
+      "population_2010": "549,60"
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "لواء عين الباشا",
+      "population_2009": 149150,
+      "population_2010": 152460
+    },
+    {
+      "governorate": "محافظة البلقاء",
+      "division": "لواء ماحص والفحيص",
+      "population_2009": 25780,
+      "population_2010": 26350
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "محافظة الزرقاء",
+      "population_2009": 891000,
+      "population_2010": 910800
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "لواء قصبة الزرقاء",
+      "population_2009": 524480,
+      "population_2010": 536130
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "قضاء الزرقاء",
+      "population_2009": 462110,
+      "population_2010": 472370
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "قضاء بيرين",
+      "population_2009": 13870,
+      "population_2010": 14170
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "قضاء الظليل",
+      "population_2009": 37990,
+      "population_2010": 38840
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "قضاء الأزرق",
+      "population_2009": 10510,
+      "population_2010": 10750
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "لواء الرصيفة",
+      "population_2009": 312560,
+      "population_2010": 319510
+    },
+    {
+      "governorate": "محافظة الزرقاء",
+      "division": "لواء الهاشمية",
+      "population_2009": 53960,
+      "population_2010": 55160
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "محافظة العقبة",
+      "population_2009": 400600,
+      "population_2010": 133200
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "لواء قصبة العقبة",
+      "population_2009": 108440,
+      "population_2010": 110850
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "قضاء العقبة",
+      "population_2009": 103110,
+      "population_2010": 105400
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "قضاء وادي عربه",
+      "population_2009": 5330,
+      "population_2010": 5450
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "لواء القويره",
+      "population_2009": 21860,
+      "population_2010": 22350
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "قضاء القويرة",
+      "population_2009": 16910,
+      "population_2010": 17290
+    },
+    {
+      "governorate": "محافظة العقبة",
+      "division": "قضاء الديسة",
+      "population_2009": 4950,
+      "population_2010": 5060
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "إربد (محافظة)",
+      "population_2009": 1064400,
+      "population_2010": 1088100
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء قصبة اربد",
+      "population_2009": 430670,
+      "population_2010": 440250
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء الرمثا",
+      "population_2009": 125140,
+      "population_2010": 127930
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء الكورة",
+      "population_2009": 104400,
+      "population_2010": 106720
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء بني كنانة",
+      "population_2009": 87600,
+      "population_2010": 89550
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء الاغوار الشمالية",
+      "population_2009": 97700,
+      "population_2010": 99870
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء بني عبيد",
+      "population_2009": 107280,
+      "population_2010": 109670
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء المزار الشمالي",
+      "population_2009": 50640,
+      "population_2010": 51770
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء الطيبة",
+      "population_2009": 33400,
+      "population_2010": 34150
+    },
+    {
+      "governorate": "إربد (محافظة)",
+      "division": "لواء الوسطية",
+      "population_2009": 27570,
+      "population_2010": 28190
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "محافظة معان",
+      "population_2009": 113700,
+      "population_2010": 116200
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "لواء قصبة معان",
+      "population_2009": 61550,
+      "population_2010": 62890
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "قضاء معان",
+      "population_2009": 32170,
+      "population_2010": 32890
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "قضاء إيل",
+      "population_2009": 8810,
+      "population_2010": 9000
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "قضاء الجفر",
+      "population_2009": 8180,
+      "population_2010": 8350
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "قضاء المريغه",
+      "population_2009": 7940,
+      "population_2010": 8110
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "قضاء أذرح",
+      "population_2009": 4450,
+      "population_2010": 4540
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "لواء البتراء",
+      "population_2009": 28760,
+      "population_2010": 29390
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "لواء الشوبك",
+      "population_2009": 13370,
+      "population_2010": 13670
+    },
+    {
+      "governorate": "محافظة معان",
+      "division": "لواء الحسينية",
+      "population_2009": 10020,
+      "population_2010": 10250
+    },
+    {
+      "governorate": "محافظة جرش",
+      "division": "محافظة جرش",
+      "population_2009": 179400,
+      "population_2010": 183400
+    },
+    {
+      "governorate": "محافظة جرش",
+      "division": "لواء قصبة جرش",
+      "population_2009": 179400,
+      "population_2010": 183400
+    },
+    {
+      "governorate": "محافظة جرش",
+      "division": "قضاء جرش",
+      "population_2009": 154550,
+      "population_2010": 157990
+    },
+    {
+      "governorate": "محافظة جرش",
+      "division": "قضاء المصطبة",
+      "population_2009": 13750,
+      "population_2010": 14060
+    },
+    {
+      "governorate": "محافظة جرش",
+      "division": "قضاء برما",
+      "population_2009": 11100,
+      "population_2010": 11350
+    },
+    {
+      "governorate": "محافظة عجلون",
+      "division": "محافظة عجلون",
+      "population_2009": 137500,
+      "population_2010": 140600
+    },
+    {
+      "governorate": "محافظة عجلون",
+      "division": "لواء قصبة عجلون",
+      "population_2009": 106110,
+      "population_2010": 108500
+    },
+    {
+      "governorate": "محافظة عجلون",
+      "division": "قضاء عجلون",
+      "population_2009": 64850,
+      "population_2010": 66310
+    },
+    {
+      "governorate": "محافظة عجلون",
+      "division": "قضاء صخرة",
+      "population_2009": 23880,
+      "population_2010": 24420
+    },
+    {
+      "governorate": "محافظة عجلون",
+      "division": "قضاء عرجان",
+      "population_2009": 17380,
+      "population_2010": 17770
+    },
+    {
+      "governorate": "محافظة عجلون",
+      "division": "لواء كفرنجه",
+      "population_2009": 31390,
+      "population_2010": 32100
+    },
+    {
+      "governorate": "محافظة الطفيلة",
+      "division": "محافظة الطفيلة",
+      "population_2009": 83700,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة الطفيلة",
+      "division": "لواء قصبة الطفيلة",
+      "population_2009": 52150,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة الطفيلة",
+      "division": "لواء بصيرا",
+      "population_2009": 21510,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة الطفيلة",
+      "division": "لواء الحسا",
+      "population_2009": 10040,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "محافظة مادبا",
+      "population_2009": 149500,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "لواء قصبة مادبا",
+      "population_2009": 116630,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء مادبا",
+      "population_2009": 94380,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء جرينة",
+      "population_2009": 7730,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء ماعين",
+      "population_2009": 8480,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء الفيصلية",
+      "population_2009": 6040,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "لواء ذيبان",
+      "population_2009": 32870,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء ذيبان",
+      "population_2009": 14270,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء العريض",
+      "population_2009": 4620,
+      "population_2010": ""
+    },
+    {
+      "governorate": "محافظة مادبا",
+      "division": "قضاء مليح",
+      "population_2009": 13980,
+      "population_2010": ""
+    }
+  ],
+  "meta": {
+    "title": "سكان الأردن حسب المحافظات والألوية والأقضية (2009–2010) - Free Download",
+    "description": "أعداد السكان في محافظات الأردن وألويتها وأقضيتها في عامي 2009 و2010 كما وردت في المصدر. Contains 87 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "سكان الأردن حسب المحافظات والألوية والأقضية (2009–2010) | ListBase",
+    "seo_description": "Download سكان الأردن حسب المحافظات والألوية والأقضية (2009–2010) — 87 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 87 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/سكان_الأردن_حسب_التقسيم_الاداري"
+    ]
+  }
+}
