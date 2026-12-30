@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-30T02:24:14.034Z",
-  "total_datasets": 653,
-  "total_records": 162665,
+  "generated": "2026-12-30T02:24:44.154Z",
+  "total_datasets": 654,
+  "total_records": 162686,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -999,6 +999,33 @@
         "xlsx": {
           "name": "ar-muhafizu-albank-almarkazi-almisri_AR.xlsx",
           "size": 7769
+        }
+      }
+    },
+    {
+      "id": "ar-namuw-alqitaat-aliqtisadiya-almaghrib",
+      "name": "نمو الناتج الداخلي الإجمالي في المغرب حسب القطاع (2009–2013)",
+      "category": "economy",
+      "record_count": 21,
+      "columns": [
+        "sector",
+        "growth_2009",
+        "growth_2010",
+        "growth_2011",
+        "growth_2012",
+        "growth_2013"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/اقتصاد_المغرب",
+      "updated": "2026-12",
+      "size": 6638,
+      "files": {
+        "csv": {
+          "name": "ar-namuw-alqitaat-aliqtisadiya-almaghrib_AR.csv",
+          "size": 1588
+        },
+        "xlsx": {
+          "name": "ar-namuw-alqitaat-aliqtisadiya-almaghrib_AR.xlsx",
+          "size": 7974
         }
       }
     },

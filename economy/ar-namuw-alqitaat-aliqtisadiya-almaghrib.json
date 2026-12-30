@@ -1,0 +1,224 @@
+{
+  "id": "ar-namuw-alqitaat-aliqtisadiya-almaghrib",
+  "name": "نمو الناتج الداخلي الإجمالي في المغرب حسب القطاع (2009–2013)",
+  "title": "نمو الناتج الداخلي الإجمالي في المغرب حسب القطاع (2009–2013)",
+  "description": "معدلات النمو الاقتصادي السنوية للقطاعات والفروع الاقتصادية في المغرب بين عامي 2009 و2013.",
+  "category": "economy",
+  "source": "https://ar.wikipedia.org/wiki/اقتصاد_المغرب",
+  "source_url": "https://ar.wikipedia.org/wiki/اقتصاد_المغرب",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "growth_2009",
+      "label": "Growth 2009",
+      "type": "number"
+    },
+    {
+      "key": "growth_2010",
+      "label": "Growth 2010",
+      "type": "number"
+    },
+    {
+      "key": "growth_2011",
+      "label": "Growth 2011",
+      "type": "number"
+    },
+    {
+      "key": "growth_2012",
+      "label": "Growth 2012",
+      "type": "number"
+    },
+    {
+      "key": "growth_2013",
+      "label": "Growth 2013",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sector": "القطاع الأولي",
+      "growth_2009": "28.9",
+      "growth_2010": "-2.3",
+      "growth_2011": "5.1",
+      "growth_2012": "-7.2",
+      "growth_2013": "18.7"
+    },
+    {
+      "sector": "الفلاحة",
+      "growth_2009": "30.4",
+      "growth_2010": "-1.9",
+      "growth_2011": "5.6",
+      "growth_2012": "-8.9",
+      "growth_2013": "19"
+    },
+    {
+      "sector": "الصيد البحري",
+      "growth_2009": "12.2",
+      "growth_2010": "-9.5",
+      "growth_2011": "-1.5",
+      "growth_2012": "13.7",
+      "growth_2013": "15.7"
+    },
+    {
+      "sector": "القطاع الثانوي",
+      "growth_2009": "-4.7",
+      "growth_2010": "6.5",
+      "growth_2011": "4.0",
+      "growth_2012": "1.4",
+      "growth_2013": "0.3"
+    },
+    {
+      "sector": "الصناعة الاستخراجية",
+      "growth_2009": "-23.8",
+      "growth_2010": "38.6",
+      "growth_2011": "5.9",
+      "growth_2012": "-2.4",
+      "growth_2013": "-2.9"
+    },
+    {
+      "sector": "الصناعة (باستثناء تكرير النفط)",
+      "growth_2009": "0.9",
+      "growth_2010": "3.1",
+      "growth_2011": "2.3",
+      "growth_2012": "1.5",
+      "growth_2013": "0.8"
+    },
+    {
+      "sector": "تكرير النفط ومنتجات طاقية أخرى",
+      "growth_2009": "-70.7",
+      "growth_2010": "-21.5",
+      "growth_2011": "28.5",
+      "growth_2012": "-1.8",
+      "growth_2013": "4"
+    },
+    {
+      "sector": "الكهرباء والماء",
+      "growth_2009": "3.5",
+      "growth_2010": "7.1",
+      "growth_2011": "6.0",
+      "growth_2012": "6.9",
+      "growth_2013": "0.4"
+    },
+    {
+      "sector": "البناء والأشغال العمومية",
+      "growth_2009": "3.4",
+      "growth_2010": "2.6",
+      "growth_2011": "4.2",
+      "growth_2012": "2.1",
+      "growth_2013": "1.4"
+    },
+    {
+      "sector": "القطاع الثالثي",
+      "growth_2009": "3.6",
+      "growth_2010": "3.3",
+      "growth_2011": "6.0",
+      "growth_2012": "5.9",
+      "growth_2013": "2.7"
+    },
+    {
+      "sector": "التجارة",
+      "growth_2009": "3.5",
+      "growth_2010": "-0.4",
+      "growth_2011": "4.7",
+      "growth_2012": "2.3",
+      "growth_2013": "1.1"
+    },
+    {
+      "sector": "الفنادق والمطاعم",
+      "growth_2009": "-1.2",
+      "growth_2010": "8.1",
+      "growth_2011": "-2.0",
+      "growth_2012": "2.5",
+      "growth_2013": "4.6"
+    },
+    {
+      "sector": "النقل",
+      "growth_2009": "2.9",
+      "growth_2010": "7.2",
+      "growth_2011": "5.9",
+      "growth_2012": "3.7",
+      "growth_2013": "2.2"
+    },
+    {
+      "sector": "البريد والاتصالات",
+      "growth_2009": "2.8",
+      "growth_2010": "4.4",
+      "growth_2011": "19.0",
+      "growth_2012": "25.6",
+      "growth_2013": "2.8"
+    },
+    {
+      "sector": "الأنشطة المالية والتأمينات",
+      "growth_2009": "1.1",
+      "growth_2010": "0.5",
+      "growth_2011": "7.6",
+      "growth_2012": "4.9",
+      "growth_2013": "-0.2"
+    },
+    {
+      "sector": "الخدمات المقدمة للشركات والخدمات الشخصية",
+      "growth_2009": "1.9",
+      "growth_2010": "2.6",
+      "growth_2011": "4.4",
+      "growth_2012": "5.3",
+      "growth_2013": "1.7"
+    },
+    {
+      "sector": "الإدارة العمومية والضمان الاجتماعي",
+      "growth_2009": "9.3",
+      "growth_2010": "2.9",
+      "growth_2011": "5.8",
+      "growth_2012": "6.7",
+      "growth_2013": "3.4"
+    },
+    {
+      "sector": "التعليم والصحة والأعمال الاجتماعية",
+      "growth_2009": "3.2",
+      "growth_2010": "4.8",
+      "growth_2011": "8.4",
+      "growth_2012": "4.9",
+      "growth_2013": "3.8"
+    },
+    {
+      "sector": "خدمات غير مالية أخرى",
+      "growth_2009": "2.3",
+      "growth_2010": "1.1",
+      "growth_2011": "1.0",
+      "growth_2012": "1.1",
+      "growth_2013": "2.1"
+    },
+    {
+      "sector": "فرع افتراضي",
+      "growth_2009": "1.5",
+      "growth_2010": "-2.2",
+      "growth_2011": "8.3",
+      "growth_2012": "2.5",
+      "growth_2013": "-1.9"
+    },
+    {
+      "sector": "الناتج الداخلي الإجمالي",
+      "growth_2009": "4.8",
+      "growth_2010": "3.6",
+      "growth_2011": "5.0",
+      "growth_2012": "2.7",
+      "growth_2013": "4.4"
+    }
+  ],
+  "meta": {
+    "title": "نمو الناتج الداخلي الإجمالي في المغرب حسب القطاع (2009–2013) - Free Download",
+    "description": "معدلات النمو الاقتصادي السنوية للقطاعات والفروع الاقتصادية في المغرب بين عامي 2009 و2013. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "نمو الناتج الداخلي الإجمالي في المغرب حسب القطاع (2009–2013) | ListBase",
+    "seo_description": "Download نمو الناتج الداخلي الإجمالي في المغرب حسب القطاع (2009–2013) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/اقتصاد_المغرب"
+    ]
+  }
+}
