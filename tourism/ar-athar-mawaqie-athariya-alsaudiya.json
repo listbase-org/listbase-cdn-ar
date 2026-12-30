@@ -1,0 +1,1987 @@
+{
+  "id": "ar-athar-mawaqie-athariya-alsaudiya",
+  "name": "الآثار والمواقع الأثرية في المملكة العربية السعودية حسب المنطقة",
+  "title": "الآثار والمواقع الأثرية في المملكة العربية السعودية حسب المنطقة",
+  "description": "قائمة بالآثار والمواقع التاريخية في مناطق المملكة العربية السعودية، مع نوع كل موقع ومكانه وحالته.",
+  "category": "tourism",
+  "source": "https://ar.wikipedia.org/wiki/قائمة_الآثار_والمواقع_الأثرية_في_السعودية",
+  "source_url": "https://ar.wikipedia.org/wiki/قائمة_الآثار_والمواقع_الأثرية_في_السعودية",
+  "updated": "2026-12",
+  "record_count": 214,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "construction_date",
+      "label": "Construction Date",
+      "type": "string"
+    },
+    {
+      "key": "condition",
+      "label": "Condition",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مقبرة أمنا حواء",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "",
+      "condition": "أزيلت",
+      "description": "تم إغلاق الموقع عن طريق طمره بالاسمنت على إثر قرار من هيئة الأمر بالمعروف في عام 1975، على خلفية صلاة بعض الحجاج فيها إثر موسم الحج لذلك العام."
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "عين زبيدة",
+      "type": "",
+      "location": "مكة المكرمة",
+      "construction_date": "174 هـ",
+      "condition": "",
+      "description": "بنيت في عهد هارون الرشيد بطلب من السيدة زبيدة ، وقد أعيد ترميمها عام 979 هـ في عهد سليمان القانوني ."
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة المسهر",
+      "type": "قلعة تاريخية",
+      "location": "محافظة الخرمة",
+      "construction_date": "بنيت قبل 350 سنة",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة أجياد",
+      "type": "قلعة عثمانية",
+      "location": "تربة",
+      "construction_date": "القرن الثامن عشر",
+      "condition": "أزيلت",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مقبرة شيخ الأسد",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "بوابة جدة",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "جدة التاريخية (البلد)",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "",
+      "condition": "",
+      "description": "مسجل في قائمة مواقع التراث العالمي منذ العام 2014."
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "بيت نصيف",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "1872 م",
+      "condition": "",
+      "description": "اختاره الملك المؤسس عبدالعزيز آل سعود مقرا له، حيث استمر فيه لمدة 10 أعوام يستقبل الضيوف ويدير الدولة."
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر شبرا التاريخي",
+      "type": "",
+      "location": "الطائف",
+      "construction_date": "1904 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة شنقل",
+      "type": "قلعة أثرية",
+      "location": "تربة",
+      "construction_date": "1105 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر الملك عبدالعزيز",
+      "type": "قصر تاريخي",
+      "location": "مكة المكرمة",
+      "construction_date": "1357هـ , 1938 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد أبو عنبه",
+      "type": "مسجد تاريخي",
+      "location": "جدة",
+      "construction_date": "544 هـ , 1149 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة عسفان",
+      "type": "قلعة تاريخية",
+      "location": "جدة",
+      "construction_date": "قلعة عباسية بني على أنقاضها قلعة عثمانية",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة لعلع",
+      "type": "قلعة تاريخية",
+      "location": "مكة المكرمة",
+      "construction_date": "1215 هـ - 1800",
+      "condition": "أزيلت القلعة بسبب توسيعات الحرم المكي",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد البيعة",
+      "type": "مسجد تاريخي",
+      "location": "مكة المكرمة",
+      "construction_date": "144 هـ , 761 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة العرفاء",
+      "type": "قلعة تاريخية",
+      "location": "الطائف",
+      "construction_date": "قرن 18 م~ قرن 19م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "سد السملقي",
+      "type": "سد مائي",
+      "location": "الطائف",
+      "construction_date": "عصر ما قبل الإسلام أو بدايات العصر الأموي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر مشرفة الأثري",
+      "type": "قصر تاريخي",
+      "location": "العرفاء - الطائف",
+      "construction_date": "نهاية العصر الأموي - بداية العصر العباسي.",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد عبد الله بن عباس",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "592هـ ، 1195م العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد عداس",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد المدهون",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "بيت الكاتب",
+      "type": "قصر تاريخي",
+      "location": "الطائف",
+      "construction_date": "1898م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "معدن عشم التاريخي",
+      "type": "منجم ذهب ومدينة",
+      "location": "محافظة القنفذة",
+      "construction_date": "قبل الإسلام حتى العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "سوق رمادان",
+      "type": "سوق تاريخي",
+      "location": "محافظة تربة",
+      "construction_date": "فترة ما قبل الإسلام",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد المحجوب",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "1193 هـ ، 1779 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر الخرابة",
+      "type": "قصر / استراحة",
+      "location": "الطائف",
+      "construction_date": "134هـ / 751م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "الوهط والوهيط",
+      "type": "مستوطنة بشرية",
+      "location": "الطائف",
+      "construction_date": "العصر الأموي - العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "حصن بديوي الوقداني",
+      "type": "حصن تاريخي",
+      "location": "الطائف",
+      "construction_date": "القرن 13 هـ ، 19 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر الكعكي",
+      "type": "قصر تاريخي",
+      "location": "الطائف",
+      "construction_date": "1358هـ ، 1939 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة خليص",
+      "type": "قلعة تاريخية",
+      "location": "محافظة خليص",
+      "construction_date": "العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد الهنود",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "القرن 12 هـ, القرن 16 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "سد أثال",
+      "type": "سد مائي",
+      "location": "مكة المكرمة",
+      "construction_date": "73هـ ، 693م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قلعة الزيمة",
+      "type": "قلعة تاريخية",
+      "location": "الزيمة",
+      "construction_date": "بنيت خلال عصر الخليفة العباسي جعفر بن أحمد بن محمد -",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد الكوع",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "عين العزيزية",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "أبرق الرغامة",
+      "type": "",
+      "location": "جدة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد الصحابي جرير بن عبد الله البجلي",
+      "type": "مسجد أثري",
+      "location": "الطائف",
+      "construction_date": "10 هـ , 631 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "وادي ملكان",
+      "type": "نقوش ثمودية",
+      "location": "مكة المكرمة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قرية الكلادا",
+      "type": "قرية تاريخية",
+      "location": "الطائف",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصور آل محي",
+      "type": "قصور",
+      "location": "تربة",
+      "construction_date": "1200هـ 1785م",
+      "condition": "مدمر جزئياً",
+      "description": "هو موقع سكني قديم مبني من الطين الأحمر وأسقفه من جذوع النخل مغطاه بجريد النخيل، يقع على قمة ربوة عالية في واجهة تربةالشمالية يتوسطها قصر \"الحزم\" فيه حوالي ٤٣ غرفة وفيه مسجد له باحة شرقية ومربط للخيل وأماكن للمدافع القديمة ومخازن متفرقة للذخيرة والمؤونة، والموقع محاط بسور له بوابة شرقية كبيرة مطله على غابة كثيفه من مزارع النخيل التي يملكها آل محي تدخل منها الخيول والجمال، يحد الموقع من الشرق مزارع ووادي تربة وغرباً وادي السليم (ريحان) وشمالاً إمتداد الربوة وجنوباً محافظة تربة تم بناءة عام ١٢٠٠هـ - ١٧٨٥م."
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "سوق عكاظ",
+      "type": "سوق وملتقى أدبي وسياسي تاريخي",
+      "location": "الطائف",
+      "construction_date": "501 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "سوق مجنة",
+      "type": "سوق تاريخي",
+      "location": "مكة المكرمة",
+      "construction_date": "ما قبل الإسلام حتى 129هـ،",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "وادي فاطمة",
+      "type": "مستوطنة من العصر الحجري",
+      "location": "مكة المكرمة",
+      "construction_date": "يعود إلى العصرالحجري الآشولي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "سوق ذي المجاز",
+      "type": "سوق تاريخي",
+      "location": "مكة المكرمة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر الزاهر (متحف مكة المكرمة)",
+      "type": "قصر ثم مدرسة ثم متحف",
+      "location": "مكة المكرمة",
+      "construction_date": "1365 هـ ، 1946م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصور البوقري",
+      "type": "قصر تاريخي",
+      "location": "الطائف",
+      "construction_date": "1348هـ ، 1929م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "مسجد الهادي",
+      "type": "مسجد تاريخي",
+      "location": "الطائف",
+      "construction_date": "1050 هـ ، 1640 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر الصيرفي",
+      "type": "قصر تاريخي",
+      "location": "الطائف",
+      "construction_date": "1358 هـ ، 1939 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "وادي العسيلة",
+      "type": "مستوطنة بشرية",
+      "location": "مكة المكرمة",
+      "construction_date": "العصر الأموي ، العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة مكة المكرمة",
+      "name": "قصر الدهلوي",
+      "type": "قصر تاريخي",
+      "location": "الطائف",
+      "construction_date": "1315هـ ، 1897 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "الحجر (مدائن صالح)",
+      "type": "موقع تاريخي",
+      "location": "",
+      "construction_date": "",
+      "condition": "لا يزال، بقايا آثار",
+      "description": "مسجل في قائمة مواقع التراث العالمي منذ العام 2008"
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "قلعة الحجر",
+      "type": "قلعة تاريخية",
+      "location": "العلا",
+      "construction_date": "غير معروف",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "مدينة العلا القديمة",
+      "type": "موقع تاريخي",
+      "location": "العلا",
+      "construction_date": "",
+      "condition": "لا يزال، بقايا آثار",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "محطة سكة حديد الحجاز بالمدينة",
+      "type": "محطة قطار",
+      "location": "المدينة المنورة",
+      "construction_date": "1908 م",
+      "condition": "مستخدمة كمتحف",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "مسجد أبي بكر الصديق",
+      "type": "مسجد تاريخي",
+      "location": "المدينة المنورة",
+      "construction_date": "87 هـ , 705 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "موقع المابيات (القرح) الأثري",
+      "type": "موقع تاريخي",
+      "location": "العلا",
+      "construction_date": "قبل الإسلام - العصر الأموي - العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "مهد الذهب",
+      "type": "منجم ذهب تاريخي",
+      "location": "المدينة المنورة",
+      "construction_date": "961 قبل الميلاد حتى الآن",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "سوق الليل",
+      "type": "سوق تاريخي",
+      "location": "ينبع",
+      "construction_date": "1500 م - 900 هـ",
+      "condition": "لا يزال نشطًا",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "سوق نطاة خيبر",
+      "type": "سوق تاريخي",
+      "location": "خيبر",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة المدينة المنورة",
+      "name": "النطاة",
+      "type": "مدينة أثرية محصنة",
+      "location": "خيبر",
+      "construction_date": "2400 - 2000 قبل الميلاد",
+      "condition": "",
+      "description": "مدينة أثرية يعود تاريخها إلى العصر البرونزي ، تم الإعلان عن اكتشافها سنة 2024م."
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "حي الطريف",
+      "type": "",
+      "location": "الدرعية",
+      "construction_date": "1720 م",
+      "condition": "لا يزال",
+      "description": "مسجل في قائمة مواقع التراث العالمي منذ العام 2010"
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "قصر المصمك",
+      "type": "",
+      "location": "الرياض",
+      "construction_date": "1895 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "مسجد محمد بن عبد الوهاب",
+      "type": "",
+      "location": "الدرعية",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "برج",
+      "type": "المحمل",
+      "location": "قرن 13 هـ",
+      "construction_date": "مدمر جزئياً",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "قلعة المرقب",
+      "type": "قلعة",
+      "location": "المجمعة",
+      "construction_date": "830 هـ",
+      "condition": "لا يزال",
+      "description": "قلعة شيدها مؤسس بلد المجمعة عبد الله بن سيف الويباري الشمري سنة 830 هـ على جبل مُنِيْخ"
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "سدوس",
+      "type": "مستوطنة بشرية",
+      "location": "الرياض",
+      "construction_date": "العصر الحجري القديم",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "جبل البيضتين",
+      "type": "نقوش ثمودية و رسومات",
+      "location": "الدوادمي",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "قرية جلاجل التراثية",
+      "type": "قرية تاريخية",
+      "location": "المجمعة",
+      "construction_date": "تأسست في وضعها الحالي سنة 700 هـ / 1300م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "قصر العسكر",
+      "type": "قصر تاريخي",
+      "location": "المجمعة",
+      "construction_date": "1200 هـ / 1785 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "منجم الأحسن الأثري",
+      "type": "منجم أثري",
+      "location": "عفيف",
+      "construction_date": "القرن الثالث هجري / القرن التاسع ميلادي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "معدن خزبة",
+      "type": "منجم أثري",
+      "location": "بين وادي الدواسر والقويعية",
+      "construction_date": "100 - 299 هجري / 700 - 899 ميلادي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "معدن شمام",
+      "type": "منجم فضة ونحاس أثري",
+      "location": "القويعية",
+      "construction_date": "العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "معدن العقيق",
+      "type": "منجم ذهب تاريخي",
+      "location": "وادي الدواسر",
+      "construction_date": "العصر العباسي 300 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "مدرسة عروى",
+      "type": "مدرسة تاريخية",
+      "location": "الدوادمي",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "مستوطنة صفاقة",
+      "type": "موقع أثري",
+      "location": "الدوادمي",
+      "construction_date": "العصر الحجري القديم",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "مدرسة ابن مفيريج التاريخية",
+      "type": "مدرسة تاريخية",
+      "location": "الرياض",
+      "construction_date": "1297هـ , 1879 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الرياض",
+      "name": "الحني",
+      "type": "مستوطنة بشرية",
+      "location": "الرياض",
+      "construction_date": "العصر الإسلامي المبكر",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "بيت الجشي",
+      "type": "منزل تاريخي",
+      "location": "القطيف",
+      "construction_date": "1000 هـ , 1600 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قلعة القطيف",
+      "type": "قلعة أثرية",
+      "location": "القطيف",
+      "construction_date": "831م",
+      "condition": "أزيلت",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قلعة تاروت",
+      "type": "قلعة أثرية",
+      "location": "القطيف",
+      "construction_date": "1515م",
+      "condition": "مدمرة جزئياً",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قصر الفيحاني",
+      "type": "قصر أثري",
+      "location": "القطيف",
+      "construction_date": "1885م",
+      "condition": "مدمر",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مطار دارين",
+      "type": "مطار أثري",
+      "location": "القطيف",
+      "construction_date": "1911م",
+      "condition": "مدمر جزئياً",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "عين الكعيبة",
+      "type": "بئر ماء",
+      "location": "القطيف",
+      "construction_date": "غير معروف",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مدفن جاوان",
+      "type": "مدفن أثري",
+      "location": "القطيف",
+      "construction_date": "القرن الثاني الميلادي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "ميناء العقير",
+      "type": "ميناء",
+      "location": "الأحساء",
+      "construction_date": "960م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "المدرسة الأميرية",
+      "type": "مدرسة تاريخية",
+      "location": "الأحساء",
+      "construction_date": "1360 هـ / 1937 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قصر إبراهيم",
+      "type": "",
+      "location": "الأحساء",
+      "construction_date": "963 هـ / 1555م",
+      "condition": "لا يزال",
+      "description": "أحد المواقع الأثنى عشر المسجلة ضمن قائمة التراث العالمي في الأحساء"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قصر محيرس",
+      "type": "",
+      "location": "الأحساء",
+      "construction_date": "1198 هـ",
+      "condition": "لا يزال",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مسجد جواثى",
+      "type": "",
+      "location": "الأحساء",
+      "construction_date": "7 هـ",
+      "condition": "",
+      "description": "أعيد ترميمه حديثاً. وهو أحد المواقع الأثنى عشر المسجلة ضمن قائمة التراث العالمي في الأحساء"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قصر صاهود",
+      "type": "قصر أثري",
+      "location": "المبرز",
+      "construction_date": "1790م",
+      "condition": "",
+      "description": "أحد المواقع الأثنى عشر المسجلة ضمن قائمة التراث العالمي في الأحساء"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قصر خزام",
+      "type": "قصر أثري",
+      "location": "الهفوف",
+      "construction_date": "1207 هـ 1792 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مسجد الجبري",
+      "type": "مسجد أثري",
+      "location": "الهفوف",
+      "construction_date": "880 هـ 1475 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "النعاثل",
+      "type": "حي تاريخي",
+      "location": "الهفوف - محافظة الأحساء",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "بيت البيعة",
+      "type": "منزل تاريخي",
+      "location": "الكوت - الأحساء",
+      "construction_date": "1203هـ/ 1789 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "المسجد الجامع / الجعلانية",
+      "type": "مسجد تاريخي",
+      "location": "الأحساء",
+      "construction_date": "بني خلال الدولة العيونية (469 هـ / 1076 م)",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "عين قناص",
+      "type": "موقع أثري",
+      "location": "الأحساء",
+      "construction_date": "فترة العبيد",
+      "condition": "",
+      "description": "أحد المواقع الأثنى عشر المسجلة ضمن قائمة التراث العالمي في الأحساء"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "منجم الملح",
+      "type": "موقع أثري",
+      "location": "الأحساء",
+      "construction_date": "العصر الهيلينستي .",
+      "condition": "",
+      "description": "يبعد 25 كيلو متر شمال غرب العقير"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "موقع الدور",
+      "type": "قرية أثرية",
+      "location": "الأحساء",
+      "construction_date": "القرن 9 - 10 هجري",
+      "condition": "",
+      "description": "القرن 15 - 16 ميلادي"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "آثار الراكة",
+      "type": "مدينة أثرية",
+      "location": "الدمام والخبر",
+      "construction_date": "القرن التاسع الميلادي",
+      "condition": "",
+      "description": "بعض الأثار في نفس الموقع تعود للعصر الهيلينستي وبعضها يعود إلى فترة الساسانيين"
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "كنيسة الجبيل",
+      "type": "موقع أثري",
+      "location": "الجبيل",
+      "construction_date": "القرن الرابع الميلادي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "موقع الدفي",
+      "type": "موقع أثري",
+      "location": "شمال مدينة الجبيل",
+      "construction_date": "القرن الثاني قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "دوسرية الجبيل",
+      "type": "مدينة أثرية",
+      "location": "12 كم جنوب الجبيل",
+      "construction_date": "فترة العبيد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "ثاج",
+      "type": "مدينة أثرية",
+      "location": "95 كم غرب الجبيل",
+      "construction_date": "الألفية الأولى قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "حمام أبو لوزة",
+      "type": "حمام كبريتي أثري",
+      "location": "القطيف",
+      "construction_date": "209 هـ 825 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مدرسة القبة الشرعية",
+      "type": "مدرسة تاريخية",
+      "location": "الأحساء",
+      "construction_date": "1019 هـ / 1610 م .",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مدرسة الشلهوبية",
+      "type": "مدرسة تاريخية",
+      "location": "الأحساء",
+      "construction_date": "1183 هـ / 1769م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "قصر المشقر",
+      "type": "حصن تاريخي",
+      "location": "الأحساء",
+      "construction_date": "20 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "سوق المشقر",
+      "type": "سوق تاريخي",
+      "location": "الأحساء",
+      "construction_date": "عصور ما قبل الإسلام",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "مدرسة آل عبد اللطيف",
+      "type": "مدرسة تاريخية",
+      "location": "الأحساء",
+      "construction_date": "1262 هـ / 1846م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "المنطقة الشرقية",
+      "name": "سوق هجر التاريخي",
+      "type": "سوق تاريخي",
+      "location": "الأحساء",
+      "construction_date": "ما قبل الإسلام",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "مدينة عثر",
+      "type": "مدينة تاريخية",
+      "location": "صبيا",
+      "construction_date": "350 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "بيوت الأدارسة",
+      "type": "",
+      "location": "صبيا",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "قلعة الدوسرية",
+      "type": "قلعة عثمانية",
+      "location": "جازان",
+      "construction_date": "غير معروف",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "قلعة أبو عريش",
+      "type": "",
+      "location": "أبو عريش",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "حصن الشريف",
+      "type": "",
+      "location": "صامطة",
+      "construction_date": "1242 هـ",
+      "condition": "",
+      "description": "اختلف في تاريخ بنائه قيل في عام 1242 هـ وقيل في عام 1249 هـ"
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "منزل الرفاعي",
+      "type": "",
+      "location": "جزر فرسان",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "بيت الجرمل",
+      "type": "",
+      "location": "جزر فرسان",
+      "construction_date": "1901 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "مسجد النجدي",
+      "type": "",
+      "location": "جزر فرسان",
+      "construction_date": "1347 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "مركز السهي الأثري",
+      "type": "مدينة تاريخية",
+      "location": "بلدة السهي",
+      "construction_date": "الألف الثاني قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "قلعة لقمان",
+      "type": "",
+      "location": "جزر فرسان",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة جازان",
+      "name": "القلعة العثمانية",
+      "type": "",
+      "location": "جزر فرسان",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "قرية رجال ألمع التراثية",
+      "type": "",
+      "location": "محافظة رجال ألمع",
+      "construction_date": "قبل 700 سنة",
+      "condition": "مستخدمة كمتحف",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "مسجد المسقي",
+      "type": "مسجد تاريخي",
+      "location": "قرية المسقي",
+      "construction_date": "73 هـ , 692 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "قصر شدا",
+      "type": "قصر تاريخي",
+      "location": "أبها",
+      "construction_date": "1348 هـ / 1927 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "قلعة شعار",
+      "type": "قلعة تاريخية",
+      "location": "أبها",
+      "construction_date": "بنيت عام 1289 هـ الموفق 1872م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "موقع العبلاء الأثري",
+      "type": "مستوطنة ومنجم ذهب ومعادن أثري",
+      "location": "بيشة",
+      "construction_date": "القرن 4 قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "ضنكان",
+      "type": "منجم ذهب تاريخي",
+      "location": "عسير",
+      "construction_date": "العصر العباسي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة عسير",
+      "name": "سوق حباشة",
+      "type": "سوق تاريخي",
+      "location": "بارق",
+      "construction_date": "هجر سنة 197 هـ - 813 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة نجران",
+      "name": "الأخدود",
+      "type": "قلعة تاريخية",
+      "location": "نجران",
+      "construction_date": "110 ق.م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة نجران",
+      "name": "بئر حما",
+      "type": "",
+      "location": "نجران",
+      "construction_date": "2500 – 1000 قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة نجران",
+      "name": "قصر إمارة نجران",
+      "type": "",
+      "location": "نجران",
+      "construction_date": "1961 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة نجران",
+      "name": "مسجد أبي بكر الصديق",
+      "type": "مسجد تاريخي",
+      "location": "محافظة ثار",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة نجران",
+      "name": "موقع دحضة الأثري",
+      "type": "مستوطنة حجرية",
+      "location": "نجران",
+      "construction_date": "تعود للحضارة الإلدوانية (1.8 - 1.2) مليون سنة",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الباحة",
+      "name": "قرية ذي عين الأثرية",
+      "type": "",
+      "location": "محافظة المخواة",
+      "construction_date": "",
+      "condition": "",
+      "description": "تتميز القرية بمبانيها الضخمة المبنية بشكل متناسق، يصل عمرها / إلى أكثر من 400 سنة. تقع جنوب غربي الباحة في تهامة / وقد بنيت على قمة جبل أبيض من الصخر وتضم 31 منزلاً ومسجداً / صغيراً وتتكون بيوتها من طابقين إلى سبعة طوابق، وقد / استخدمت الحجارة في بنائها، أما الأسقف فهي من أشجار العرعر / وزينت شرفاتها بأحجار المرو على شكل مثلثات متراصة / وتضم بعض الحصون التي كانت تستخدم للدفاع ولحمايتها من الغارات / أو لأغراض المراقبة."
+    },
+    {
+      "region": "منطقة الباحة",
+      "name": "حصن الزهوان",
+      "type": "",
+      "location": "محافظة القرى",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة الباحة",
+      "name": "بلاد حوالة",
+      "type": "",
+      "location": "بلجرشي",
+      "construction_date": "",
+      "condition": "",
+      "description": "تنتشر ببلاد حوالة العديد من الآثار القديمة، / منها ما هو معروف ومعلوم لدى الناس، ومنها ما هو / موضع غموض للأهالي لقدم تاريخها وعدم / وجود شواهد أو قصص لحضاراتها."
+    },
+    {
+      "region": "منطقة الباحة",
+      "name": "مسجد الصفا",
+      "type": "مسجد تاريخي",
+      "location": "بلجرشي",
+      "construction_date": "46 هـ , 666 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "موقع روافة",
+      "type": "موقع تاريخي",
+      "location": "تبوك",
+      "construction_date": "الفترة الثمودية - الأنباط - الرومان",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "مدين / (مدائن النبي شعيب )",
+      "type": "موقع تاريخي",
+      "location": "محافظة البدع",
+      "construction_date": "1600 قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "معبد روافة",
+      "type": "معبد",
+      "location": "تبوك",
+      "construction_date": "القرن 2 ميلادي",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "بئر هداج",
+      "type": "بئر ماء",
+      "location": "تيماء",
+      "construction_date": "1000 قبل الميلاد",
+      "condition": "",
+      "description": "ينسب حفر البئر للملك البابلي نبونيد الذي أقام في تيماء لمدة / عشر سنوات، وهو من أشهر وأقدم الآبار في جزيرة الـعرب ."
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "نقش تيماء الهيروغليفي",
+      "type": "نقوش أثرية",
+      "location": "تيماء",
+      "construction_date": "1192 - 1160 قبل الميلاد",
+      "condition": "",
+      "description": "يُعدَ هذا النقش أول نقش هيروغليفي يعثر عليه حتى الآن في / الجزيرة العربية على صخرة ثابتة ويحمل توقيع ملكي – خرطوش - / لأحد ملوك مصر الفراعنة وهو رمسيس الثالث الذي حكم مِصر بين / سنوات 1192 - 1160 قبل الميلاد. وتعد تيماء إحدى المدن المهمة في مملكة مدين ( تبوك حاليا )، وسوقاً رئيسة للسلع الثمينة يتزود / منها تجار وادي النيل ووادي الرافدين وبلاد الشام ."
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "مسجد التوبة",
+      "type": "مسجد أثري",
+      "location": "تبوك",
+      "construction_date": "9 هـ / 630",
+      "condition": "",
+      "description": "يُعرف عند أهالي مدينة تبوك بمسجد الرسول وتعود نشأته إلى / غزوة تبوك سنة 9 هـ / 630 حيث أدى الرسول محمد ، وأول بناء له / كان في عهد الخلفية الأموي عمر بن عبد العزيز ، ثم تجدد بناء المسجد في العهد العثماني عام 1062 هـ / 1651 ، وأعيد ترميمه / مرة أخرى في العهد الـسعودي وأمر بتجديد بنائه على طراز / الحرم النبوي الشريف في عام 1393 هـ / 1972 ."
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "قصر الحمرا",
+      "type": "قصر تاريخي",
+      "location": "تيماء",
+      "construction_date": "6000 ق.م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "قلعة تبوك",
+      "type": "قلعة أثرية",
+      "location": "تبوك",
+      "construction_date": "976 هـ / 1559",
+      "condition": "",
+      "description": "اُعيد ترميمها في عهد السلطان محمد الرابع حيث أدخلت / تجديدات على بلاطات خزفية مازالت موجودة في مدخل القلعة / ثم أعيد ترميمها وتجديدها بالكامل مرة أخرى في عهد السلطان / عبد المجيد بن محمد في عام 1259 هـ / 1844 ، وقد وضع بمحراب / المسجد نقش خاص بهذه الذكرى، ثم جُددت القلعة في العهد الـسعودي / عام 1370 هـ / 1950 ، وأجريت عليها ترميمات شاملة عام 1413 هـ / 1992 ، من قِبل وكالة الآثار والمتاحف بوزارة المعارف سابقاً."
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "قلعة المعظم",
+      "type": "قلعة أثرية",
+      "location": "تبوك",
+      "construction_date": "1031 هـ / 1622",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "محطة تبوك",
+      "type": "محطة قطار",
+      "location": "تبوك",
+      "construction_date": "1317 هـ / 1900",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "قلعة وادرين",
+      "type": "",
+      "location": "تبوك",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "الحصون العثمانية",
+      "type": "",
+      "location": "تبوك",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "قلعة المويلح",
+      "type": "قلعة تاريخية",
+      "location": "المويلح",
+      "construction_date": "968 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "كلوة",
+      "type": "موقع أثري",
+      "location": "تبوك",
+      "construction_date": "ما قبل التاريخ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "خبة التماثيل",
+      "type": "موقع أثري",
+      "location": "تبوك",
+      "construction_date": "الألف الرابع قبل الميلاد",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "قلعة ذات الحاج",
+      "type": "قلعة تاريخية",
+      "location": "قرية ذات الحاج",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "بركة المعظم",
+      "type": "بركة ماء",
+      "location": "تبوك",
+      "construction_date": "611 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة تبوك",
+      "name": "آثار مُصَيْون",
+      "type": "موقع أثري",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "قصر عنيزة الأثري ( بيت البسام )",
+      "type": "",
+      "location": "عنيزة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "قصر مارد",
+      "type": "قصر تاريخي عباسي",
+      "location": "الأسياح - القصيم",
+      "construction_date": "القرن العاشر الهجري",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "برج الشنانة",
+      "type": "برج مراقبه تاريخي",
+      "location": "الرس",
+      "construction_date": "بني عام 1699م - 1111 هجري",
+      "condition": "مفتوح للزوار",
+      "description": "أعيد ترميمه عام 1422 هجري - 2002 ميلادي"
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "جبل سواج",
+      "type": "نقوش و رسومات ثمودية",
+      "location": "الرس",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "شعيب الأدغم الأثري",
+      "type": "استيطان بشري من العصر الحجري",
+      "location": "شرق منطقة القصيم",
+      "construction_date": "200 ألف سنة",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "جبل طمية",
+      "type": "نقوش اثرية وأساطير شعبية",
+      "location": "غرب القصيم",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "قصر مهنا",
+      "type": "قصر أثري",
+      "location": "بريدة",
+      "construction_date": "1280 هــ",
+      "condition": "أزيل",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "حصاة عنترة",
+      "type": "موقع أثري",
+      "location": "عيون الجواء",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي صخرة تحتوي على رسومات حيوانية وكتابات قديمة كُتبت بالخط المسند وسميت أيضًَا حصاة عنترة لان عنترة بن شداد كان يقابل ابنة عمه عبلة"
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "ضرية",
+      "type": "موقع أثري",
+      "location": "ضرية",
+      "construction_date": "",
+      "condition": "",
+      "description": "آثار من العصر العباسي"
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "جبال أبانات",
+      "type": "نقوش أثرية",
+      "location": "النبهانية",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "قلعة الصنقر",
+      "type": "قلعة أثرية",
+      "location": "عنيزة",
+      "construction_date": "1302هـ - 1885م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "البلدة القديمة في عيون الجواء",
+      "type": "مدينة أثرية",
+      "location": "عيون الجواء",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "قلعة جدعية",
+      "type": "متحف أثري",
+      "location": "الرس",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "قرية المذنب",
+      "type": "قرية تراثية",
+      "location": "المذنب",
+      "construction_date": "يبلغ عمرها 700 سنة",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة القصيم",
+      "name": "معدن نقرة الاثري",
+      "type": "منجم أثري",
+      "location": "غرب القصيم",
+      "construction_date": "العصر العباسي حتى 273 هـ",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "قصر برزان",
+      "type": "",
+      "location": "حائل",
+      "construction_date": "1808 م",
+      "condition": "أزيل",
+      "description": "بعد سقوط حائل عام 1921م ، تولى الحكم في حائل الأمير عبد العزيز بن مساعد بن جلوي آل سعود بعد عامين من السقوط، وقد أزيل القصر بالكامل سنة 1381 هـ ."
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "قصر غياض",
+      "type": "قصر",
+      "location": "قفار",
+      "construction_date": "1165 هـ",
+      "condition": "",
+      "description": "قصر تاريخي يقع في غرب بلدة قفار في حائل وتعود ملكيتهُ إلى قبائل بني تميم حيث تم استخدامه في صد وردع الحملات العثمانية على بلاد حائل ونجد."
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "الشويمس",
+      "type": "نقوش بمنطقة مفتوحة",
+      "location": "حائل",
+      "construction_date": "قبل 10,000 سنة",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "حفرة لقط",
+      "type": "رسومات ونقوش",
+      "location": "بلدة الشملي",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "جبل حبران",
+      "type": "رسومات ونقوش ثمودية",
+      "location": "منطقة حائل",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "مسجد الجراد",
+      "type": "مسجد تاريخي",
+      "location": "بلدة مغيضة التاريخية",
+      "construction_date": "1279هـ , 1862 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "مسجد الجلعود",
+      "type": "مسجد تاريخي",
+      "location": "محافظة سميراء",
+      "construction_date": "1175 هـ , 1761 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "غراميل الخرم \"مظيهير الفجة\"",
+      "type": "نقوش تاريخية",
+      "location": "حائل",
+      "construction_date": "1000 ق.م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "مقصورة القنون",
+      "type": "قلعة تاريخية",
+      "location": "قرية عقدة حائل",
+      "construction_date": "1150 هـ / 1737 م",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "بدائع البادية",
+      "type": "مذيلات حجرية",
+      "location": "محافظة الغزالة",
+      "construction_date": "",
+      "condition": "",
+      "description": ""
+    },
+    {
+      "region": "منطقة حائل",
+      "name": "آثار ساحوت",
+      "type": "موقع أثري",
+      "location": "ساحوت",
+      "construction_date": "13,500 ق.م",
+      "condition": "",
+      "description": "موقع يحتوي آثار تاريخية وشواهد استيطان تعود إلى نحو 13,500، تشير الآثار لأنماط الحياة المبكرة للإنسان في العصر الحجري الحديث ."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مسجد العيساوية",
+      "type": "مسجد تاريخي",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "مسجد تاريخي بني شيد سنة 1375هـ الموافق 1955 م ."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "نحت الجمل الأثري",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "نحت على شكل جمل عملاق أشارت النتائج العلمية إلى أن الموقع يعود لفترة العصر الحجري الحديث ما بين 5200 - 5600 سنة قبل الميلاد ."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "نقوش قارة المزاد",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي مجموعة نقوش على الواجهة الشرقية للجبل تحمل ألقاباً عسكرية ويعتقد أن لها علاقة بالحامية النبطية التي كانت معسكرة بالقرب من الجبل، وتعود هذه النقوش للقرنين الأول والثاني الميلاديين."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "أعمدة الرجاجيل",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو موقع مساحته ثلاث كيلومترات مربعة استخدم كمدافن أنشئ قبل حوالي 4500 سنة قبل الميلاد حيث توجد أربعة أعمدة حجرية عند كل مدفن وبداخله حجر دائري وبجانبه غرفة لأداء الطقوس. عثر في الموقع أيضاً على العديد من الأدوات مثل المكاشط والصحون والأكواب وأدوات الزينة، وعثر أيضاً على العديد من الرسومات الصخرية."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قلعة زعبل",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي قلعة أثرية بنيت قبل 300 عام على أنقاض قلعة نبطية تعود لعهد تواجد الأنباط في المنطقة. ليس للقلعة سوى مدخل واحد ولها أربعة أبراج تستخدم للمراقبة وفي الحروب. ترتفع القلعة قرابة خمسين متراً عن مستوى المدينة وتعتبر مقصداً للسياح القاصدين للمنطقة."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "بئر سيسرا",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي بئر منحوتة بالحجر سميت باسم سيسرا الكنعاني قائد جيش يابين ملك حاصور الذي حارب اليهود، ويوجد لها درج يسمح بالنزول لأسفلها، وهناك توجد قناة محفورة تقوم بنقل المياه إلى باقي المدينة وترتبط مع ضاحية الللقائط في شرق المدينة بنفق طوله ثلاث كيلومترات."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "نقوش وقبر غار حضرة",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو غار منحوت لا يعرف تاريخ نحته وسبب تسميته بهذا الاسم ولكن التسمية تنسب إلى رجل يدعى حضرة وأنه كان أول صحابيٍ يحضر إلى المدينة، ولكن شكك حمد الجاسر وقال بأنه \"قد يكون هذا الرجل أقدم عهداً مما تصوروا\". طريقة النحت تشابه لطريقة النحت في مدائن صالح ."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قلعة مويسن",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "يعود تاريخ بناء القلعة إلى الفترة بين القرنين الثالث والسادس الميلاديين وعثر به على العديد من النقوش الصخرية العائدة للقرنين الأول والثاني الهجريين عن عبور الحجاج إلى مكة . عثر حول القصر على قنوات ري وآبار قديمة وأدلة على الزراعة."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر العيشان",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو قصر بُني في القرن الهجري الثالث عشر من الطين والحجارة في منطقة واحة تضم أشجار النخيل والأثل. للقصر مدخلان وبئران وبرجان في الزاوية الجنوبية الشرقية وفي الزاوية الشمالية الغربية، وبجواره مسجد مبني من الحجر ومسقوف بسعف النخل وهو بحالة جيدة."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مستوطنات الشويحطية",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي مجموعة مواقع استطيان ومواد خام تقع في مركز الشويحطية وتحمل الرقم 201/49 وبلغ عددها أكثر من 16 موقعاً. هذه المواقع وفقاً للدراسات التي أجريبت تعتبر مناسبة لسكن الإنسان القديم لوجود المياه من وادي السرحان ولوجود الكهوف التي تحمي الإنسان في أوقات الكوارث."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "جبل قيال",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو موقع نبطي كان به حامية ارتكزت عند جبل قيال لحماية الطريق التجاري المتجه من دومة الجندل إلى جنوب وادي الرافدين وشرق شبه الجزيرة العربية. عثر في الموقع على قرية سكنية ومبنيين مختلفين وعلى نقوش نبطية عديدة وعلى كسر الفخار المعروف باسم فخار قشر البيض النبطي."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مناطق التصنيع في حوض سكاكا",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي منطقة عثر فيها على العديد من الأدوات التي استخدمت في العصر الحجري. لم يكن في المنطقة أي استقرار بشري ولكنها كانت منطقة للتعدين حيث استخدمت أحجار الشيرت المنتشرة في الموقع لصناعة أدوات غير مكتملة."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "فخاريات لقطة",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو موقع أثري في الحافة الشمالية لصحراء النفوذ وهذا تسبب في دفن جزء كبير من الموقع الأثري تحت الرمال. عثر في الموقع على تلال أثرية وآثار لأساسات طينية ووحدات بنائية وكسر فخارية وأسوار تحيط بالمكان. يعود تاريخ المكان في الفترة بين القرن الثاني قبل الميلاد والقرن الأول الميلادي. الفخاريات التي عثر عليها تؤكد ارتباط الموقع بأماكن أخرى في شبه الجزيرة العربية وأن الموقع كان بعيداً عن التأثير الهلنستي على المكان وأنه يعود لحضارة عربية."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مبنى ونقوش القدير",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "الموقع يضم مبنى حجرياً صغيراً يعرف باسم قصر القدير وبئراً تقع إلى الشمال منه وبقايا أساسات حجرية منهدمة. عثر بالموقع على العديد من الرسومات الحجرية والنقوش الثمودية والكتابات الإسلامية العائدة لفترة ما بين القرنين السادس والثامن الهجريين، ويعتقد أنه كان يقع على أحد دروب الحج القديمة."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "نقوش قارة النيصة",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "يضم الموقع مجموعة كبيرة من الرسومات الحجرية والنقوش الثمودية والنقوش الإسلامية المبكرة. يعتقدُ أن الموقع كان محطة لاستراحة الحجاج حيث عثر به على أكثر من 100 نقش إسلامي تعود للعصر العباسي ما عدا نقش واحد يعود لعهد الخليفة الأموي هشام بن عبد الملك ."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "حي الدرع",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "حي الدرع هو البلدة القديمة في مدينة دومة الجندل ويعود للفترة الإسلامية. تختلف مساحات المباني وتخطيطاتها ولكنها تتفق في وجود فناء أو فناءين وتضم المجالس وغرف النوم. البيوت تحيط بميدان واسع تمتد منه أربعة شوارع."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قلعة مارد",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي قلعة أثرية تعود حسبما اكتشف إلى الآن إلى عهد الأنباط وكانت مقراً للحكم في دومة الجندل. يحيط بالقلعة أربعة أبراج ثلاثة منها متصلة ببعضها البعض مما يسهل الحركة بشكل كبير يحيط بالقلعة سور أضيف إليه سورٌ آخر في الجهة الجنوبية والشرقية والشمالية لكونها تمثل نقطة ضعف للقلعة ويبلغ ارتفاع السور الثاني ثمانية أمتار تقريباً. للقلعة مدخل واحد من جهة الجنوب."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مسجد عمر بن الخطاب",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مسجد منسوب إلى الخليفة الراشد الثاني عمر بن الخطاب وتكمن أهميته في أنه يمثل نموذج العمارة القديم في بداية الإسلام. تعتبر المئذنة فريدة من نوعها في نمط المآذن في شبه الجزيرة العربية لكنها تأثرت بالأسلوب العمراني في العهد الأموي."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "سور دومة الجندل",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو السور الذي يحيط بدومة الجندل وطول المتبقي منه قرابة ألف مترٍ تقريباً حيث تهدم جزء من السور ودفن جزء آخر تحت الرمال. يعود تاريخ بناء السور إلى القرن الميلادي الأول."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "سوق دومة الجندل",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مركز دومة الجندل سابقاً وأحد أسواق العرب في الجاهلية. بنيت المحلات من الحجر ولكنها الآن متهدمة وقد زالت معالمها."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مدافن ونقوش الصنيميات",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي مدافن نبطية مبنية من الحجارة عثر فيها على أوانٍ حجرية وحلي ونقود من عهد الحارث الرابع ملك الأنباط ونقود رومانية تعود لسنة 118 للميلاد."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "الدوائر الحجرية في وادي السرحان",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي مجموعة من الدوائر الحجرية في موقعين مختلفين في الوادي يضم الموقع الأول قرابة خمسين دائرة حجرية والثاني قرابة مئة دائرة حجرية. عثر في محيط هذه الدوائر على العديد من الأدوات الحجرية، ويعتقد أنها تعود إلى الألف الرابع قبل الميلاد."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قلعة الصعيدي",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي قلعة أثرية يعود تاريخ استخدامها وفقاً للأدلة الأثرية إلى منتصف الألف الأول قبل الميلاد حيث عثر بها على العديد من القطع الفخارية التي تعود إلى فترة مدين . للقلعة سورٌ يحيط بكامل السطح المنبسط للجبل ويرتفع قرابة أربعة أمتار. يحيط بالقلعة عدد كبير من الأبراج مربعة الأضلاع وخصوصاً في الواجهة الشرقية والتي يوجد بها المدخل للقلعة والذي يؤدي للساحة التي توجد بها الحجرات والبئر وخزان المياه."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر ابن شعلان",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مقر حكم الشعلان في المنطقة سابقاً وجلب نواف الشعلان الأخشاب والبنائين من سوريا واستخدم الحجارة الموجودة في محيط القصر. بُني القصر على شكل مربع في سنة 1920 للميلاد وأحيط بسور ذي أربعة أبراج مستديرة وجُعل له مدخلان منفصلين. يتمثل مجلس الأمير في خمس غرف تحيط بفناء وغرفة جلوس كبيرة فوق مرتفع صخري يشرف على القصر."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر عقيلة المشعان",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مبنى ضخم بني من الحجارة البازلتية وقد تعرض لأعمال جرف حديثة. ترتفع جدران المبنى قرابة متر ونصف ويمثل وجوداً لبلدة قديمة. عثر في الموقع على كميات من الكسر الفخارية التي يعود تاريخها إلى الألف الأول قبل الميلاد وقد استمر استخدامه إلى الفترة النبطية والبيزنطية."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر المذهن",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مبنى بُني بالحجارة البازلتية ويعتقد أنه بني في عهد الأنباط بسبب أسلوب البناء المشابه للأبنية النبطية ولوجود كسر الفخار النبطي في الموقع. يحيط سورٌ مبني من الحجارة البازلتية بالمبنى وبه مدخلان في الشمال والجنوب الشرقي والتي تقود إلى غرف داخل المبنى. عثر في القصر على نقش عربي بالخط الكوفي يعتقد أنه يعود إلى الفترة الأموية."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر الخراب",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مبنى شيد من الحجارة البازلتية وقد تهدمت غرفه وقد ذكره الرحالة وينيت وأنه مستطيل الشكل وأنه له سوراً وقد يكون معبداً دينياً، وقد أرخ للفترة النبطية بسبب الفخار الموجود بداخله."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر الوسيعة",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو مبنى من غرفتين بنيت من الحجارة البازلتية السوداء وقد طمر وبني فوقه بيت من الطين من طابقين. للقصر قنوات مائية وبئر من حوله."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "قصر الرسلانية",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هو عبارة عن مبنى من غرف متعددة لم تبق منها إلا أساساتها وبني عليها غرف من الطين وسقفت الغرف بالأثل وجريد النخل."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مدافن ونقوش نعيج",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي بيوت ودافن لم يبق منها إلا بعض الأساسات والجدران وقد عثر فيها على العديد من النقوش والرسومات الصخرية لحيوانات المنطقة، وقد رسمت على حجارة بازلتية."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "بيوت حرة البصيلة الحجرية",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي مجموعة من البيوت الحجرية في أسفل الحرة وحول الموقع العديد من القطع الحجرية."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "مدافن ونقوش حرة الرشراشية",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي أساسات لبيوت ومدافن ومنطقة صخور عليها العديد من النقوش والكتابات."
+    },
+    {
+      "region": "منطقة الجوف",
+      "name": "الدوائر الحجرية في جبل ماقل",
+      "type": "",
+      "location": "",
+      "construction_date": "",
+      "condition": "",
+      "description": "هي مجموعة من الدوائر الحجرية ذات التصميم العشوائي والتي عثر عليها في وادي ميشار في سفح جبل ماقل. عثر في الموقع على العديد من الأدوات مثل الأسنة وأدوات الشحذ والمقاشط وأدوات العصر الحجري النحاسي. تاريخ الدوائر الحجرية مختلف ولا تعود لذات الفترة."
+    }
+  ],
+  "meta": {
+    "title": "الآثار والمواقع الأثرية في المملكة العربية السعودية حسب المنطقة - Free Download",
+    "description": "قائمة بالآثار والمواقع التاريخية في مناطق المملكة العربية السعودية، مع نوع كل موقع ومكانه وحالته. Contains 214 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الآثار والمواقع الأثرية في المملكة العربية السعودية حسب المنطقة | ListBase",
+    "seo_description": "Download الآثار والمواقع الأثرية في المملكة العربية السعودية حسب المنطقة — 214 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 214 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/قائمة_الآثار_والمواقع_الأثرية_في_السعودية"
+    ]
+  }
+}

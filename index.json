@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-29T02:26:37.707Z",
-  "total_datasets": 652,
-  "total_records": 162451,
+  "generated": "2026-12-30T02:24:14.034Z",
+  "total_datasets": 653,
+  "total_records": 162665,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -16394,6 +16394,34 @@
         "xlsx": {
           "name": "ar-aswaq-alahsa_AR.xlsx",
           "size": 7960
+        }
+      }
+    },
+    {
+      "id": "ar-athar-mawaqie-athariya-alsaudiya",
+      "name": "الآثار والمواقع الأثرية في المملكة العربية السعودية حسب المنطقة",
+      "category": "tourism",
+      "record_count": 214,
+      "columns": [
+        "region",
+        "name",
+        "type",
+        "location",
+        "construction_date",
+        "condition",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/قائمة_الآثار_والمواقع_الأثرية_في_السعودية",
+      "updated": "2026-12",
+      "size": 79441,
+      "files": {
+        "csv": {
+          "name": "ar-athar-mawaqie-athariya-alsaudiya_AR.csv",
+          "size": 45297
+        },
+        "xlsx": {
+          "name": "ar-athar-mawaqie-athariya-alsaudiya_AR.xlsx",
+          "size": 23295
         }
       }
     },
