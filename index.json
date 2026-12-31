@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-30T02:24:56.868Z",
-  "total_datasets": 655,
-  "total_records": 162773,
+  "generated": "2026-12-31T02:22:47.978Z",
+  "total_datasets": 656,
+  "total_records": 163023,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -14716,6 +14716,33 @@
         "xlsx": {
           "name": "ar-thadiyat-misr_AR.xlsx",
           "size": 12590
+        }
+      }
+    },
+    {
+      "id": "ar-tuyur-alsaudia",
+      "name": "قائمة الطيور في السعودية",
+      "category": "science",
+      "record_count": 250,
+      "columns": [
+        "name",
+        "scientific_name",
+        "residency_status",
+        "conservation_status",
+        "notes",
+        "group"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B7%D9%8A%D9%88%D8%B1_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 153359,
+      "files": {
+        "csv": {
+          "name": "ar-tuyur-alsaudia_AR.csv",
+          "size": 115729
+        },
+        "xlsx": {
+          "name": "ar-tuyur-alsaudia_AR.xlsx",
+          "size": 34137
         }
       }
     },
