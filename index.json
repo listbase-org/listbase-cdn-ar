@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-31T02:23:13.164Z",
-  "total_datasets": 657,
-  "total_records": 163039,
+  "generated": "2026-12-31T02:23:25.866Z",
+  "total_datasets": 658,
+  "total_records": 163051,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -15549,6 +15549,30 @@
         "xlsx": {
           "name": "ar-tunis-andiyat-kurat-qadam_AR.xlsx",
           "size": 7141
+        }
+      }
+    },
+    {
+      "id": "ar-aktar-tatbiqat-alintarnit-alsaudia",
+      "name": "أكثر تطبيقات الإنترنت استخدامًا في السعودية",
+      "category": "tech",
+      "record_count": 12,
+      "columns": [
+        "rank",
+        "application",
+        "percentage"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 3311,
+      "files": {
+        "csv": {
+          "name": "ar-aktar-tatbiqat-alintarnit-alsaudia_AR.csv",
+          "size": 378
+        },
+        "xlsx": {
+          "name": "ar-aktar-tatbiqat-alintarnit-alsaudia_AR.xlsx",
+          "size": 7125
         }
       }
     },

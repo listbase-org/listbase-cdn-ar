@@ -1,0 +1,101 @@
+{
+  "id": "ar-aktar-tatbiqat-alintarnit-alsaudia",
+  "name": "أكثر تطبيقات الإنترنت استخدامًا في السعودية",
+  "title": "أكثر تطبيقات الإنترنت استخدامًا في السعودية",
+  "description": "ترتيب تطبيقات الإنترنت الأكثر استخدامًا في المملكة العربية السعودية ونسب استخدامها، كما يعرضها المصدر.",
+  "category": "tech",
+  "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "application",
+      "label": "Application",
+      "type": "string"
+    },
+    {
+      "key": "percentage",
+      "label": "Percentage",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "application": "واتساب",
+      "percentage": "90.9%"
+    },
+    {
+      "rank": "2",
+      "application": "سناب شات",
+      "percentage": "77.8%"
+    },
+    {
+      "rank": "3",
+      "application": "يوتيوب",
+      "percentage": "74.0%"
+    },
+    {
+      "rank": "4",
+      "application": "تيك توك",
+      "percentage": "72.3%"
+    },
+    {
+      "rank": "5",
+      "application": "تويتر",
+      "percentage": "45.7%"
+    },
+    {
+      "rank": "6",
+      "application": "إنستغرام",
+      "percentage": "39.6%"
+    },
+    {
+      "rank": "7",
+      "application": "تيليجرام",
+      "percentage": "22.8%"
+    },
+    {
+      "rank": "8",
+      "application": "فيسبوك",
+      "percentage": "22.2%"
+    },
+    {
+      "rank": "9",
+      "application": "إيمو",
+      "percentage": "15.2%"
+    },
+    {
+      "rank": "10",
+      "application": "فيسبوك ماسنجر",
+      "percentage": "9.5%"
+    },
+    {
+      "rank": "11",
+      "application": "لينكد إن",
+      "percentage": "4.3%"
+    },
+    {
+      "rank": "12",
+      "application": "لاين",
+      "percentage": "2.5%"
+    }
+  ],
+  "meta": {
+    "title": "أكثر تطبيقات الإنترنت استخدامًا في السعودية - Free Download",
+    "description": "ترتيب تطبيقات الإنترنت الأكثر استخدامًا في المملكة العربية السعودية ونسب استخدامها، كما يعرضها المصدر. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "أكثر تطبيقات الإنترنت استخدامًا في السعودية | ListBase",
+    "seo_description": "Download أكثر تطبيقات الإنترنت استخدامًا في السعودية — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+    ]
+  }
+}
