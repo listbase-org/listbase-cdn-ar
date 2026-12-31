@@ -1,0 +1,142 @@
+{
+  "id": "ar-mufradat-arabiya-tunisiya-maltiya",
+  "name": "مقارنة مفردات عربية وتونسية ومالطية",
+  "title": "مقارنة مفردات عربية وتونسية ومالطية",
+  "description": "مقارنة كلمات من العربية الفصحى واللهجة التونسية والعربية الصقلية والمالطية لتوضيح العلاقة بين هذه اللغات.",
+  "category": "language",
+  "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D8%B7%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D8%B7%D9%8A%D8%A9",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "arabic",
+      "label": "Arabic",
+      "type": "string"
+    },
+    {
+      "key": "tunisian_arabic",
+      "label": "Tunisian Arabic",
+      "type": "string"
+    },
+    {
+      "key": "siculo_arabic",
+      "label": "Siculo Arabic",
+      "type": "string"
+    },
+    {
+      "key": "maltese",
+      "label": "Maltese",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "arabic": "بزّاقة / حلزون",
+      "tunisian_arabic": "ببّوشة (Babboucha)",
+      "siculo_arabic": "Babbaluciu",
+      "maltese": "Bebbuxu"
+    },
+    {
+      "arabic": "كمونيّة",
+      "tunisian_arabic": "كمّونيّة-(Kammouniya)",
+      "siculo_arabic": "Caponata",
+      "maltese": "Kapunata"
+    },
+    {
+      "arabic": "قشطة",
+      "tunisian_arabic": "قشدة/قوتة/ريقوتا-(Qechda/Gouta/Rigouta)",
+      "siculo_arabic": "Cassata",
+      "maltese": "Qassata"
+    },
+    {
+      "arabic": "جابية (خزّان ماء)",
+      "tunisian_arabic": "جابية/سيتيرنا-(Jebya/Citirna)",
+      "siculo_arabic": "Gebbia",
+      "maltese": "Ġiebja"
+    },
+    {
+      "arabic": "جلجلان (نوع سمسم)",
+      "tunisian_arabic": "جلجلان-(Jeljlèn)",
+      "siculo_arabic": "Giuggiulena",
+      "maltese": "Ġunġlien"
+    },
+    {
+      "arabic": "ساقية",
+      "tunisian_arabic": "ساقية-(Seqya)",
+      "siculo_arabic": "Saia",
+      "maltese": "Saqqajja"
+    },
+    {
+      "arabic": "تنّور (فرن)",
+      "tunisian_arabic": "كانون/كوشة-(Kenoun/Koucha)",
+      "siculo_arabic": "Tanura",
+      "maltese": "Kenur"
+    },
+    {
+      "arabic": "زعفران",
+      "tunisian_arabic": "زعفران-(Zaɛfran)",
+      "siculo_arabic": "Zaffarana",
+      "maltese": "Żaffran"
+    },
+    {
+      "arabic": "زهرة",
+      "tunisian_arabic": "نوّارة-(Nawwara)",
+      "siculo_arabic": "Zagara",
+      "maltese": "Zahar"
+    },
+    {
+      "arabic": "زبيب",
+      "tunisian_arabic": "زبيب-(Zbib)",
+      "siculo_arabic": "Zibbibbu",
+      "maltese": "Żbib"
+    },
+    {
+      "arabic": "ساق (الشجرة)",
+      "tunisian_arabic": "ساق-(ٍSeq)",
+      "siculo_arabic": "Zuccu",
+      "maltese": "Zokk"
+    },
+    {
+      "arabic": "الله",
+      "tunisian_arabic": "الله/ربّي-(Allah/Rabbi)",
+      "siculo_arabic": "",
+      "maltese": "Alla"
+    },
+    {
+      "arabic": "الماء",
+      "tunisian_arabic": "لما-(Lme)",
+      "siculo_arabic": "",
+      "maltese": "Ilma"
+    },
+    {
+      "arabic": "نار",
+      "tunisian_arabic": "نار-(Nar)",
+      "siculo_arabic": "",
+      "maltese": "Nar"
+    },
+    {
+      "arabic": "ليل",
+      "tunisian_arabic": "ليل-(Lil)",
+      "siculo_arabic": "",
+      "maltese": "Lejl"
+    },
+    {
+      "arabic": "غدا",
+      "tunisian_arabic": "غدوة-(Ghodwa)",
+      "siculo_arabic": "",
+      "maltese": "Ghada"
+    }
+  ],
+  "meta": {
+    "title": "مقارنة مفردات عربية وتونسية ومالطية - Free Download",
+    "description": "مقارنة كلمات من العربية الفصحى واللهجة التونسية والعربية الصقلية والمالطية لتوضيح العلاقة بين هذه اللغات. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "مقارنة مفردات عربية وتونسية ومالطية | ListBase",
+    "seo_description": "Download مقارنة مفردات عربية وتونسية ومالطية — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D8%B7%D9%8A%D8%A9"
+    ]
+  }
+}

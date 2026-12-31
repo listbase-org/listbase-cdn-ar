@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-31T02:22:47.978Z",
-  "total_datasets": 656,
-  "total_records": 163023,
+  "generated": "2026-12-31T02:23:13.164Z",
+  "total_datasets": 657,
+  "total_records": 163039,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -11314,6 +11314,31 @@
         "xlsx": {
           "name": "ar-majami-allugha-alarabiya_AR.xlsx",
           "size": 7551
+        }
+      }
+    },
+    {
+      "id": "ar-mufradat-arabiya-tunisiya-maltiya",
+      "name": "مقارنة مفردات عربية وتونسية ومالطية",
+      "category": "language",
+      "record_count": 16,
+      "columns": [
+        "arabic",
+        "tunisian_arabic",
+        "siculo_arabic",
+        "maltese"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D8%B7%D9%8A%D8%A9",
+      "updated": "2026-12",
+      "size": 4598,
+      "files": {
+        "csv": {
+          "name": "ar-mufradat-arabiya-tunisiya-maltiya_AR.csv",
+          "size": 1023
+        },
+        "xlsx": {
+          "name": "ar-mufradat-arabiya-tunisiya-maltiya_AR.xlsx",
+          "size": 7610
         }
       }
     },
