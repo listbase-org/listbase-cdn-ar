@@ -1,0 +1,132 @@
+{
+  "id": "ar-suriya-almadaris-alathariya",
+  "name": "المدارس الأثرية في سوريا",
+  "title": "المدارس الأثرية في سوريا",
+  "description": "قائمة المدارس التاريخية والأثرية في سوريا مع مواقعها.",
+  "category": "education",
+  "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%AF%D8%A7%D8%B1%D8%B3_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%AF%D8%A7%D8%B1%D8%B3_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9",
+  "updated": "2027-01",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "المدرسة الركنية",
+      "location": "دمشق"
+    },
+    {
+      "name": "المدرسة الشاذبختية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة الشامية الكبرى",
+      "location": "دمشق"
+    },
+    {
+      "name": "المدرسة الشعبانية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة الطرنطائية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة الظاهرية البرانية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة العزيزية",
+      "location": "دمشق"
+    },
+    {
+      "name": "المدرسة القرموطية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة الجوزية",
+      "location": "دمشق"
+    },
+    {
+      "name": "المدرسة الكاملية (حلب)",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة الخسروية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة المحسنية",
+      "location": "دمشق"
+    },
+    {
+      "name": "المدرسة المقدمية",
+      "location": "حلب"
+    },
+    {
+      "name": "المدرسة النورية",
+      "location": "دمشق"
+    },
+    {
+      "name": "المكتبة الظاهرية",
+      "location": "دمشق"
+    },
+    {
+      "name": "المكتبة العادلية",
+      "location": "دمشق"
+    },
+    {
+      "name": "ثانوية الفرات",
+      "location": "دير الزور"
+    },
+    {
+      "name": "ثانوية المأمون",
+      "location": "حلب"
+    },
+    {
+      "name": "مدرسة الشيباني",
+      "location": "حلب"
+    },
+    {
+      "name": "معهد حلب العلمي",
+      "location": "حلب"
+    },
+    {
+      "name": "جامع السفاحية",
+      "location": "حلب"
+    },
+    {
+      "name": "جامع العادلية (حلب)",
+      "location": "حلب"
+    },
+    {
+      "name": "مدرسة الحلوية",
+      "location": "حلب"
+    },
+    {
+      "name": "مدرسة الفردوس",
+      "location": "حلب"
+    }
+  ],
+  "meta": {
+    "title": "المدارس الأثرية في سوريا - Free Download",
+    "description": "قائمة المدارس التاريخية والأثرية في سوريا مع مواقعها. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "المدارس الأثرية في سوريا | ListBase",
+    "seo_description": "Download المدارس الأثرية في سوريا — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%AF%D8%A7%D8%B1%D8%B3_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9"
+    ]
+  }
+}

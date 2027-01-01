@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2027-01-01T02:20:04.937Z",
-  "total_datasets": 660,
-  "total_records": 163091,
+  "generated": "2027-01-01T02:20:14.757Z",
+  "total_datasets": 661,
+  "total_records": 163115,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1499,6 +1499,29 @@
         "xlsx": {
           "name": "ar-sa-madaris_AR.xlsx",
           "size": 8902
+        }
+      }
+    },
+    {
+      "id": "ar-suriya-almadaris-alathariya",
+      "name": "المدارس الأثرية في سوريا",
+      "category": "education",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "location"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%AF%D8%A7%D8%B1%D8%B3_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9",
+      "updated": "2027-01",
+      "size": 3914,
+      "files": {
+        "csv": {
+          "name": "ar-suriya-almadaris-alathariya_AR.csv",
+          "size": 1090
+        },
+        "xlsx": {
+          "name": "ar-suriya-almadaris-alathariya_AR.xlsx",
+          "size": 7244
         }
       }
     },
