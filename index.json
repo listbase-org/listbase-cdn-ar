@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2026-12-31T02:23:25.866Z",
-  "total_datasets": 658,
-  "total_records": 163051,
+  "generated": "2027-01-01T02:19:55.159Z",
+  "total_datasets": 659,
+  "total_records": 163070,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -423,6 +423,31 @@
         "xlsx": {
           "name": "ar-wuzara-alziraa-misr_AR.xlsx",
           "size": 12761
+        }
+      }
+    },
+    {
+      "id": "ar-aljaiza-alalamiya-lilriwaya-alarabiya",
+      "name": "الفائزون بالجائزة العالمية للرواية العربية",
+      "category": "culture",
+      "record_count": 19,
+      "columns": [
+        "year",
+        "winner",
+        "country",
+        "novel"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+      "updated": "2027-01",
+      "size": 5343,
+      "files": {
+        "csv": {
+          "name": "ar-aljaiza-alalamiya-lilriwaya-alarabiya_AR.csv",
+          "size": 1556
+        },
+        "xlsx": {
+          "name": "ar-aljaiza-alalamiya-lilriwaya-alarabiya_AR.xlsx",
+          "size": 7811
         }
       }
     },

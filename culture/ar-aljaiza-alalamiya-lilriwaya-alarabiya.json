@@ -1,0 +1,160 @@
+{
+  "id": "ar-aljaiza-alalamiya-lilriwaya-alarabiya",
+  "name": "الفائزون بالجائزة العالمية للرواية العربية",
+  "title": "الفائزون بالجائزة العالمية للرواية العربية",
+  "description": "قائمة الفائزين بالجائزة العالمية للرواية العربية حسب السنة والبلد واسم الرواية الفائزة.",
+  "category": "culture",
+  "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+  "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
+  "updated": "2027-01",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "novel",
+      "label": "Novel",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2008",
+      "winner": "بهاء طاهر",
+      "country": "مصر",
+      "novel": "واحة الغروب"
+    },
+    {
+      "year": "2009",
+      "winner": "يوسف زيدان",
+      "country": "مصر",
+      "novel": "عزازيل"
+    },
+    {
+      "year": "2010",
+      "winner": "عبده خال",
+      "country": "السعودية",
+      "novel": "ترمي بشرر"
+    },
+    {
+      "year": "2011",
+      "winner": "محمد الأشعري; رجاء عالم",
+      "country": "المغرب; السعودية",
+      "novel": "القوس والفراشة - مناصفة; طوق الحمام - مناصفة"
+    },
+    {
+      "year": "2012",
+      "winner": "ربيع جابر",
+      "country": "لبنان",
+      "novel": "دروز بلغراد"
+    },
+    {
+      "year": "2013",
+      "winner": "سعود السنعوسي",
+      "country": "الكويت",
+      "novel": "ساق البامبو"
+    },
+    {
+      "year": "2014",
+      "winner": "أحمد سعداوي",
+      "country": "العراق",
+      "novel": "فرانكشتاين في بغداد"
+    },
+    {
+      "year": "2015",
+      "winner": "شكري المبخوت",
+      "country": "تونس",
+      "novel": "الطلياني"
+    },
+    {
+      "year": "2016",
+      "winner": "ربعي المدهون",
+      "country": "فلسطين",
+      "novel": "مصائر: كونشرتو الهولوكوست والنكبة"
+    },
+    {
+      "year": "2017",
+      "winner": "محمد حسن علوان",
+      "country": "السعودية",
+      "novel": "موت صغير"
+    },
+    {
+      "year": "2018",
+      "winner": "إبراهيم نصر الله",
+      "country": "الأردن",
+      "novel": "حرب الكلب الثانية"
+    },
+    {
+      "year": "2019",
+      "winner": "هدى بركات",
+      "country": "لبنان",
+      "novel": "بريد الليل"
+    },
+    {
+      "year": "2020",
+      "winner": "عبد الوهاب عيساوي",
+      "country": "الجزائر",
+      "novel": "الديوان الإسبرطي"
+    },
+    {
+      "year": "2021",
+      "winner": "جلال برجس",
+      "country": "الأردن",
+      "novel": "دفاتر الوراق"
+    },
+    {
+      "year": "2022",
+      "winner": "محمد النعاس",
+      "country": "ليبيا",
+      "novel": "خبز على طاولة الخال ميلاد"
+    },
+    {
+      "year": "2023",
+      "winner": "زهران القاسمي",
+      "country": "عُمان",
+      "novel": "تغريبة القافر"
+    },
+    {
+      "year": "2024",
+      "winner": "باسم خندقجي",
+      "country": "فلسطين",
+      "novel": "قناع بلون السماء"
+    },
+    {
+      "year": "2025",
+      "winner": "محمد سمير ندا",
+      "country": "مصر",
+      "novel": "صلاة القلق"
+    },
+    {
+      "year": "2026",
+      "winner": "سعيد خطيبي",
+      "country": "الجزائر",
+      "novel": "أغالب مجرى النهر"
+    }
+  ],
+  "meta": {
+    "title": "الفائزون بالجائزة العالمية للرواية العربية - Free Download",
+    "description": "قائمة الفائزين بالجائزة العالمية للرواية العربية حسب السنة والبلد واسم الرواية الفائزة. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "الفائزون بالجائزة العالمية للرواية العربية | ListBase",
+    "seo_description": "Download الفائزون بالجائزة العالمية للرواية العربية — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9"
+    ]
+  }
+}
