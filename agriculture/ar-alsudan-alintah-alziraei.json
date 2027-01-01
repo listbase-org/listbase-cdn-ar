@@ -1,0 +1,146 @@
+{
+  "id": "ar-alsudan-alintah-alziraei",
+  "name": "إنتاج المنتجات الزراعية والغذائية في السودان",
+  "title": "إنتاج المنتجات الزراعية والغذائية في السودان",
+  "description": "قائمة المنتجات الزراعية والحيوانية في السودان مع كمية الإنتاج بالطن المتري والترتيب العالمي كما وردت في المصدر.",
+  "category": "agriculture",
+  "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
+  "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
+  "updated": "2027-01",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "product",
+      "label": "Product",
+      "type": "string"
+    },
+    {
+      "key": "production_metric_tons",
+      "label": "Production Metric Tons",
+      "type": "number"
+    },
+    {
+      "key": "world_rank",
+      "label": "World Rank",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "product": "لحم الإبل",
+      "production_metric_tons": "50600",
+      "world_rank": "1"
+    },
+    {
+      "product": "قصب السكر",
+      "production_metric_tons": "672800",
+      "world_rank": "1"
+    },
+    {
+      "product": "ألبان الأبقار الطازجة",
+      "production_metric_tons": "5373000",
+      "world_rank": "2"
+    },
+    {
+      "product": "الذرة البيضاء -سورغم-",
+      "production_metric_tons": "263000",
+      "world_rank": "3"
+    },
+    {
+      "product": "ألبان الماعز الطازجة",
+      "production_metric_tons": "1512000",
+      "world_rank": "4"
+    },
+    {
+      "product": "البصل المجفف",
+      "production_metric_tons": "1116000",
+      "world_rank": "5"
+    },
+    {
+      "product": "الفول السوداني غير المقشور",
+      "production_metric_tons": "762500",
+      "world_rank": "6"
+    },
+    {
+      "product": "الموز",
+      "production_metric_tons": "684000",
+      "world_rank": "7"
+    },
+    {
+      "product": "المانجو والجوافة",
+      "production_metric_tons": "624600",
+      "world_rank": "8"
+    },
+    {
+      "product": "ألبان الضأن الطازجة",
+      "production_metric_tons": "527000",
+      "world_rank": "9"
+    },
+    {
+      "product": "خضروات متنوعة",
+      "production_metric_tons": "525000",
+      "world_rank": "10"
+    },
+    {
+      "product": "طماطم",
+      "production_metric_tons": "504000",
+      "world_rank": "11"
+    },
+    {
+      "product": "فواكه متنوعة",
+      "production_metric_tons": "480000",
+      "world_rank": "12"
+    },
+    {
+      "product": "الدخن",
+      "production_metric_tons": "471000",
+      "world_rank": "13"
+    },
+    {
+      "product": "التمور",
+      "production_metric_tons": "431000",
+      "world_rank": "14"
+    },
+    {
+      "product": "القمح",
+      "production_metric_tons": "403000",
+      "world_rank": "15"
+    },
+    {
+      "product": "لحوم الضأن المحلية",
+      "production_metric_tons": "344402",
+      "world_rank": "16"
+    },
+    {
+      "product": "لحوم الأبقار المحلية",
+      "production_metric_tons": "337327",
+      "world_rank": "17"
+    },
+    {
+      "product": "البطيخ",
+      "production_metric_tons": "320000",
+      "world_rank": "18"
+    },
+    {
+      "product": "البطاطا",
+      "production_metric_tons": "315",
+      "world_rank": "19"
+    },
+    {
+      "product": "البامية",
+      "production_metric_tons": "265000",
+      "world_rank": "20"
+    }
+  ],
+  "meta": {
+    "title": "إنتاج المنتجات الزراعية والغذائية في السودان - Free Download",
+    "description": "قائمة المنتجات الزراعية والحيوانية في السودان مع كمية الإنتاج بالطن المتري والترتيب العالمي كما وردت في المصدر. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "إنتاج المنتجات الزراعية والغذائية في السودان | ListBase",
+    "seo_description": "Download إنتاج المنتجات الزراعية والغذائية في السودان — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86"
+    ]
+  }
+}

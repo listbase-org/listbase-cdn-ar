@@ -1,12 +1,12 @@
 {
   "lang": "ar",
-  "generated": "2027-01-01T02:19:55.159Z",
-  "total_datasets": 659,
-  "total_records": 163070,
+  "generated": "2027-01-01T02:20:04.937Z",
+  "total_datasets": 660,
+  "total_records": 163091,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -124,6 +124,30 @@
         "xlsx": {
           "name": "ar-almaahid-altiqniya-alfilahiya-almaghrib_AR.xlsx",
           "size": 7746
+        }
+      }
+    },
+    {
+      "id": "ar-alsudan-alintah-alziraei",
+      "name": "إنتاج المنتجات الزراعية والغذائية في السودان",
+      "category": "agriculture",
+      "record_count": 21,
+      "columns": [
+        "product",
+        "production_metric_tons",
+        "world_rank"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
+      "updated": "2027-01",
+      "size": 4769,
+      "files": {
+        "csv": {
+          "name": "ar-alsudan-alintah-alziraei_AR.csv",
+          "size": 897
+        },
+        "xlsx": {
+          "name": "ar-alsudan-alintah-alziraei_AR.xlsx",
+          "size": 7493
         }
       }
     },
