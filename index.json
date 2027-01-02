@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2027-01-01T02:20:14.757Z",
-  "total_datasets": 661,
-  "total_records": 163115,
+  "generated": "2027-01-02T02:17:42.651Z",
+  "total_datasets": 662,
+  "total_records": 163122,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -4304,6 +4304,30 @@
         "xlsx": {
           "name": "ar-yaman-sanaa-bunuk_AR.xlsx",
           "size": 8135
+        }
+      }
+    },
+    {
+      "id": "ar-ajban-misr-wa-muritania-wa-filastin",
+      "name": "الأجبان التقليدية في مصر وموريتانيا وفلسطين",
+      "category": "food",
+      "record_count": 7,
+      "columns": [
+        "country",
+        "name",
+        "description"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A3%D9%86%D9%88%D8%A7%D8%B9_%D8%A7%D9%84%D8%AC%D8%A8%D9%86",
+      "updated": "2027-01",
+      "size": 4492,
+      "files": {
+        "csv": {
+          "name": "ar-ajban-misr-wa-muritania-wa-filastin_AR.csv",
+          "size": 2156
+        },
+        "xlsx": {
+          "name": "ar-ajban-misr-wa-muritania-wa-filastin_AR.xlsx",
+          "size": 7694
         }
       }
     },
