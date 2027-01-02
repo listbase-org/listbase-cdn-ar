@@ -1,0 +1,321 @@
+{
+  "id": "ar-dawrat-maharajan-qartaj",
+  "name": "دورات مهرجان قرطاج الدولي ومديروه",
+  "title": "دورات مهرجان قرطاج الدولي ومديروه",
+  "description": "سجل دورات مهرجان قرطاج الدولي في تونس حسب السنوات، مع أسماء مديري المهرجان.",
+  "category": "music",
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%82%D8%B1%D8%B7%D8%A7%D8%AC_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%82%D8%B1%D8%B7%D8%A7%D8%AC_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+  "updated": "2027-01",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    },
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2020-2021",
+      "edition": "الدورة 54",
+      "director": "عماد العليبي"
+    },
+    {
+      "year": "2017-2019",
+      "edition": "الدورة 53",
+      "director": "مختار رصاع"
+    },
+    {
+      "year": "2017",
+      "edition": "الدورة 53",
+      "director": "آمال موسى ثم مختار الرصاع"
+    },
+    {
+      "year": "2016",
+      "edition": "الدورة 52",
+      "director": "محمد زين العابدين"
+    },
+    {
+      "year": "2015",
+      "edition": "الدورة 51",
+      "director": "سنية مبارك"
+    },
+    {
+      "year": "2014",
+      "edition": "الدورة 50",
+      "director": "سنية مبارك"
+    },
+    {
+      "year": "2013",
+      "edition": "الدورة 49",
+      "director": "مراد الصقلي"
+    },
+    {
+      "year": "2012",
+      "edition": "الدورة 48",
+      "director": "فتحي الخراط"
+    },
+    {
+      "year": "2011",
+      "edition": "الدورة 47",
+      "director": "سمير بلحاج يحي"
+    },
+    {
+      "year": "2010",
+      "edition": "الدورة 46",
+      "director": "أبو بكر بن فرج ومراد الصقلي"
+    },
+    {
+      "year": "2009",
+      "edition": "الدورة 45",
+      "director": "أبو بكر بن فرج"
+    },
+    {
+      "year": "2008",
+      "edition": "الدورة 44",
+      "director": "سمير بلحاج يحي"
+    },
+    {
+      "year": "2007",
+      "edition": "الدورة 43",
+      "director": "عبد الرحمان البناني (مدير تنفيذي) ورؤوف بن عمر (مدير فني)"
+    },
+    {
+      "year": "2006",
+      "edition": "الدورة 43",
+      "director": "عبد الرحمان البناني (مدير تنفيذي) ومحمد رجاء فرحات (مدير فني)"
+    },
+    {
+      "year": "2005",
+      "edition": "الدورة 42",
+      "director": "عبد الرحمان البناني (مدير تنفيذي) ومحمد رجاء فرحات (مدير فني)"
+    },
+    {
+      "year": "2004",
+      "edition": "الدورة 41",
+      "director": "عبد الرحمان البناني"
+    },
+    {
+      "year": "2003",
+      "edition": "الدورة 40",
+      "director": "سمير بلحاج يحيى"
+    },
+    {
+      "year": "2002",
+      "edition": "الدورة 39",
+      "director": "سمير بلحاج يحيى"
+    },
+    {
+      "year": "2001",
+      "edition": "الدورة 38",
+      "director": "سمير بلحاج يحيى"
+    },
+    {
+      "year": "2000",
+      "edition": "الدورة 37",
+      "director": "سمير بلحاج يحيى"
+    },
+    {
+      "year": "1999",
+      "edition": "الدورة 36",
+      "director": "سمير بلحاج يحيى"
+    },
+    {
+      "year": "1998",
+      "edition": "الدورة 35",
+      "director": "توفيق بسباس"
+    },
+    {
+      "year": "1997",
+      "edition": "الدورة 34",
+      "director": "مختار الرصاع"
+    },
+    {
+      "year": "1996",
+      "edition": "الدورة 33",
+      "director": "مختار الرصاع"
+    },
+    {
+      "year": "1995",
+      "edition": "الدورة 32",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1994",
+      "edition": "الدورة 31",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1993",
+      "edition": "الدورة 30",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1992",
+      "edition": "الدورة 29",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1991",
+      "edition": "الدورة 28",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1990",
+      "edition": "الدورة 27",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1989",
+      "edition": "الدورة 26",
+      "director": "حسان بوزريبة"
+    },
+    {
+      "year": "1988",
+      "edition": "الدورة 25",
+      "director": "المنصف الشطي"
+    },
+    {
+      "year": "1987",
+      "edition": "الدورة 24",
+      "director": "المنصف الشطي"
+    },
+    {
+      "year": "1986",
+      "edition": "الدورة 23",
+      "director": "على اللواتي"
+    },
+    {
+      "year": "1985",
+      "edition": "الدورة 22",
+      "director": "على اللواتي"
+    },
+    {
+      "year": "1984",
+      "edition": "الدورة 21",
+      "director": ""
+    },
+    {
+      "year": "1983",
+      "edition": "الدورة 20",
+      "director": "سمير العيادي"
+    },
+    {
+      "year": "1982",
+      "edition": "الدورة 19",
+      "director": ""
+    },
+    {
+      "year": "1981",
+      "edition": "الدورة 18",
+      "director": "محمد رجاء فرحات"
+    },
+    {
+      "year": "1980",
+      "edition": "الدورة 17",
+      "director": "محمد رجاء فرحات"
+    },
+    {
+      "year": "1979",
+      "edition": "الدورة 16",
+      "director": "صالح المهدي"
+    },
+    {
+      "year": "1978",
+      "edition": "الدورة 15",
+      "director": "عبد الرؤوف الباسطي"
+    },
+    {
+      "year": "1977",
+      "edition": "الدورة 14",
+      "director": "حسان عكروت"
+    },
+    {
+      "year": "1976",
+      "edition": "الدورة 13",
+      "director": "حسان عكروت"
+    },
+    {
+      "year": "1975",
+      "edition": "الدورة 12",
+      "director": "عبد الرحمان عمري"
+    },
+    {
+      "year": "1974",
+      "edition": "الدورة 11",
+      "director": "عبد الرحمان عمري"
+    },
+    {
+      "year": "1973",
+      "edition": "الدورة 10",
+      "director": "عبد الرحمان عمري"
+    },
+    {
+      "year": "1972",
+      "edition": "الدورة 9",
+      "director": "الطاهر شريعة"
+    },
+    {
+      "year": "1971",
+      "edition": "الدورة 8",
+      "director": "الطاهر قيقة"
+    },
+    {
+      "year": "1970",
+      "edition": "الدورة 7",
+      "director": "حسن لسود وأحمد حمزة ووكالة أفراح الشعب"
+    },
+    {
+      "year": "1969",
+      "edition": "الدورة 6",
+      "director": "حسن لسود وأحمد حمزة ووكالة أفراح الشعب"
+    },
+    {
+      "year": "1968",
+      "edition": "الدورة 5",
+      "director": "حسن لسود وأحمد حمزة ووكالة أفراح الشعب"
+    },
+    {
+      "year": "1967",
+      "edition": "الدورة 4",
+      "director": "وكالة أفراح الشعب"
+    },
+    {
+      "year": "1966",
+      "edition": "الدورة 3",
+      "director": "وكالة أفراح الشعب"
+    },
+    {
+      "year": "1965",
+      "edition": "الدورة 2",
+      "director": "إدارة المهرجان و«شركة سباقات الخيول»"
+    },
+    {
+      "year": "1964",
+      "edition": "الدورة 1",
+      "director": "إدارة المهرجان و«شركة سباقات الخيول»"
+    }
+  ],
+  "meta": {
+    "title": "دورات مهرجان قرطاج الدولي ومديروه - Free Download",
+    "description": "سجل دورات مهرجان قرطاج الدولي في تونس حسب السنوات، مع أسماء مديري المهرجان. Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "دورات مهرجان قرطاج الدولي ومديروه | ListBase",
+    "seo_description": "Download دورات مهرجان قرطاج الدولي ومديروه — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%82%D8%B1%D8%B7%D8%A7%D8%AC_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A"
+    ]
+  }
+}

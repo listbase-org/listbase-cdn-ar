@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2027-01-02T02:17:53.088Z",
-  "total_datasets": 663,
-  "total_records": 163129,
+  "generated": "2027-01-02T02:18:02.710Z",
+  "total_datasets": 664,
+  "total_records": 163185,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -12144,6 +12144,30 @@
         "xlsx": {
           "name": "ar-anwa-almusiqa-allibiya_AR.xlsx",
           "size": 7466
+        }
+      }
+    },
+    {
+      "id": "ar-dawrat-maharajan-qartaj",
+      "name": "دورات مهرجان قرطاج الدولي ومديروه",
+      "category": "music",
+      "record_count": 56,
+      "columns": [
+        "year",
+        "edition",
+        "director"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%82%D8%B1%D8%B7%D8%A7%D8%AC_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+      "updated": "2027-01",
+      "size": 8894,
+      "files": {
+        "csv": {
+          "name": "ar-dawrat-maharajan-qartaj_AR.csv",
+          "size": 3452
+        },
+        "xlsx": {
+          "name": "ar-dawrat-maharajan-qartaj_AR.xlsx",
+          "size": 8440
         }
       }
     },
