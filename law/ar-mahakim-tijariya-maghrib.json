@@ -1,0 +1,88 @@
+{
+  "id": "ar-mahakim-tijariya-maghrib",
+  "name": "المحاكم التجارية في المغرب",
+  "title": "المحاكم التجارية في المغرب",
+  "description": "قائمة المحاكم التجارية في المغرب ومدنها وعناوينها وتواريخ تأسيسها.",
+  "category": "law",
+  "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9_(%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8)",
+  "source_url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9_(%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8)",
+  "updated": "2027-01",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "court",
+      "label": "Court",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "court": "المحكمة التجارية بفاس",
+      "city": "فاس",
+      "address": "شارع أبو علاء المعري، فاس",
+      "founded": "1997"
+    },
+    {
+      "court": "المحكمة التجارية بالرباط",
+      "city": "الرباط",
+      "address": "شارع الأرز، مجمع محج الرياض، الرباط. صندوق البريد 21576",
+      "founded": "1997"
+    },
+    {
+      "court": "المحكمة التجارية بالدار البيضاء",
+      "city": "الدار البيضاء",
+      "address": "ابن امسيك سيدي عثمان، 20670، الدار البيضاء",
+      "founded": "1998"
+    },
+    {
+      "court": "المحكمة التجارية بطنجة",
+      "city": "طنجة",
+      "address": "ساحة 9 أبريل، طنجة",
+      "founded": "1997"
+    },
+    {
+      "court": "المحكمة التجارية بمراكش",
+      "city": "مراكش",
+      "address": "شارع تسلطانت - سيدي يوسف بن علي، مراكش",
+      "founded": "1998"
+    },
+    {
+      "court": "المحكمة التجارية بأكادير",
+      "city": "أكادير",
+      "address": "شارع واد زيز، أكادير",
+      "founded": "1998"
+    },
+    {
+      "court": "المحكمة التجارية بوجدة",
+      "city": "وجدة",
+      "address": "شارع العفران، وجدة",
+      "founded": "1998"
+    }
+  ],
+  "meta": {
+    "title": "المحاكم التجارية في المغرب - Free Download",
+    "description": "قائمة المحاكم التجارية في المغرب ومدنها وعناوينها وتواريخ تأسيسها. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "المحاكم التجارية في المغرب | ListBase",
+    "seo_description": "Download المحاكم التجارية في المغرب — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9_(%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8)"
+    ]
+  }
+}

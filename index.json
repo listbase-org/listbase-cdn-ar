@@ -1,8 +1,8 @@
 {
   "lang": "ar",
-  "generated": "2027-01-02T02:17:42.651Z",
-  "total_datasets": 662,
-  "total_records": 163122,
+  "generated": "2027-01-02T02:17:53.088Z",
+  "total_datasets": 663,
+  "total_records": 163129,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -11510,6 +11510,31 @@
         "xlsx": {
           "name": "ar-ittifaqiyat-aljazair-taslim-almujrimin_AR.xlsx",
           "size": 7539
+        }
+      }
+    },
+    {
+      "id": "ar-mahakim-tijariya-maghrib",
+      "name": "المحاكم التجارية في المغرب",
+      "category": "law",
+      "record_count": 7,
+      "columns": [
+        "court",
+        "city",
+        "address",
+        "founded"
+      ],
+      "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9_(%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8)",
+      "updated": "2027-01",
+      "size": 3327,
+      "files": {
+        "csv": {
+          "name": "ar-mahakim-tijariya-maghrib_AR.csv",
+          "size": 935
+        },
+        "xlsx": {
+          "name": "ar-mahakim-tijariya-maghrib_AR.xlsx",
+          "size": 7146
         }
       }
     },
